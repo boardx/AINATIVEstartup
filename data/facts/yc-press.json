@@ -1,0 +1,66 @@
+[
+  {
+    "website": "https://reducto.ai",
+    "kind": "valuation",
+    "value": 600000000,
+    "date": "2025-10-14",
+    "detail": "B 轮投后估值，据 The Information",
+    "source": "https://www.theinformation.com/newsletters/ai-agenda/startup-using-ai-translate-documents-data"
+  },
+  {
+    "website": "https://corgi.insure",
+    "kind": "funding",
+    "value": 160000000,
+    "date": "2026-05-07",
+    "detail": "B 轮",
+    "source": "https://www.corgi.insure/press-releases/series-b"
+  },
+  {
+    "website": "https://corgi.insure",
+    "kind": "valuation",
+    "value": 1300000000,
+    "date": "2026-05-07",
+    "detail": "B 轮公告估值",
+    "source": "https://www.corgi.insure/press-releases/series-b"
+  },
+  {
+    "website": "https://greptile.com",
+    "kind": "funding",
+    "value": 4000000,
+    "date": "2024-06-06",
+    "detail": "种子轮",
+    "source": "https://techcrunch.com/2024/06/06/greptile-raises-4m-to-build-an-ai-code-base-expert/"
+  },
+  {
+    "website": "https://wordware.ai",
+    "kind": "funding",
+    "value": 30000000,
+    "date": "2024-11-21",
+    "detail": "种子轮",
+    "source": "https://venturebeat.com/ai/how-wordware-30m-seed-round-could-disrupt-the-entire-ai-development-industry"
+  },
+  {
+    "website": "https://alex.com",
+    "kind": "funding",
+    "value": 17000000,
+    "date": "2025-09-29",
+    "detail": "A 轮",
+    "source": "https://techcrunch.com/2025/09/29/ai-recruiter-alex-raises-17m-to-automate-initial-job-interviews/"
+  },
+  {
+    "website": "https://joinplanbase.com",
+    "kind": "event",
+    "value": "发布用于医疗机构的员工排班和人力管理平台，同时宣布获得 210 万美元资金。",
+    "date": "2025-11-04",
+    "detail": null,
+    "source": "https://siliconangle.com/2025/11/04/planbase-launches-2-1m-bring-ai-automation-healthcare-workforce-management/"
+  },
+  {
+    "website": "https://6thsense.dev",
+    "kind": "team",
+    "value": "创始人 James Baek（CEO）、Ronak Agarwal（CTO）、Alex Hyungwoo Noh（COO）、Matt Wulff（CPO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/6thsense",
+    "detail": null
+  }
+]

@@ -1,0 +1,140 @@
+[
+  {
+    "website": "https://www.greptile.com",
+    "date": "2026-12-23",
+    "text": "开始向部分客户推出代码审查工具 Greptile v6，并公开评测数据、评分工具和复现实验的代码。",
+    "url": "https://www.greptile.com/blog/greptile-v6"
+  },
+  {
+    "website": "https://unsloth.ai",
+    "date": "2026-12-23",
+    "text": "在聊天界面加入 Git 操作，可在侧栏查看文件改动、选择提交内容并让本地模型起草提交说明。",
+    "url": "https://unsloth.ai/docs/new/changelog"
+  },
+  {
+    "website": "https://www.mdhub.ai",
+    "date": "2026-12-17",
+    "text": "发布数据分析、病历核查和诊间随访助手 Laura。助手通过患者门户沟通，临床人员可随时接管。",
+    "url": "https://www.mdhub.ai/blog-posts/whats-new"
+  },
+  {
+    "website": "https://www.verahealth.ai",
+    "date": "2026-12-16",
+    "text": "宣布与美国临床肿瘤学会达成协议，将该学会的指南整合进 Vera 临床检索平台。",
+    "url": "https://www.prnewswire.com/news-releases/vera-health-includes-american-society-of-clinical-oncology-guidelines-302968735.html"
+  },
+  {
+    "website": "https://emergent.sh",
+    "date": "2026-12-08",
+    "text": "发布 Video Agent，根据文字描述编写脚本、设计角色、生成分镜并剪辑成片。",
+    "url": "https://emergent.sh/blog/introducing-emergent-video-agent"
+  },
+  {
+    "website": "https://lingo.dev",
+    "date": "2026-12-03",
+    "text": "新增 WordPress 翻译功能，可同步翻译新发布或更新的文章和页面，并检查译文质量。",
+    "url": "https://lingo.dev/en/docs/changelog"
+  },
+  {
+    "website": "https://www.retellai.com",
+    "date": "2026-12-02",
+    "text": "更新语音助手测试工具，支持模拟不同口音和背景噪声，也能用录音核对语音转写结果。",
+    "url": "https://www.retellai.com/changelog/simulation-testing-suite-audio-asr-tests"
+  },
+  {
+    "website": "https://www.furtherai.com",
+    "date": "2026-12-02",
+    "text": "发布保单服务智能体，处理保险凭证和保单变更请求，写入保单记录前由人工批准。",
+    "url": "https://www.furtherai.com/blog/furtherai-launches-policy-servicing-agents"
+  },
+  {
+    "website": "https://browser-use.com",
+    "date": "2026-11-27",
+    "text": "发布 browser-use 1.0，将 BU 4.0 设为默认模型，并默认对浏览器任务的执行结果进行评估。",
+    "url": "https://browser-use.com/changelog/27-11-2026"
+  },
+  {
+    "website": "https://www.goodfire.com",
+    "date": "2026-11-16",
+    "text": "宣布与 OpenAI 合作，由研究人员参与模型训练评估，利用可解释性工具排查非预期行为。",
+    "url": "https://www.goodfire.com/blog/announcing-our-collaboration-with-openai"
+  },
+  {
+    "website": "https://www.hedra.com",
+    "date": "2026-11-10",
+    "text": "推出 Model Factory，协助企业以自身业务案例为起点，开发并持有自己的多模态模型。",
+    "url": "https://www.hedra.com/blog/introducing-model-factory-for-multimodal-ai"
+  },
+  {
+    "website": "https://www.agentmail.to",
+    "date": "2026-11-04",
+    "text": "与 Svix 合作推出轮询式邮件事件通知，智能体启动时可读取队列，无需保持连接或提供公网地址。",
+    "url": "https://www.agentmail.to/blog/introducing-polling-webhooks"
+  },
+  {
+    "website": "https://reducto.ai",
+    "date": "2026-10-29",
+    "text": "推出 Reducto Office 插件，在 ChatGPT 和 Codex 中编辑办公文档时保留排版、评论和修订记录。",
+    "url": "https://reducto.ai/blog/reducto-office-plugin"
+  },
+  {
+    "website": "https://manufact.com",
+    "date": "2026-10-26",
+    "text": "发布 Manufact MCP 2.0，把部署过程拆成可单独调用的步骤，并提示哪些配置修改需要重新部署。",
+    "url": "https://manufact.com/blog/manufact-mcp-v2"
+  },
+  {
+    "website": "https://mastra.ai",
+    "date": "2026-10-20",
+    "text": "推出 Mastra Launch，提供企业平台和每周工程师支持，以 90 天内将智能体投入生产为目标。",
+    "url": "https://mastra.ai/blog/announcing-mastra-launch"
+  },
+  {
+    "website": "https://circleback.ai",
+    "date": "2026-10-07",
+    "text": "开放 MCP、命令行及 API 写入功能，允许从其他应用分配待办、编辑会议笔记和管理访问权限。",
+    "url": "https://circleback.ai/releases/take-action-from-your-other-apps"
+  },
+  {
+    "website": "https://laminar.sh",
+    "date": "2026-10-02",
+    "text": "推出 flow-1 模型，用于分析智能体执行记录，识别不易察觉的失败并解释原因。",
+    "url": "https://laminar.sh/blog/flow-1"
+  },
+  {
+    "website": "https://cua.ai",
+    "date": "2026-08-06",
+    "text": "公布 Cua Driver 的浏览器控制方式，智能体无需安装扩展即可在同一任务中操作网页和桌面。",
+    "url": "https://cua.ai/blog/extension-free-browser-use"
+  },
+  {
+    "website": "https://www.usetusk.ai",
+    "date": "2026-06-11",
+    "text": "公告确认 Tusk 产品于 6 月 10 日停止服务，客户支持延续一个月。",
+    "url": "https://www.usetusk.ai/resources/tusk-is-sunsetting"
+  },
+  {
+    "website": "https://finny.com",
+    "date": "2026-06-09",
+    "text": "推出面向大型理财顾问团队的企业获客平台，并公布首批用户之一 Mercer Advisors。",
+    "url": "https://finny.com/blog/finny-launches-enterprise-growth-platform-with-mercer-advisors-as-flagship-user/"
+  },
+  {
+    "website": "https://datacurve.ai",
+    "date": "2026-05-26",
+    "text": "发布 DeepSWE 评测基准，衡量编程智能体处理长流程软件工程任务的表现。",
+    "url": "https://datacurve.ai/research"
+  },
+  {
+    "website": "https://mem0.ai",
+    "date": "2026-05-12",
+    "text": "推出时间推理功能，帮助智能体区分用户资料中的历史信息和当前有效信息。",
+    "url": "https://mem0.ai/blog/introducing-temporal-reasoning-in-mem0"
+  },
+  {
+    "website": "https://www.sim.ai",
+    "date": "2026-03-17",
+    "text": "在 Sim 0.6 中推出 Mothership，用于协调多个 AI 智能体，同时引入表格、知识库连接器和定时任务。",
+    "url": "https://www.sim.ai/blog/mothership"
+  }
+]

@@ -1,0 +1,1314 @@
+[
+  {
+    "id": "Q141671537",
+    "name": "1Mby1M",
+    "website": "https://1m1m.sramanamitra.com/",
+    "source": "https://www.wikidata.org/wiki/Q141671537",
+    "country": "United States",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q85738155",
+    "name": "25th Street Collective",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q85738155",
+    "country": "United States",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q140363642",
+    "name": "3DEXPERIENCE Lab",
+    "website": "https://www.3ds.com/3dexperiencelab",
+    "source": "https://www.wikidata.org/wiki/Q140363642",
+    "country": null,
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q138606738",
+    "name": "Academy of Innovators",
+    "website": "https://i.moscow/academy",
+    "source": "https://www.wikidata.org/wiki/Q138606738",
+    "country": "Russia",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q108526098",
+    "name": "ActivSpaces",
+    "website": "https://www.activspaces.com/",
+    "source": "https://www.wikidata.org/wiki/Q108526098",
+    "country": "Cameroon",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q4686299",
+    "name": "Advanced Technology Development Center",
+    "website": "http://www.atdc.org/",
+    "source": "https://www.wikidata.org/wiki/Q4686299",
+    "country": null,
+    "kind": "incubator"
+  },
+  {
+    "id": "Q142402900",
+    "name": "Adwitiya Group",
+    "website": "https://www.adwitiyagroup.com/",
+    "source": "https://www.wikidata.org/wiki/Q142402900",
+    "country": "India",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q117085456",
+    "name": "AgriHUB",
+    "website": "https://icare.am/agrihub/",
+    "source": "https://www.wikidata.org/wiki/Q117085456",
+    "country": "Armenia",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q141377958",
+    "name": "AI House",
+    "website": "https://aihouse.vc/",
+    "source": "https://www.wikidata.org/wiki/Q141377958",
+    "country": "United States",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q106762406",
+    "name": "AI@Centech",
+    "website": "https://ai-at-centech.com/",
+    "source": "https://www.wikidata.org/wiki/Q106762406",
+    "country": "Canada",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q5653648",
+    "name": "AITEX",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q5653648",
+    "country": "Spain",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q136412221",
+    "name": "AKRI",
+    "website": "https://pointjeune.bf/directory-associations/listing/centre-dexpertise-et-dincubation-africa-yikri-a-kri/",
+    "source": "https://www.wikidata.org/wiki/Q136412221",
+    "country": "Burkina Faso",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q18389140",
+    "name": "Alchemist",
+    "website": "https://www.alchemist.vc/",
+    "source": "https://www.wikidata.org/wiki/Q18389140",
+    "country": "United States",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q141622378",
+    "name": "Ankara University TEKMER",
+    "website": "https://autekmer.com.tr/",
+    "source": "https://www.wikidata.org/wiki/Q141622378",
+    "country": "Turkey",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q60755672",
+    "name": "Atlanta Tech Village",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q60755672",
+    "country": null,
+    "kind": "incubator"
+  },
+  {
+    "id": "Q125962370",
+    "name": "B3 (Liège)",
+    "website": "https://b3.provincedeliege.be/",
+    "source": "https://www.wikidata.org/wiki/Q125962370",
+    "country": "Belgium",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q29561136",
+    "name": "Banting and Best Centre for Innovation and Entrepreneurship",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q29561136",
+    "country": "Canada",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q96373432",
+    "name": "Berkeley SkyDeck",
+    "website": "http://www.skydeck.vc/",
+    "source": "https://www.wikidata.org/wiki/Q96373432",
+    "country": null,
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q864180",
+    "name": "Bio City Leipzig",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q864180",
+    "country": "Germany",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q19873626",
+    "name": "Blue Startups",
+    "website": "http://www.bluestartups.com/",
+    "source": "https://www.wikidata.org/wiki/Q19873626",
+    "country": "Belgium",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q140669726",
+    "name": "BongoHive",
+    "website": "https://bongohive.co.zm/",
+    "source": "https://www.wikidata.org/wiki/Q140669726",
+    "country": "Zambia",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q139498610",
+    "name": "Botswana Digital and Innovation Hub",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q139498610",
+    "country": "Botswana",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q114244732",
+    "name": "CAP & CO QUADRANT 123",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q114244732",
+    "country": "France",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q114341145",
+    "name": "CAP 1908 Social Innovation Center",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q114341145",
+    "country": "United States",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q22980421",
+    "name": "Caserne Tallandier",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q22980421",
+    "country": "France",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q113377072",
+    "name": "Center for Innovation and Commercialization",
+    "website": "https://www.utrgv.edu/cic/",
+    "source": "https://www.wikidata.org/wiki/Q113377072",
+    "country": "United States",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q115206691",
+    "name": "Centre d’entrepreneuriat de l’Université de Montréal",
+    "website": "https://ceumontreal.ca/",
+    "source": "https://www.wikidata.org/wiki/Q115206691",
+    "country": "Canada",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q142187638",
+    "name": "Claude Startups program",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q142187638",
+    "country": null,
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q103837441",
+    "name": "Climate Innovation Centre (Ghana)",
+    "website": "https://www.ghanacic.org/",
+    "source": "https://www.wikidata.org/wiki/Q103837441",
+    "country": "Ghana",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q142553261",
+    "name": "Collider On The Lot",
+    "website": "https://www.collideronthelot.com/",
+    "source": "https://www.wikidata.org/wiki/Q142553261",
+    "country": null,
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q124713736",
+    "name": "Company Launch",
+    "website": "https://lassonde.utah.edu/launch",
+    "source": "https://www.wikidata.org/wiki/Q124713736",
+    "country": null,
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q106412005",
+    "name": "Creative Destruction Lab",
+    "website": "https://www.creativedestructionlab.com/",
+    "source": "https://www.wikidata.org/wiki/Q106412005",
+    "country": "Canada",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q21580706",
+    "name": "Cybatar",
+    "website": "https://cybatar.vc/",
+    "source": "https://www.wikidata.org/wiki/Q21580706",
+    "country": "South Africa",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q135337197",
+    "name": "Dąbrowski Inkubator Przedsiębiorczości",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q135337197",
+    "country": "Poland",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q136159123",
+    "name": "Digital Transformation Center - Benin",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q136159123",
+    "country": "Benin",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q124299694",
+    "name": "DigitalWell Ventures",
+    "website": "https://digitalwellventures.com/",
+    "source": "https://www.wikidata.org/wiki/Q124299694",
+    "country": null,
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q7385033",
+    "name": "DMZ",
+    "website": "https://dmz.ryerson.ca/",
+    "source": "https://www.wikidata.org/wiki/Q7385033",
+    "country": "Canada",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q85757295",
+    "name": "Dogpatch Labs",
+    "website": "http://www.dogpatchlabs.com/",
+    "source": "https://www.wikidata.org/wiki/Q85757295",
+    "country": "Republic of Ireland",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q142387209",
+    "name": "Dour Al-Riyadah",
+    "website": "https://dour-alriyadah.com/",
+    "source": "https://www.wikidata.org/wiki/Q142387209",
+    "country": "Saudi Arabia",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q100550142",
+    "name": "Edventure",
+    "website": "https://edventure.vc/",
+    "source": "https://www.wikidata.org/wiki/Q100550142",
+    "country": null,
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q141496581",
+    "name": "Elephant Gate",
+    "website": "https://www.elephantgate.co/",
+    "source": "https://www.wikidata.org/wiki/Q141496581",
+    "country": null,
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q5380344",
+    "name": "Enterprise Platform Programme",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q5380344",
+    "country": null,
+    "kind": "incubator"
+  },
+  {
+    "id": "Q21592473",
+    "name": "Entrepreneurs First",
+    "website": "https://www.joinef.com/",
+    "source": "https://www.wikidata.org/wiki/Q21592473",
+    "country": "United Kingdom",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q131542852",
+    "name": "European Business and Innovation Centres",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q131542852",
+    "country": null,
+    "kind": "incubator"
+  },
+  {
+    "id": "Q126956034",
+    "name": "European Space Agency Business Incubation Centre Czech Republic",
+    "website": "https://www.esa-bic.cz/",
+    "source": "https://www.wikidata.org/wiki/Q126956034",
+    "country": "Czech Republic",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q22077760",
+    "name": "Fast Forward",
+    "website": "https://www.ffwd.org/",
+    "source": "https://www.wikidata.org/wiki/Q22077760",
+    "country": "United States",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q141657538",
+    "name": "Fluxus incubator",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q141657538",
+    "country": "France",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q135278491",
+    "name": "Fukuoka Growth Next",
+    "website": "https://growth-next.com/",
+    "source": "https://www.wikidata.org/wiki/Q135278491",
+    "country": "Japan",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q136125901",
+    "name": "Future Studio",
+    "website": "https://www.futurestudio.bj/",
+    "source": "https://www.wikidata.org/wiki/Q136125901",
+    "country": "Benin",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q20539309",
+    "name": "Gener8tor",
+    "website": "http://www.gener8tor.com/",
+    "source": "https://www.wikidata.org/wiki/Q20539309",
+    "country": "United States",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q140782497",
+    "name": "Goatstarter",
+    "website": "https://www.goatstarter.com/",
+    "source": "https://www.wikidata.org/wiki/Q140782497",
+    "country": "Netherlands",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q22077989",
+    "name": "Google ATAP",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q22077989",
+    "country": null,
+    "kind": "incubator"
+  },
+  {
+    "id": "Q138675625",
+    "name": "Google Developers Launchpad",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q138675625",
+    "country": null,
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q137181448",
+    "name": "Greentown Labs",
+    "website": "https://greentownlabs.com/",
+    "source": "https://www.wikidata.org/wiki/Q137181448",
+    "country": "United States",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q121754699",
+    "name": "Gründer Innovationszentrum (GIG Völkermarkt)",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q121754699",
+    "country": "Austria",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q17123441",
+    "name": "Gründerzentrum der RWTH Aachen",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q17123441",
+    "country": null,
+    "kind": "incubator"
+  },
+  {
+    "id": "Q17148689",
+    "name": "HAX Accelerator",
+    "website": "https://www.hax.co/",
+    "source": "https://www.wikidata.org/wiki/Q17148689",
+    "country": "People's Republic of China",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q57697715",
+    "name": "Heavybit",
+    "website": "https://www.heavybit.com/",
+    "source": "https://www.wikidata.org/wiki/Q57697715",
+    "country": "United States",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q17078643",
+    "name": "HiveColab",
+    "website": "https://hivecolab.org/",
+    "source": "https://www.wikidata.org/wiki/Q17078643",
+    "country": "Uganda",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q130395155",
+    "name": "Hub Ashdod",
+    "website": "https://hubashdod.co.il/",
+    "source": "https://www.wikidata.org/wiki/Q130395155",
+    "country": "Israel",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q5928261",
+    "name": "Huddersfield Media Centre project",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q5928261",
+    "country": "United Kingdom",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q127328199",
+    "name": "Iceland Ocean Cluster",
+    "website": "https://sjavarklasinn.is/en/",
+    "source": "https://www.wikidata.org/wiki/Q127328199",
+    "country": "Iceland",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q141470270",
+    "name": "ICUBE UTM",
+    "website": "https://icubeutm.ca/",
+    "source": "https://www.wikidata.org/wiki/Q141470270",
+    "country": "Canada",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q3147850",
+    "name": "Ideon Science Park",
+    "website": "http://www.ideon.se/",
+    "source": "https://www.wikidata.org/wiki/Q3147850",
+    "country": "Sweden",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q140679542",
+    "name": "iHub",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q140679542",
+    "country": "Kenya",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q141704288",
+    "name": "inCoimbra Startup Hub",
+    "website": "https://incoimbra.pt/",
+    "source": "https://www.wikidata.org/wiki/Q141704288",
+    "country": "Portugal",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q135439904",
+    "name": "Incubadora The Rock",
+    "website": "https://therock.pt/",
+    "source": "https://www.wikidata.org/wiki/Q135439904",
+    "country": "Portugal",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q99446434",
+    "name": "Incubateur HEC Paris",
+    "website": "https://builders.hec.fr/incubateur",
+    "source": "https://www.wikidata.org/wiki/Q99446434",
+    "country": "France",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q140323388",
+    "name": "India Accelerator",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q140323388",
+    "country": "India",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q111948552",
+    "name": "Innovation Collaboration Centre",
+    "website": "https://icc.unisa.edu.au/",
+    "source": "https://www.wikidata.org/wiki/Q111948552",
+    "country": "Australia",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q31837229",
+    "name": "Innovations- und Gründerzentrum Biotechnologie Martinsried",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q31837229",
+    "country": "Germany",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q135935406",
+    "name": "Jatropha Hub",
+    "website": "https://jatropha-hub.org/",
+    "source": "https://www.wikidata.org/wiki/Q135935406",
+    "country": "Guinea",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q5583845",
+    "name": "Jigsaw",
+    "website": "https://jigsaw.google.com/",
+    "source": "https://www.wikidata.org/wiki/Q5583845",
+    "country": "United States",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q10542829",
+    "name": "Kalmar Science Park",
+    "website": "https://kalmarsciencepark.se/",
+    "source": "https://www.wikidata.org/wiki/Q10542829",
+    "country": "Sweden",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q30263131",
+    "name": "Karolinska Institutet Innovations (Sweden)",
+    "website": "https://karolinskainnovations.ki.se/en/",
+    "source": "https://www.wikidata.org/wiki/Q30263131",
+    "country": "Sweden",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q107572760",
+    "name": "Katapult",
+    "website": "https://katapult.si/",
+    "source": "https://www.wikidata.org/wiki/Q107572760",
+    "country": "Slovenia",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q65237724",
+    "name": "Kiuas",
+    "website": "https://www.kiuas.com/",
+    "source": "https://www.wikidata.org/wiki/Q65237724",
+    "country": "Finland",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q131577787",
+    "name": "Kivu Entrepreneurs",
+    "website": "https://www.kivuentrepreneurs.com/",
+    "source": "https://www.wikidata.org/wiki/Q131577787",
+    "country": "Democratic Republic of the Congo",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q140680254",
+    "name": "kLab",
+    "website": "https://klab.rw/",
+    "source": "https://www.wikidata.org/wiki/Q140680254",
+    "country": "Rwanda",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q108411759",
+    "name": "La Cocina",
+    "website": "https://lacocinasf.org/",
+    "source": "https://www.wikidata.org/wiki/Q108411759",
+    "country": null,
+    "kind": "incubator"
+  },
+  {
+    "id": "Q136377597",
+    "name": "La Fabrique au Burkina Faso",
+    "website": "https://www.lafabrique-bf.com/",
+    "source": "https://www.wikidata.org/wiki/Q136377597",
+    "country": "Burkina Faso",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q124713446",
+    "name": "Lassonde New Venture Development Center",
+    "website": "https://lassonde.utah.edu/new-venture-development/",
+    "source": "https://www.wikidata.org/wiki/Q124713446",
+    "country": null,
+    "kind": "incubator"
+  },
+  {
+    "id": "Q123188529",
+    "name": "Launchpad LA",
+    "website": "http://launchpad.la/",
+    "source": "https://www.wikidata.org/wiki/Q123188529",
+    "country": "United States",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q116531549",
+    "name": "Le Cargo",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q116531549",
+    "country": "France",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q116736299",
+    "name": "Lipo.ink",
+    "website": "https://lipo.ink/cs",
+    "source": "https://www.wikidata.org/wiki/Q116736299",
+    "country": "Czech Republic",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q141968344",
+    "name": "Lost Astronaut",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q141968344",
+    "country": null,
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q6783960",
+    "name": "MassChallenge",
+    "website": "http://www.masschallenge.org/",
+    "source": "https://www.wikidata.org/wiki/Q6783960",
+    "country": "United States",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q10579154",
+    "name": "Medeon Science Park & Incubator",
+    "website": "https://www.medeon.se/en-us/",
+    "source": "https://www.wikidata.org/wiki/Q10579154",
+    "country": "Sweden",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q6813807",
+    "name": "Meltwater Entrepreneurial School of Technology",
+    "website": "https://meltwater.org/",
+    "source": "https://www.wikidata.org/wiki/Q6813807",
+    "country": "Ghana",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q138332891",
+    "name": "Michigan Innovation Headquarters",
+    "website": "https://mi-hq.com/",
+    "source": "https://www.wikidata.org/wiki/Q138332891",
+    "country": "United States",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q20539265",
+    "name": "Mobile App Business Launchpad Experiment",
+    "website": "http://appacademyaccelerator.com/",
+    "source": "https://www.wikidata.org/wiki/Q20539265",
+    "country": "United States",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q1542190",
+    "name": "Musikpark Mannheim",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q1542190",
+    "country": "Germany",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q47458010",
+    "name": "National Incubation Center",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q47458010",
+    "country": null,
+    "kind": "incubator"
+  },
+  {
+    "id": "Q135261850",
+    "name": "NEW INC",
+    "website": "https://www.newmuseum.org/new-inc/",
+    "source": "https://www.wikidata.org/wiki/Q135261850",
+    "country": null,
+    "kind": "incubator"
+  },
+  {
+    "id": "Q48727340",
+    "name": "New Lab",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q48727340",
+    "country": "United States",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q56293747",
+    "name": "NOI Techpark Südtirol/Alto Adige",
+    "website": "https://noi.bz.it/",
+    "source": "https://www.wikidata.org/wiki/Q56293747",
+    "country": "Italy",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q141610964",
+    "name": "NVIDIA Inception",
+    "website": "https://www.nvidia.com/en-us/startups/",
+    "source": "https://www.wikidata.org/wiki/Q141610964",
+    "country": null,
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q62414538",
+    "name": "Oslo International Hub",
+    "website": "https://oslointernationalhub.com/",
+    "source": "https://www.wikidata.org/wiki/Q62414538",
+    "country": "Norway",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q110606036",
+    "name": "PariSanté Campus",
+    "website": "https://parisantecampus.fr/",
+    "source": "https://www.wikidata.org/wiki/Q110606036",
+    "country": "France",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q22930582",
+    "name": "Pépinière d’entreprises Carthage Innovation",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q22930582",
+    "country": "Tunisia",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q142636410",
+    "name": "PharmStars",
+    "website": "https://www.pharmstars.com/",
+    "source": "https://www.wikidata.org/wiki/Q142636410",
+    "country": null,
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q43080071",
+    "name": "Plug and Play Tech Center",
+    "website": "https://www.plugandplaytechcenter.com/",
+    "source": "https://www.wikidata.org/wiki/Q43080071",
+    "country": "United States",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q12066242",
+    "name": "Portland Incubator Experiment",
+    "website": "http://www.piepdx.com/",
+    "source": "https://www.wikidata.org/wiki/Q12066242",
+    "country": "United States",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q58423005",
+    "name": "Prague Startup Centre",
+    "website": "https://www.praguestartupcentre.cz/",
+    "source": "https://www.wikidata.org/wiki/Q58423005",
+    "country": "Czech Republic",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q86459781",
+    "name": "ProjectTogether",
+    "website": "https://projecttogether.org/",
+    "source": "https://www.wikidata.org/wiki/Q86459781",
+    "country": "Germany",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q108315209",
+    "name": "ProVeg Incubator",
+    "website": "https://provegincubator.com/",
+    "source": "https://www.wikidata.org/wiki/Q108315209",
+    "country": "Germany",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q141538135",
+    "name": "RAISE (accelerator)",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q141538135",
+    "country": "Russia",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q141875819",
+    "name": "Ratan Tata Innovation Hub",
+    "website": "https://rtih.co.in/",
+    "source": "https://www.wikidata.org/wiki/Q141875819",
+    "country": "India",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q10633742",
+    "name": "Reach for Change",
+    "website": "https://reachforchange.org/",
+    "source": "https://www.wikidata.org/wiki/Q10633742",
+    "country": "Sweden",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q142447863",
+    "name": "Rebels Valley",
+    "website": "https://rebelsvalley.com/",
+    "source": "https://www.wikidata.org/wiki/Q142447863",
+    "country": "Poland",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q10660130",
+    "name": "Sahlgrenska Science Park",
+    "website": "https://www.sahlgrenskasciencepark.se/",
+    "source": "https://www.wikidata.org/wiki/Q10660130",
+    "country": "Sweden",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q28406268",
+    "name": "SETsquared",
+    "website": "http://setsquared.co.uk/",
+    "source": "https://www.wikidata.org/wiki/Q28406268",
+    "country": "United Kingdom",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q24236343",
+    "name": "Silicon Savannah",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q24236343",
+    "country": "Kenya",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q136386170",
+    "name": "Sira Labs",
+    "website": "https://www.sira-labs.com/",
+    "source": "https://www.wikidata.org/wiki/Q136386170",
+    "country": null,
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q142408064",
+    "name": "Society for Innovation and Entrepreneurship",
+    "website": "https://www.sineiitb.org/",
+    "source": "https://www.wikidata.org/wiki/Q142408064",
+    "country": "India",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q120280761",
+    "name": "South IT-park",
+    "website": "https://south-itpark.ru/",
+    "source": "https://www.wikidata.org/wiki/Q120280761",
+    "country": "Russia",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q123480062",
+    "name": "South Side Innovation Center",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q123480062",
+    "country": "United States",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q141800216",
+    "name": "SpinUp",
+    "website": "https://spinup.utm.utoronto.ca/",
+    "source": "https://www.wikidata.org/wiki/Q141800216",
+    "country": "Canada",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q7593599",
+    "name": "St John's Innovation Centre",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q7593599",
+    "country": "United Kingdom",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q47500324",
+    "name": "Starburst (Aerospace & Defense)",
+    "website": "https://starburst.aero/",
+    "source": "https://www.wikidata.org/wiki/Q47500324",
+    "country": "France",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q142305784",
+    "name": "Start Hub Program",
+    "website": "https://start-hubprogram.com/",
+    "source": "https://www.wikidata.org/wiki/Q142305784",
+    "country": "France",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q115958501",
+    "name": "Start.coop",
+    "website": "https://www.start.coop/",
+    "source": "https://www.wikidata.org/wiki/Q115958501",
+    "country": null,
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q77963526",
+    "name": "Startplatz",
+    "website": "https://www.startplatz.de/",
+    "source": "https://www.wikidata.org/wiki/Q77963526",
+    "country": "Germany",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q112184758",
+    "name": "Startup Incubator Rijeka",
+    "website": "https://startup.rijeka.hr/",
+    "source": "https://www.wikidata.org/wiki/Q112184758",
+    "country": null,
+    "kind": "incubator"
+  },
+  {
+    "id": "Q16981419",
+    "name": "StartX",
+    "website": "http://startx.stanford.edu/",
+    "source": "https://www.wikidata.org/wiki/Q16981419",
+    "country": "United States",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q123571205",
+    "name": "StartX 241",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q123571205",
+    "country": "Gabon",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q32979361",
+    "name": "Station F",
+    "website": "https://stationf.co/",
+    "source": "https://www.wikidata.org/wiki/Q32979361",
+    "country": "France",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q124614897",
+    "name": "SU Incubator",
+    "website": "https://suholding.se/",
+    "source": "https://www.wikidata.org/wiki/Q124614897",
+    "country": "Sweden",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q65194864",
+    "name": "SUP46",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q65194864",
+    "country": "Sweden",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q113083076",
+    "name": "T Works",
+    "website": "https://tworks.telangana.gov.in/",
+    "source": "https://www.wikidata.org/wiki/Q113083076",
+    "country": "India",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q21503632",
+    "name": "T-Hub",
+    "website": "http://www.t-hub.co/",
+    "source": "https://www.wikidata.org/wiki/Q21503632",
+    "country": "India",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q113954125",
+    "name": "TAF Innovation Base",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q113954125",
+    "country": "Taiwan",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q115694510",
+    "name": "Talrop",
+    "website": "https://talrop.com/",
+    "source": "https://www.wikidata.org/wiki/Q115694510",
+    "country": "India",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q2399506",
+    "name": "Technologie- und Gründerzentrum Oldenburg",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q2399506",
+    "country": "Germany",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q3516946",
+    "name": "Technopark",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q3516946",
+    "country": "Morocco",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q7692685",
+    "name": "Techstars",
+    "website": "http://techstars.com/",
+    "source": "https://www.wikidata.org/wiki/Q7692685",
+    "country": "United States",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q142369232",
+    "name": "Tenex TEKMER",
+    "website": "https://tenex.tr/",
+    "source": "https://www.wikidata.org/wiki/Q142369232",
+    "country": "Turkey",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q134670716",
+    "name": "The Foundry",
+    "website": "https://www.thefoundrybuffalo.org/",
+    "source": "https://www.wikidata.org/wiki/Q134670716",
+    "country": "United States",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q138546881",
+    "name": "The Qube",
+    "website": "https://www.theqube.it/",
+    "source": "https://www.wikidata.org/wiki/Q138546881",
+    "country": "Italy",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q130760649",
+    "name": "Tilitu Lab",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q130760649",
+    "country": "Togo",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q107539633",
+    "name": "TIZ Kirchdorf",
+    "website": "https://www.tiz-kirchdorf.at/",
+    "source": "https://www.wikidata.org/wiki/Q107539633",
+    "country": "Austria",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q135036739",
+    "name": "Tshimologong Precinct",
+    "website": "https://tshimologong.joburg/",
+    "source": "https://www.wikidata.org/wiki/Q135036739",
+    "country": "South Africa",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q128339659",
+    "name": "TUM.ai",
+    "website": "https://www.tum-ai.com/",
+    "source": "https://www.wikidata.org/wiki/Q128339659",
+    "country": "Germany",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q60970605",
+    "name": "Umeå Biotech Incubator",
+    "website": "https://www.ubi.se/",
+    "source": "https://www.wikidata.org/wiki/Q60970605",
+    "country": "Sweden",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q29000719",
+    "name": "Umwelt-Technologisches Gründerzentrum Augsburg",
+    "website": "https://www.u-t-g.de/",
+    "source": "https://www.wikidata.org/wiki/Q29000719",
+    "country": "Germany",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q136776240",
+    "name": "UniPod",
+    "website": "https://unipod.ac.mw/",
+    "source": "https://www.wikidata.org/wiki/Q136776240",
+    "country": null,
+    "kind": "incubator"
+  },
+  {
+    "id": "Q110553317",
+    "name": "University Centre for Incubation-cum-Technology Commercialization",
+    "website": "https://sites.google.com/view/ggsipuedc/ucitc",
+    "source": "https://www.wikidata.org/wiki/Q110553317",
+    "country": "India",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q111296477",
+    "name": "University of Toronto Early-Stage Technology (UTEST)",
+    "website": "https://utest.to/",
+    "source": "https://www.wikidata.org/wiki/Q111296477",
+    "country": "Canada",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q108301400",
+    "name": "UNLOCK Accelerator",
+    "website": "https://www.wikimedia.de/unlock/",
+    "source": "https://www.wikidata.org/wiki/Q108301400",
+    "country": null,
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q61932307",
+    "name": "Uppsala Innovation Centre",
+    "website": "https://uic.se/",
+    "source": "https://www.wikidata.org/wiki/Q61932307",
+    "country": "Sweden",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q7875904",
+    "name": "US Market Access Center",
+    "website": "https://usmarketaccess.com/",
+    "source": "https://www.wikidata.org/wiki/Q7875904",
+    "country": "United States",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q141519879",
+    "name": "UzCombinator",
+    "website": "https://uzcombinator.uz/",
+    "source": "https://www.wikidata.org/wiki/Q141519879",
+    "country": "Uzbekistan",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q66818794",
+    "name": "VIOS",
+    "website": "https://www.vios.ch/",
+    "source": "https://www.wikidata.org/wiki/Q66818794",
+    "country": null,
+    "kind": "incubator"
+  },
+  {
+    "id": "Q78193610",
+    "name": "Volta Ventures",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q78193610",
+    "country": null,
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q136088541",
+    "name": "WaDjoko",
+    "website": "http://www.wadjoko.net/",
+    "source": "https://www.wikidata.org/wiki/Q136088541",
+    "country": "Benin",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q20709896",
+    "name": "Ward 4",
+    "website": "http://www.ward4mke.com/",
+    "source": "https://www.wikidata.org/wiki/Q20709896",
+    "country": "United States",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q2554773",
+    "name": "WeiberWirtschaft",
+    "website": "https://weiberwirtschaft.de/",
+    "source": "https://www.wikidata.org/wiki/Q2554773",
+    "country": "Germany",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q139964183",
+    "name": "Women in Tech Accelerator Program",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q139964183",
+    "country": null,
+    "kind": "incubator"
+  },
+  {
+    "id": "Q29157789",
+    "name": "XPORT Business Accelerator",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q29157789",
+    "country": null,
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q2616400",
+    "name": "Y Combinator",
+    "website": "http://www.ycombinator.com/",
+    "source": "https://www.wikidata.org/wiki/Q2616400",
+    "country": "United States",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q63194061",
+    "name": "York Entrepreneurship Development Institute",
+    "website": "https://www.yedinstitute.org/",
+    "source": "https://www.wikidata.org/wiki/Q63194061",
+    "country": "Canada",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q126085064",
+    "name": "Youth Innovation Hub, Ashdod",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q126085064",
+    "country": "Israel",
+    "kind": "accelerator"
+  },
+  {
+    "id": "Q114568427",
+    "name": "Zabel Yesayan Agribusiness Center",
+    "website": "https://icare.am/zyac/",
+    "source": "https://www.wikidata.org/wiki/Q114568427",
+    "country": "Armenia",
+    "kind": "incubator"
+  },
+  {
+    "id": "Q19915882",
+    "name": "Фабрика",
+    "website": null,
+    "source": "https://www.wikidata.org/wiki/Q19915882",
+    "country": "Russia",
+    "kind": "incubator"
+  }
+]

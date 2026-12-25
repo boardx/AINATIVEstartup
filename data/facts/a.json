@@ -1,0 +1,186 @@
+[
+  {
+    "website": "https://datapoem.ai/",
+    "kind": "team",
+    "value": "创始人 Bharath Gaddam，AI 负责人 Shashank Gavel",
+    "date": null,
+    "source": "https://datapoem.ai/about",
+    "detail": null
+  },
+  {
+    "website": "https://rippleworx.com/",
+    "kind": "team",
+    "value": "时任首席执行官 Angie Sandritter",
+    "date": null,
+    "source": "https://atdc.org/announcing-atdc-class-of-2025/",
+    "detail": "2025 届结业公告所列职务"
+  },
+  {
+    "website": "https://terzo.ai/",
+    "kind": "team",
+    "value": "联合创始人兼首席执行官 Brandon Card，联合创始人兼首席客户技术官 Pradeep Thangavel",
+    "date": null,
+    "source": "https://terzo.ai/about-us",
+    "detail": null
+  },
+  {
+    "website": "https://airedefined.com/",
+    "kind": "event",
+    "value": "仿真训练技术公司 CM Labs 宣布收购 AI Redefined。",
+    "date": "2025-05-01",
+    "source": "https://cm-labs.com/en/news/cm-labs-acquires-ai-redefined-building-on-its-track-record-of-innovation/",
+    "detail": null
+  },
+  {
+    "website": "https://pathsynch.com/",
+    "kind": "team",
+    "value": "结业展示列名的创始人 Charles Berry",
+    "date": null,
+    "source": "https://pcampatl.com/event/demo-day-graduation-party-it-takes-a-village-pre-accelerator-15/",
+    "detail": null
+  },
+  {
+    "website": "https://www.atlasnova.ai/",
+    "kind": "team",
+    "value": "项目团队成员包括 Xing Wen、Michael Wohlert",
+    "date": null,
+    "source": "https://skydeck.berkeley.edu/batch19/",
+    "detail": "伯克利 SkyDeck 第 19 批展示日团队名单，页面未逐一标注职务"
+  },
+  {
+    "website": "https://bicameral.io/",
+    "kind": "team",
+    "value": "项目团队成员包括 Alex Dulisse、Daniel Pravich",
+    "date": null,
+    "source": "https://skydeck.berkeley.edu/batch19/",
+    "detail": "伯克利 SkyDeck 第 19 批展示日团队名单，页面未逐一标注职务"
+  },
+  {
+    "website": "https://www.clearpol.com/",
+    "kind": "team",
+    "value": "项目团队成员包括 Arash Hosseini Jafari、Faddy Sunna",
+    "date": null,
+    "source": "https://skydeck.berkeley.edu/batch19/",
+    "detail": "伯克利 SkyDeck 第 19 批展示日团队名单，页面未逐一标注职务"
+  },
+  {
+    "website": "https://www.cloudidr.com/",
+    "kind": "team",
+    "value": "项目团队成员包括 Khursheed Hassan",
+    "date": null,
+    "source": "https://skydeck.berkeley.edu/batch19/",
+    "detail": "伯克利 SkyDeck 第 19 批展示日团队名单，页面未逐一标注职务"
+  },
+  {
+    "website": "https://www.d-sole.com/",
+    "kind": "team",
+    "value": "项目团队成员包括 Saisri Akondi、Jehan Yang",
+    "date": null,
+    "source": "https://skydeck.berkeley.edu/batch19/",
+    "detail": "伯克利 SkyDeck 第 19 批展示日团队名单，页面未逐一标注职务"
+  },
+  {
+    "website": "https://www.enkryptai.com/",
+    "kind": "team",
+    "value": "项目团队成员包括 Sahil Agarwal、Prashanth Harshangi",
+    "date": null,
+    "source": "https://skydeck.berkeley.edu/batch19/",
+    "detail": "伯克利 SkyDeck 第 19 批展示日团队名单，页面未逐一标注职务"
+  },
+  {
+    "website": "https://fastyr.ai/",
+    "kind": "team",
+    "value": "项目团队成员包括 Damon Guzman、Rafiul Mahdi、Qasim K",
+    "date": null,
+    "source": "https://skydeck.berkeley.edu/batch19/",
+    "detail": "伯克利 SkyDeck 第 19 批展示日团队名单，页面未逐一标注职务"
+  },
+  {
+    "website": "https://www.feedbackintelligence.ai/",
+    "kind": "team",
+    "value": "项目团队成员包括 Chinar Movsisyan、Stefan Radisavljevic、Erik Harutyunyan",
+    "date": null,
+    "source": "https://skydeck.berkeley.edu/batch19/",
+    "detail": "伯克利 SkyDeck 第 19 批展示日团队名单，页面未逐一标注职务"
+  },
+  {
+    "website": "https://www.greaten.ai/",
+    "kind": "team",
+    "value": "项目团队成员包括 Harvey Hongwei Li、Joe Zhou",
+    "date": null,
+    "source": "https://skydeck.berkeley.edu/batch19/",
+    "detail": "伯克利 SkyDeck 第 19 批展示日团队名单，页面未逐一标注职务"
+  },
+  {
+    "website": "https://www.guepard.run/",
+    "kind": "team",
+    "value": "项目团队成员包括 Koutheir Cherni、Ghassen Menaouar、Hani Chalouati",
+    "date": null,
+    "source": "https://skydeck.berkeley.edu/batch19/",
+    "detail": "伯克利 SkyDeck 第 19 批展示日团队名单，页面未逐一标注职务"
+  },
+  {
+    "website": "https://leadsales.io/",
+    "kind": "team",
+    "value": "项目团队成员包括 Roby Peñacastro、David Villa",
+    "date": null,
+    "source": "https://skydeck.berkeley.edu/batch19/",
+    "detail": "伯克利 SkyDeck 第 19 批展示日团队名单，页面未逐一标注职务"
+  },
+  {
+    "website": "https://www.metalearner.ai/",
+    "kind": "team",
+    "value": "项目团队成员包括 Kevin Good、Ting Hui Lim、Jose Manuel Lama Morel、Rafael Nicolas Fermin Cota",
+    "date": null,
+    "source": "https://skydeck.berkeley.edu/batch19/",
+    "detail": "伯克利 SkyDeck 第 19 批展示日团队名单，页面未逐一标注职务"
+  },
+  {
+    "website": "https://www.plaidsemi.com/",
+    "kind": "team",
+    "value": "项目团队成员包括 Pratik Nimbalkar、Lakshmi Narasimha V",
+    "date": null,
+    "source": "https://skydeck.berkeley.edu/batch19/",
+    "detail": "伯克利 SkyDeck 第 19 批展示日团队名单，页面未逐一标注职务"
+  },
+  {
+    "website": "https://quotr.io/",
+    "kind": "team",
+    "value": "项目团队成员包括 Hanyang Liu、Junzhe Shi",
+    "date": null,
+    "source": "https://skydeck.berkeley.edu/batch19/",
+    "detail": "伯克利 SkyDeck 第 19 批展示日团队名单，页面未逐一标注职务"
+  },
+  {
+    "website": "https://selfr.ai/",
+    "kind": "team",
+    "value": "项目团队成员包括 Nour Lake、Naim Kosayyer",
+    "date": null,
+    "source": "https://skydeck.berkeley.edu/batch19/",
+    "detail": "伯克利 SkyDeck 第 19 批展示日团队名单，页面未逐一标注职务"
+  },
+  {
+    "website": "https://ekos.ai/",
+    "kind": "team",
+    "value": "创始人 Melis Dural",
+    "date": null,
+    "source": "https://www.bluestartups.com/blog/meet-the-founders-of-cohort-16/",
+    "detail": null
+  },
+  {
+    "website": "https://www.threadscribe.ai/",
+    "kind": "team",
+    "value": "创始人 Mat Goldsborough",
+    "date": null,
+    "source": "https://www.bluestartups.com/blog/meet-the-founders-of-cohort-16/",
+    "detail": null
+  },
+  {
+    "website": "https://www.boxladder.co.kr/",
+    "kind": "team",
+    "value": "创始人 Michael Choi",
+    "date": null,
+    "source": "https://www.bluestartups.com/blog/meet-the-founders-of-cohort-16/",
+    "detail": null
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "Q112184758",
+    "result": "no-list",
+    "note": "里耶卡公布了第 16 届进入 2025 年展示日的七支队伍，但尚未核实有明确 AI 业务和官网的入营企业。",
+    "source": "https://startup.rijeka.hr/novosti/zavrseno-drugo-programsko-vijece-u-finale-ide-sedam-timova",
+    "extra": "https://startup.rijeka.hr/index.php/novosti/prva-etapa-odradena-u-inkubacijskom-programu-ostaje-11-timova-1",
+    "programs": []
+  },
+  {
+    "id": "Q16981419",
+    "result": "found",
+    "note": "斯坦福创业者社区 StartX 逐家公司标注批次，已核实 2024 至 2026 年部分春、夏和秋季成员。",
+    "source": "https://web.startx.com/community?6a151520_page=13",
+    "extra": "https://web.startx.com/faqs",
+    "programs": [
+      "StartX"
+    ]
+  },
+  {
+    "id": "Q123571205",
+    "result": "no-list",
+    "note": "加蓬 Ogooué Labs 的 StartX 241 获 Cofina 支持。2024 年报道披露了计划目标，未给出可核验的 AI 公司名单。",
+    "source": "https://www.union.sonapresse.com/fr/pme-cofina-decaisse-250-millions-pour-startx-241-dogooue-labs",
+    "extra": "https://www.afd.fr/fr/actualites/au-gabon-un-incubateur-pour-attirer-les-start-de-lafrique-francophone",
+    "programs": []
+  },
+  {
+    "id": "Q32979361",
+    "result": "found",
+    "note": "巴黎 STATION F 于 2026 年推出 F/ai，已核实部分入营公司。该项目未覆盖 2024、2025 年的其他驻站计划。",
+    "source": "https://stationf.co/news/nvidia",
+    "extra": "https://stationf.co/news/fai-newpartners",
+    "programs": [
+      "STATION F F/ai"
+    ]
+  },
+  {
+    "id": "Q124614897",
+    "result": "inactive",
+    "note": "斯德哥尔摩大学控股公司 2024 年报披露，SU Inkubator AB 自 2022 年起未开展运营，2024 年决定启动清算。",
+    "source": "https://suholding.se/wp-content/uploads/2025/05/Arsredovisning-SU-Holding-2024.pdf#page=2",
+    "extra": null,
+    "programs": []
+  },
+  {
+    "id": "Q65194864",
+    "result": "other",
+    "note": "原 SUP46 现以 Startup People 运营创业者社区，公开的会员与校友名单无法确定 2024 至 2026 年入营批次。",
+    "source": "https://www.startuppeople.com/",
+    "extra": "https://thepark.se/welcome-startup-people-sup-to-the-park-forskaren/",
+    "programs": []
+  },
+  {
+    "id": "Q113083076",
+    "result": "no-list",
+    "note": "特伦甘纳邦 T-Works 提供原型验证和产品开发指导。2024 至 2026 年公开计划页未列出可确认的 AI 入营团队。",
+    "source": "https://tworks.telangana.gov.in/startup-programs",
+    "extra": "https://tworks.telangana.gov.in/about-us",
+    "programs": []
+  },
+  {
+    "id": "Q21503632",
+    "result": "found",
+    "note": "海得拉巴 T-Hub 与 Hexagon 的 2024 年 LAB32 录取公告列出 12 家企业，已按产品证据筛选。其他年份尚待核实。",
+    "source": "https://www.t-hub.co/news/t-hub-and-hexagon-selects-12-startups-for-lab32-cohort-driving-innovation-in-ai-and-digital-reality",
+    "extra": "https://government.economictimes.indiatimes.com/news/technology/driving-innovation-in-ai-and-digital-reality-t-hub-hexagon-select-12-startups-for-lab32-cohort/107716234",
+    "programs": [
+      "T-Hub LAB32 × Hexagon"
+    ]
+  },
+  {
+    "id": "Q113954125",
+    "result": "other",
+    "note": "台北空总园区转为台湾当代文化实验场。2024 至 2026 年资料侧重文化实验、修复和艺术计划，未确认 AI 企业孵化批次。",
+    "source": "https://clab.org.tw/about",
+    "extra": "https://skyward.com.tw/statement",
+    "programs": []
+  },
+  {
+    "id": "Q115694510",
+    "result": "no-list",
+    "note": "印度喀拉拉邦 Talrop 在 2025 年介绍了创业共建体系及深科技实验室，未查到带入营年份的 AI 项目清单。",
+    "source": "https://talrop.com/about",
+    "extra": "https://www.talrop.com/",
+    "programs": []
+  },
+  {
+    "id": "Q2399506",
+    "result": "found",
+    "note": "奥尔登堡 TGO 在 2025 年 12 月发布 GO! 第 16 批展示名单，包含工程施工和法律领域的 AI 工具，其他批次尚待补全。",
+    "source": "https://www.tgo-online.de/presse/startup-spotlight-oldenburg-dezember-2025",
+    "extra": "https://www.gruenden-oldenburg.de/go-start-up-zentrum",
+    "programs": [
+      "GO! Startup Accelerator Oldenburg"
+    ]
+  },
+  {
+    "id": "Q3516946",
+    "result": "no-list",
+    "note": "摩洛哥 Technopark 公布了 TechnoVentures 第二期招募和孵化服务，未核实 2024 至 2026 年按公司列出的 AI 录取结果。",
+    "source": "https://www.technopark.ma/%F0%9F%9A%80-technoventures-ouvre-les-candidatures-pour-sa-2%E1%B5%89-cohorte/",
+    "extra": "https://www.technopark.ma/services-accompagnement/",
+    "programs": []
+  },
+  {
+    "id": "Q7692685",
+    "result": "found",
+    "note": "已核实 2024 至 2026 年多期 Techstars 公告，涵盖伦敦、东京、纽约和多项垂直加速计划，尚未覆盖全部地区和批次。",
+    "source": "https://www.techstars.com/newsroom/introducing-techstars-fall-2026-accelerator-class",
+    "extra": "https://www.techstars.com/newsroom/announcing-the-techstars-london-2025-cohort",
+    "programs": [
+      "Techstars AI Health Baltimore",
+      "Techstars Alabama EnergyTech Accelerator",
+      "Techstars Boston Accelerator",
+      "Techstars Boulder Accelerator",
+      "Techstars Future of Food Powered by Ecolab",
+      "Techstars Healthcare Accelerator powered by Permanente Medicine Mid-Atlantic States",
+      "Techstars Los Angeles Accelerator powered by JP Morgan",
+      "Techstars New York City Accelerator",
+      "Techstars Tokyo Accelerator (Japan)",
+      "Techstars London Accelerator",
+      "ABN AMRO + Techstars Future of Finance Accelerator"
+    ]
+  },
+  {
+    "id": "Q142369232",
+    "result": "no-list",
+    "note": "土耳其埃斯基谢希尔的 Tenex TEKMER 标明 2026 年创立期，重点是能源技术与软件。尚未核实具体入驻 AI 团队。",
+    "source": "https://tenex.tr/",
+    "extra": "https://tenex.tr/sss/",
+    "programs": []
+  },
+  {
+    "id": "Q134670716",
+    "result": "no-list",
+    "note": "美国布法罗 The Foundry 设有小企业孵化和产品实验室。2024 至 2026 年项目介绍尚不足以确认 AI 公司及批次。",
+    "source": "https://www.thefoundrybuffalo.org/business-incubation",
+    "extra": "https://www.thefoundrybuffalo.org/business-labs",
+    "programs": []
+  },
+  {
+    "id": "Q138546881",
+    "result": "no-list",
+    "note": "意大利 The Qube 介绍了 2025 年结束的第二轮 Calliope 孵化计划，未核实其中具备独立官网的 AI 创业公司。",
+    "source": "https://www.theqube.it/al-via-il-secondo-ciclo-del-percorso-calliope/",
+    "extra": "https://www.theqube.it/about-us/",
+    "programs": []
+  },
+  {
+    "id": "Q130760649",
+    "result": "no-list",
+    "note": "多哥卡拉的 Tilitu Lab 举办创业培训。2025 年结业报道列出学员规模，未披露可核对的 AI 企业名单。",
+    "source": "https://www.cabinetacte.com/blog/Formation-Emploi-Entrepreneuriat",
+    "extra": "https://leconomistedutogo.tg/a-kara-tilitu-lab-outille-les-entrepreneurs/",
+    "programs": []
+  },
+  {
+    "id": "Q107539633",
+    "result": "no-list",
+    "note": "奥地利 TIZ Kirchdorf 的 JTF 项目披露了 2026 年创新辅导安排，未核实对应 AI 企业和入营时间。",
+    "source": "https://tiz-kirchdorf.at/jtf/",
+    "extra": "https://tiz-kirchdorf.at/kontakt/",
+    "programs": []
+  },
+  {
+    "id": "Q135036739",
+    "result": "found",
+    "note": "金山大学确认 Tshimologong 执行爱尔兰南非科技挑战赛。已核实 2025 年两家进入预加速环节的 AI 公司，其他年度待补。",
+    "source": "https://www.wits.ac.za/news/latest-news/research-news/2025/2025-11/winners-of-irish-tech-challenge-sa-2025-announced.html",
+    "extra": "https://www.wits.ac.za/media/wits-university/about-wits/documents/wits-sdg-report2025.pdf#page=62",
+    "programs": [
+      "Irish Tech Challenge South Africa"
+    ]
+  },
+  {
+    "id": "Q128339659",
+    "result": "no-list",
+    "note": "TUM.ai 记录了 CarthAgents 获得 2026 年 7 月 ELAB 决赛冠军。创始人证实其审计 AI 业务，尚未核实独立企业官网。",
+    "source": "https://www.tum-ai.com/e-lab",
+    "extra": "https://www.linkedin.com/posts/hedi-chehaidar_we-won-the-tumai-e-lab-50-last-friday-activity-7483331617466335232-UP0A",
+    "programs": []
+  },
+  {
+    "id": "Q60970605",
+    "result": "no-list",
+    "note": "于默奥生物技术孵化器 2025 年报道了 ProTest Diagnostics 的 AI 项目，但孵化关系早于此次资助，未确认其在目标年份入营。",
+    "source": "https://www.ubi.se/news/receives-wada-grant-to-uncover-blood-doping-with-ai/",
+    "extra": "https://www.ubi.se/about-us/",
+    "programs": []
+  },
+  {
+    "id": "Q29000719",
+    "result": "no-list",
+    "note": "奥格斯堡 UTG 为环境科技企业提供空间和创业支持。2024 至 2026 年的办公场地信息不足以认定 AI 公司入营。",
+    "source": "https://u-t-g.de/",
+    "extra": "https://u-t-g.de/gruenderzentrum-augsburg/",
+    "programs": []
+  },
+  {
+    "id": "Q136776240",
+    "result": "no-list",
+    "note": "马拉维 UniPod 设有创业培育空间和会员服务，尚未核实 2024 至 2026 年 AI 创业团队的入选公告。",
+    "source": "https://unipod.ac.mw/spaces/business-nursery",
+    "extra": "https://unipod.ac.mw/membership",
+    "programs": []
+  },
+  {
+    "id": "Q110553317",
+    "result": "no-list",
+    "note": "印度 GGSIPU 的 UCITC 负责校内技术商业化。查到校方介绍和早期年报，未能核实 2024 至 2026 年 AI 项目入选名单。",
+    "source": "https://sites.google.com/view/ggsipuedc/academics/university-centres",
+    "extra": "https://www.ipu.ac.in/Pubinfo2024/AQAR212022.pdf#page=55",
+    "programs": []
+  },
+  {
+    "id": "Q111296477",
+    "result": "found",
+    "note": "多伦多大学 Connaught 基金明确标注了 2024 年 UTEST 获选企业。2026 年投资人活动同时展示往届项目，未据此推断新入营年份。",
+    "source": "https://connaught.research.utoronto.ca/researchers",
+    "extra": "https://entrepreneurs.utoronto.ca/event/utest-investor-days-2026/",
+    "programs": [
+      "University of Toronto Early Stage Technology (UTEST)"
+    ]
+  },
+  {
+    "id": "Q108301400",
+    "result": "inactive",
+    "note": "德国维基媒体协会官网注明 UNLOCK 加速器在 2023 年停止。旧届开放知识项目未计入 2024 至 2026 年。",
+    "source": "https://www.wikimedia.de/unlock/",
+    "extra": "https://www.wikimedia.de/unlock/unlock-blog/pausing-unlock-accelerator/",
+    "programs": []
+  },
+  {
+    "id": "Q61932307",
+    "result": "found",
+    "note": "瑞典乌普萨拉创新中心发布了 2025 和 2026 年 UIC Accelerate 录取名单，已核实仓储、农产品和废弃物管理方向。",
+    "source": "https://uic.se/en/three-innovative-uppsala-based-startups-join-the-uic-accelerate-program/",
+    "extra": "https://uic.se/en/three-innovative-startups-accepted-into-local-accelerator-program/",
+    "programs": [
+      "UIC Accelerate"
+    ]
+  },
+  {
+    "id": "Q7875904",
+    "result": "no-list",
+    "note": "US Market Access Center 组织硅谷市场拓展和投资人展示活动。未能把 2024 至 2026 年参展企业逐一对应到正式加速批次。",
+    "source": "https://usmarketaccess.com/us-market-access-programs/government-programs/go-global-silicon-valley-ggsv/",
+    "extra": "https://luma.com/bcae9cyn",
+    "programs": []
+  },
+  {
+    "id": "Q141519879",
+    "result": "found",
+    "note": "乌兹别克斯坦 UzCombinator 发布了 2026 年前两期路演和创业者信息。已按公司核实部分 AI 成员，首期意向出资未记作融资到账。",
+    "source": "https://uzcombinator.uz/en/news/uzcombinator-yoslarimiz-startaplariga-3-milliondan-ortiq-investitsiya-jalb-qilin",
+    "extra": "https://uzcombinator.uz/en/news/hozircha-startaplarimiz-975-000-investitsiya-jalb-qilishdi-hozircha",
+    "programs": [
+      "UzCombinator"
+    ]
+  },
+  {
+    "id": "Q66818794",
+    "result": "unresolved",
+    "note": "VIOS 名称及瑞士域名线索不足以核实运营主体。未找到能对应同一机构的 2024 至 2026 年项目公告。",
+    "source": null,
+    "extra": null,
+    "programs": []
+  },
+  {
+    "id": "Q78193610",
+    "result": "other",
+    "note": "比荷卢地区的 Volta Ventures 官网将其定位为 B2B 软件种子期投资基金，未将 2024 至 2026 年投资组合推定为加速器批次。",
+    "source": "https://volta.ventures/",
+    "extra": null,
+    "programs": []
+  },
+  {
+    "id": "Q136088541",
+    "result": "unresolved",
+    "note": "可核实 WaDjoko 曾在贝宁提供联合办公与孵化服务。尚未找到 2024 至 2026 年足以确认运营状态和 AI 成员的公告。",
+    "source": "https://www.afrikatech.com/start-business/wadjoko-new-coworking-space-and-startup-incubator-opens-its-doors-in-benin/?lang=en",
+    "extra": null,
+    "programs": []
+  },
+  {
+    "id": "Q20709896",
+    "result": "other",
+    "note": "密尔沃基 Ward 4 为 2025 年 Founders Day 提供场地。活动信息无法确认该场地独立运营 AI 孵化批次。",
+    "source": "https://www.thefounder.community/events/founders-day-2-c6t9r-7bpsg",
+    "extra": "https://www.linkedin.com/posts/mkestartup-news_founders-day-at-ward4-presented-by-mke-tech-activity-7168737302612041730-JBqh",
+    "programs": []
+  },
+  {
+    "id": "Q2554773",
+    "result": "no-list",
+    "note": "柏林 WeiberWirtschaft 在 2026 年回顾女性创业咨询服务。咨询客户和园区租户的身份无法确定入营年份。",
+    "source": "https://www.weiberwirtschaft.de/news/artikel/20-jahre-gruenderinnenzentrale-in-der-weiberwirtschaft-und-die-frage-warum-frauen-immer-noch-seltener-gruenden",
+    "extra": "https://weiberwirtschaft.de/kontakt/ansprechpartnerinnen",
+    "programs": []
+  },
+  {
+    "id": "Q139964183",
+    "result": "found",
+    "note": "博茨瓦纳渣打银行女性科技加速计划公布了 2026 年获奖企业，已核实其中的农业 AI 公司。2025 年入选者的产品证据仍待补充。",
+    "source": "https://www.bwtechzone.com/2026/10/2026-graduates-honoured-as-standard.html",
+    "extra": "https://entrepreneurs.co.bw/top-15-women-entrepreneurs-selected-for-women-in-tech-botswana-2025-cohort/",
+    "programs": [
+      "Women in Tech Botswana"
+    ]
+  },
+  {
+    "id": "Q29157789",
+    "result": "no-list",
+    "note": "布拉格经济大学 xPORT 公布了 2026 年秋季开始的三个月创业计划。招募和课程时间表未能确认 AI 参营企业。",
+    "source": "https://xport.cz/pro-podnikatele/",
+    "extra": "https://xport.cz/",
+    "programs": []
+  },
+  {
+    "id": "Q2616400",
+    "result": "found",
+    "note": "已按 YC 公司档案和项目公告核实 2024 至 2026 年部分批次的 AI 企业。展示日安排仅用于核对年份。",
+    "source": "https://www.ycombinator.com/companies",
+    "extra": "https://www.ycombinator.com/blog/2026-demo-days",
+    "programs": [
+      "Y Combinator (YC)"
+    ]
+  },
+  {
+    "id": "Q63194061",
+    "result": "no-list",
+    "note": "多伦多 YEDI 发表了 2025 年两场孵化器创业展示会回顾，但尚未从中确认有独立官网的 AI 成员。",
+    "source": "https://yedi.ca/a-full-house-of-innovation-highlights-from-yedis-2025-incubator-venture-fair/",
+    "extra": "https://yedi.ca/mission-driven-innovation-in-action-yedis-not-for-profit-venture-fair-2/",
+    "programs": []
+  },
+  {
+    "id": "Q126085064",
+    "result": "other",
+    "note": "以色列阿什杜德的创新中心设于 Uziel 社区中心，2024 年面向青少年开放。未核实独立 AI 企业孵化批次。",
+    "source": "https://www.kan-ashdod.co.il/news/133634",
+    "extra": null,
+    "programs": []
+  },
+  {
+    "id": "Q114568427",
+    "result": "no-list",
+    "note": "亚美尼亚 ZYAC 列出早期农业创业团队。公开资料尚不足以同时核对 AI 产品和 2024 至 2026 年的入营时间。",
+    "source": "https://icare.am/zyac-agrihub-startups/",
+    "extra": "https://icare.am/zyac/",
+    "programs": []
+  },
+  {
+    "id": "Q19915882",
+    "result": "other",
+    "note": "此处指加里宁格勒康德大学的 Фабрика 科技园。校方报道的是机器人等实验室研究，未核实 2024 至 2026 年独立 AI 企业入营。",
+    "source": "https://kantiana.ru/science/fabrika/",
+    "extra": "https://kantiana.ru/news/gubernator-aleksey-besprozvannykh-obshchaetsya-s-uchenymi-ntp-fabrika-umnyy-tekstil-almazy-dlya-sinkh/",
+    "programs": []
+  }
+]

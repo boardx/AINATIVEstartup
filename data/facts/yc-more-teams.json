@@ -1,0 +1,890 @@
+[
+  {
+    "website": "https://www.ragas.io/",
+    "kind": "team",
+    "value": "联合创始人包括 Shahul ES、Jithin James",
+    "date": null,
+    "source": "https://analyticsindiamag.com/ai-startups/this-yc-backed-bengaluru-ai-startup-is-powering-aws-microsoft-databricks-and-moodys-with-5-mn-monthly-evaluations",
+    "detail": null
+  },
+  {
+    "website": "https://www.relari.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Yi Zhang、Pasquale Antonante",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/relari",
+    "detail": null
+  },
+  {
+    "website": "https://www.maihem.com/",
+    "kind": "team",
+    "value": "Max Ahrens（联合创始人兼首席执行官）",
+    "date": null,
+    "source": "https://www.chatbotsummit.com/speaker/maxahrens",
+    "detail": null
+  },
+  {
+    "website": "https://tensorfuse.io/",
+    "kind": "team",
+    "value": "Samagra Sharma（创始人）",
+    "date": null,
+    "source": "https://tensorfuse.io/docs/authors/samagra-sharma",
+    "detail": null
+  },
+  {
+    "website": "https://www.respan.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Andy Li、Raymond Huang、Hendrix Liu",
+    "date": null,
+    "source": "https://www.respan.ai/articles/respan-vs-langsmith",
+    "detail": null
+  },
+  {
+    "website": "https://reducto.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Adit Abraham（首席执行官）、Raunak Chowdhuri（首席技术官）",
+    "date": null,
+    "source": "https://www.prnewswire.com/news-releases/reducto-raises-75m-series-b-to-define-the-future-of-ai-document-intelligence-302581462.html",
+    "detail": null
+  },
+  {
+    "website": "https://guidelabs.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Julius Adebayo（首席执行官）、Aya Ismail（CSO）",
+    "date": null,
+    "source": "https://guidelabs.ai/post/block-causal-diffusion-language-model/",
+    "detail": null
+  },
+  {
+    "website": "https://www.getzep.com/",
+    "kind": "team",
+    "value": "Daniel Chalef（创始人兼首席执行官）",
+    "date": null,
+    "source": "https://www.getzep.com/blog/llm-structured-data-extraction/",
+    "detail": null
+  },
+  {
+    "website": "https://datacurve.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Serena Ge、Charley Lee",
+    "date": null,
+    "source": "https://betakit.com/meet-the-y-combinator-winter-2024-cohort-startups-with-canadian-roots/",
+    "detail": null
+  },
+  {
+    "website": "https://momentic.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Wei-Wei Wu、Jeff An",
+    "date": null,
+    "source": "https://www.standardcap.com/changelog/post/momentic-series-a-led-by-standard-capital",
+    "detail": null
+  },
+  {
+    "website": "https://www.usetusk.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Marcel Tan（首席执行官）、Sohil Kshirsagar（首席技术官）",
+    "date": null,
+    "source": "https://blog.usetusk.ai/about",
+    "detail": null
+  },
+  {
+    "website": "https://www.openmart.ai/",
+    "kind": "team",
+    "value": "Richard He（创始人兼首席执行官）",
+    "date": null,
+    "source": "https://foundersbrief.beehiiv.com/p/richardhe",
+    "detail": null
+  },
+  {
+    "website": "https://www.octolane.com/",
+    "kind": "team",
+    "value": "联合创始人包括 One Chowdhury（首席执行官）、Md Abdul Halim Rafi（首席技术官）",
+    "date": null,
+    "source": "https://pulse2.com/octolane-profile-one-chowdhury-interview/",
+    "detail": null
+  },
+  {
+    "website": "https://www.arini.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Abdul Jamjoom（首席执行官）、Rami Rustom（首席技术官）",
+    "date": null,
+    "source": "https://www.arini.ai/about-us",
+    "detail": null
+  },
+  {
+    "website": "https://argon-ai.com/",
+    "kind": "team",
+    "value": "Samy Danesh（首席执行官）",
+    "date": null,
+    "source": "https://www.axios.com/pro/biotech-deals/2025/07/02/argon-ai-raises-seed-drug-development-software",
+    "detail": null
+  },
+  {
+    "website": "https://offdeal.io/",
+    "kind": "team",
+    "value": "联合创始人包括 Ori Eldarov（首席执行官）、Alston Lin（首席技术官）",
+    "date": null,
+    "source": "https://offdeal.io/team",
+    "detail": null
+  },
+  {
+    "website": "https://circleback.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Ali Haghani（首席执行官）、Kevin Jacyna（首席产品官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/circleback",
+    "detail": null
+  },
+  {
+    "website": "https://www.tryrisotto.com/",
+    "kind": "team",
+    "value": "Aron Solberg（联合创始人兼首席执行官）",
+    "date": null,
+    "source": "https://blog.connectively.us/aron-solberg-co-founder-ceo-risotto/",
+    "detail": null
+  },
+  {
+    "website": "https://phospho.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Paul-Louis Venard（首席执行官）、Pierre-Louis Biojout（首席技术官）",
+    "date": null,
+    "source": "https://www.frenchtechjournal.com/seed-of-the-week-phospho/",
+    "detail": null
+  },
+  {
+    "website": "https://www.toma.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Monik Pamecha（首席执行官）、Anthony Krivonos",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/toma",
+    "detail": null
+  },
+  {
+    "website": "https://www.inspectmind.ai/",
+    "kind": "team",
+    "value": "Aakash Prasad（创始人兼首席执行官）",
+    "date": null,
+    "source": "https://www.inspectmind.ai/about",
+    "detail": null
+  },
+  {
+    "website": "https://getalai.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Anmol Sood、Krishna Gupta",
+    "date": null,
+    "source": "https://fondo.com/blog/alai-launches",
+    "detail": null
+  },
+  {
+    "website": "https://www.artisan.co/",
+    "kind": "team",
+    "value": "联合创始人包括 Jaspar Carmichael-Jack、Sam Stallings",
+    "date": null,
+    "source": "https://techcrunch.com/2025/04/09/artisan-the-stop-hiring-humans-ai-agent-startup-raises-25m-and-is-still-hiring-humans/",
+    "detail": null
+  },
+  {
+    "website": "https://www.greptile.com/",
+    "kind": "team",
+    "value": "Daksh Gupta（联合创始人兼首席执行官）",
+    "date": null,
+    "source": "https://openai.com/index/greptile-code-review-codex-astra/",
+    "detail": null
+  },
+  {
+    "website": "https://www.taxgpt.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Kashif Ali（首席执行官）、Isabella Maceda-Ali（首席技术官）",
+    "date": null,
+    "source": "https://www.taxgpt.com/about",
+    "detail": null
+  },
+  {
+    "website": "https://www.henry.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Sammy Greenwall（首席执行官）、Adam Pratt（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/henry-2",
+    "detail": null
+  },
+  {
+    "website": "https://mineflow.ai/",
+    "kind": "team",
+    "value": "Ryan Goggins（创始人兼首席执行官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/mineflow",
+    "detail": null
+  },
+  {
+    "website": "https://mem0.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Taranjeet Singh（首席执行官）、Deshraj Yadav（首席技术官）",
+    "date": null,
+    "source": "https://mem0.ai/about-us",
+    "detail": null
+  },
+  {
+    "website": "https://laminar.sh/",
+    "kind": "team",
+    "value": "联合创始人包括 Robert Kim、Dinmukhamed Mailibay",
+    "date": null,
+    "source": "https://atlantic.vc/stories/laminar-emerges-from-stealth-to-bring-observability-to-autonomous-ai-agents",
+    "detail": null
+  },
+  {
+    "website": "https://unsloth.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Daniel Han、Michael Han",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/unsloth-ai",
+    "detail": null
+  },
+  {
+    "website": "https://pipeshift.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Arko Chattopadhyay、Enrique Ferrao、Pranav Reddy",
+    "date": null,
+    "source": "https://www.globenewswire.com/news-release/2025/01/23/3014451/0/en/Pipeshift-raises-2-5M-to-offer-enterprises-flexibility-and-control-over-their-AI-stack-using-open-source-models.html",
+    "detail": null
+  },
+  {
+    "website": "https://www.spurtest.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Sneha Sivakumar（首席执行官）、Anushka Nijhawan（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/spur/",
+    "detail": null
+  },
+  {
+    "website": "https://www.fazeshift.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Caitlin Leksana（首席执行官）、Timmy Galvin（首席技术官）",
+    "date": null,
+    "source": "https://www.prnewswire.com/news-releases/fazeshift-secures-4mm-seed-round-led-by-gradient-to-automate-accounts-receivable-with-ai-302342416.html",
+    "detail": null
+  },
+  {
+    "website": "https://prohost.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Bill Ulammandakh（首席执行官）、Andrew Lawson（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/prohostai",
+    "detail": null
+  },
+  {
+    "website": "https://www.phonely.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Will Bodewes（首席执行官）、Nisal Ranasinghe（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/phonely",
+    "detail": null
+  },
+  {
+    "website": "https://www.kastle.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Rishi Choudhary（首席执行官）、Nitish Poddar（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/kastle",
+    "detail": null
+  },
+  {
+    "website": "https://www.reactwise.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Alexander Pomberger（首席执行官）、Daniel Wigh（首席技术官）",
+    "date": null,
+    "source": "https://www.reactwise.com/news/reactwise-raises-3-4m-to-transform-big-pharma-with-ai-and-self-driving-labs-2e299",
+    "detail": null
+  },
+  {
+    "website": "https://www.undermind.ai/",
+    "kind": "team",
+    "value": "Josh Ramette（联合创始人兼首席执行官）",
+    "date": null,
+    "source": "https://www.undermind.ai/",
+    "detail": null
+  },
+  {
+    "website": "https://www.capitol.ai/",
+    "kind": "team",
+    "value": "Shaun Modi（创始人兼首席执行官）",
+    "date": null,
+    "source": "https://www.capitol.ai/blog/capitol-names-chester-leung-as-vice-president-of-engineering-to-advance-enterprise-trust-security-and-governance",
+    "detail": null
+  },
+  {
+    "website": "https://emergent.sh/",
+    "kind": "team",
+    "value": "联合创始人包括 Mukund Jha（首席执行官）、Madhav Jha（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/emergent",
+    "detail": null
+  },
+  {
+    "website": "https://finny.com/",
+    "kind": "team",
+    "value": "Victoria Toli（联合创始人兼总裁）",
+    "date": null,
+    "source": "https://finny.com/blog/finny-forms-relationship-with-osaic-to-bring-ai-powered-growth-to-national-advisor-network/",
+    "detail": null
+  },
+  {
+    "website": "https://www.mdhub.ai/",
+    "kind": "team",
+    "value": "Dominik Middelmann（联合创始人兼首席执行官）",
+    "date": null,
+    "source": "https://www.mdhub.ai/blog-posts/amen-clinics-selects-mdhub-ai-operating-system",
+    "detail": null
+  },
+  {
+    "website": "https://www.tryandai.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Caleb Harris、Herbert Turner",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/ai-2",
+    "detail": null
+  },
+  {
+    "website": "https://www.cartage.ai/",
+    "kind": "team",
+    "value": "Abdul Basharat（首席执行官）、Josh Lampen（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/cartage/jobs",
+    "detail": null
+  },
+  {
+    "website": "https://www.verahealth.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Taieb Bennani、Maxime Allouch",
+    "date": null,
+    "source": "https://www.verahealth.ai/blog/asco-guidelines-vera-health",
+    "detail": null
+  },
+  {
+    "website": "https://www.theforecastingcompany.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Geoffrey Negiar（首席执行官）、Joachim Fainberg（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/the-forecasting-company",
+    "detail": null
+  },
+  {
+    "website": "https://parahelp.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Anker Ryhl（首席执行官）、Mads Liechti",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/parahelp",
+    "detail": null
+  },
+  {
+    "website": "https://crustdata.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Abhilash Chowdhary（首席执行官）、Manmohit Grewal、Chris Pisarski",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/crustdata",
+    "detail": null
+  },
+  {
+    "website": "https://www.keye.co/",
+    "kind": "team",
+    "value": "Rohan Parikh（创始人兼首席执行官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/keye",
+    "detail": null
+  },
+  {
+    "website": "https://www.platus.com/",
+    "kind": "team",
+    "value": "Felix Gerlach（联合创始人）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/beglaubigtde",
+    "detail": null
+  },
+  {
+    "website": "https://lingo.dev/",
+    "kind": "team",
+    "value": "联合创始人包括 Max Prilutskiy（首席执行官）、Veronica Prilutskaya（首席产品官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/lingodotdev",
+    "detail": null
+  },
+  {
+    "website": "https://freebuff.com/",
+    "kind": "team",
+    "value": "联合创始人包括 James Grugett（首席执行官）、Dawson Chen、Sam Park（首席产品官）、Josh Park（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/freebuff",
+    "detail": null
+  },
+  {
+    "website": "https://www.youlearn.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 David Yu、Soami Kapadia、Achyut Krishna Byanjankar",
+    "date": null,
+    "source": "https://fondo.com/blog/youlearn-launches",
+    "detail": null
+  },
+  {
+    "website": "https://www.redbarnrobotics.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Adam Iseman（首席执行官）、Alex Neff（首席运营官）、Ilya Kelner（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/red-barn-robotics",
+    "detail": null
+  },
+  {
+    "website": "https://asteroid.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 David Mlcoch（首席执行官）、Joe Hewett（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/asteroid",
+    "detail": null
+  },
+  {
+    "website": "https://mastra.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Sam Bhagwat、Abhi Aiyer",
+    "date": null,
+    "source": "https://www.orangecollective.vc/portfolio/mastra",
+    "detail": null
+  },
+  {
+    "website": "https://www.harperinsure.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Dakotah Rice、Tushar Nair",
+    "date": null,
+    "source": "https://www.harperinsure.com/news/series-a-announcement",
+    "detail": null
+  },
+  {
+    "website": "https://www.paratushealth.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Pablo Bermudez-Canete（首席执行官）、Tannen Hall（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/paratus-health",
+    "detail": null
+  },
+  {
+    "website": "https://a0.dev/",
+    "kind": "team",
+    "value": "联合创始人包括 Seth Setse（首席执行官）、Ayomide Omolewa（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/a0-dev",
+    "detail": null
+  },
+  {
+    "website": "https://www.leapingai.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Kevin Wu（首席执行官）、Arkadiy Telegin",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/leaping-ai",
+    "detail": null
+  },
+  {
+    "website": "https://promptless.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Prithvi Ramakrishnan、Frances Liu",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/promptless",
+    "detail": null
+  },
+  {
+    "website": "https://airweave.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Lennert Jansen（首席执行官）、Rauf Akdemir（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/airweave",
+    "detail": null
+  },
+  {
+    "website": "https://cua.ai/",
+    "kind": "team",
+    "value": "Francesco Bonacci（创始人兼首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/cua",
+    "detail": null
+  },
+  {
+    "website": "https://humoniq.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Todd Sullivan（首席执行官）、Will Weber（CRO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/humoniq",
+    "detail": null
+  },
+  {
+    "website": "https://bootloop.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Noah Pacik-Nelson（首席执行官）、Chris Markus（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/bootloop",
+    "detail": null
+  },
+  {
+    "website": "https://www.blank.bio/",
+    "kind": "team",
+    "value": "联合创始人包括 Jonny Hsu（首席执行官）、Philip Fradkin、Ian Shi（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/blank-bio",
+    "detail": null
+  },
+  {
+    "website": "https://www.magnetictax.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Thomas Shelley、Patrick Fay",
+    "date": null,
+    "source": "https://www.magnetictax.com/ai-info-page",
+    "detail": null
+  },
+  {
+    "website": "https://motives.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Sean Conley（首席执行官）、Sam Stoll（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/motives",
+    "detail": null
+  },
+  {
+    "website": "https://useflywheel.ai/",
+    "kind": "team",
+    "value": "Jash Mota（创始人兼首席执行官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/flywheel-ai",
+    "detail": null
+  },
+  {
+    "website": "https://www.therealroots.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Dorothy Li（首席执行官）、Tara Kappel（首席产品官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/realroots",
+    "detail": null
+  },
+  {
+    "website": "https://www.orangeslice.ai/",
+    "kind": "team",
+    "value": "Vihaar Nandigala（创始人兼首席执行官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/orange-slice",
+    "detail": null
+  },
+  {
+    "website": "https://www.useautumn.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Ayush Rodrigues（首席执行官）、John Yeo（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/autumn",
+    "detail": null
+  },
+  {
+    "website": "https://www.agentmail.to/",
+    "kind": "team",
+    "value": "联合创始人包括 Haakam Aujla、Michael (Hyun) Kim、Adi Singh",
+    "date": null,
+    "source": "https://www.globenewswire.com/news-release/2026/03/10/3253159/0/en/AgentMail-Raises-6M-led-by-General-Catalyst-to-Build-the-First-Email-Provider-for-AI-Agents.html",
+    "detail": null
+  },
+  {
+    "website": "https://floot.com/",
+    "kind": "team",
+    "value": "Yujian Yao（创始人兼首席执行官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/floot",
+    "detail": null
+  },
+  {
+    "website": "https://www.astor.app/",
+    "kind": "team",
+    "value": "联合创始人包括 Bruno Koba、Daniel Tulha",
+    "date": null,
+    "source": "https://www.astor.app/blog/astor-raises-5m-seed",
+    "detail": null
+  },
+  {
+    "website": "https://manufact.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Pietro Zullo、Luigi Pederzani",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/manufact",
+    "detail": null
+  },
+  {
+    "website": "https://promptingcompany.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Kevin Chandra（首席执行官）、Michelle Marcelline（首席运营官）、Albert Purnama（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/the-prompting-company",
+    "detail": null
+  },
+  {
+    "website": "https://bolna.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Maitreya Wagh（首席执行官）、Prateek Sachan（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/bolna-ai",
+    "detail": null
+  },
+  {
+    "website": "https://www.unsiloed.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Aman Mishra（首席执行官）、Adnan Abbas（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/unsiloed-ai",
+    "detail": null
+  },
+  {
+    "website": "https://www.savahq.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Nimit Maru（首席执行官）、Rush Sadiwala（首席运营官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/sava-trust-company",
+    "detail": null
+  },
+  {
+    "website": "https://www.sellraze.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Jeff Mao（首席执行官）、Tyler Ma（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/sellraze",
+    "detail": null
+  },
+  {
+    "website": "https://uplane.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Julius Körfgen（首席执行官）、Marvin Abdel-Massih（首席运营官）、Lukas Vollmer（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/uplane",
+    "detail": null
+  },
+  {
+    "website": "https://www.hyperspell.com/",
+    "kind": "team",
+    "value": "Conor Brennan-Burke（首席执行官）、Manu Ebert（创始人）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/hyperspell/jobs",
+    "detail": null
+  },
+  {
+    "website": "https://general.legal/",
+    "kind": "team",
+    "value": "联合创始人包括 Ryan Walker（首席执行官）、J.P. Mohler（首席产品官）、Javed Qadruddin（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/general-legal",
+    "detail": null
+  },
+  {
+    "website": "https://www.luel.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 William Namgyal（首席执行官）、Inigo Lenderking（首席运营官）",
+    "date": null,
+    "source": "https://www.luel.ai/blog/luel-seed-31m-general-catalyst-lightspeed",
+    "detail": null
+  },
+  {
+    "website": "https://www.overshoot.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Zakaria El hjouji（首席执行官）、Younes El hjouji（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/overshoot",
+    "detail": null
+  },
+  {
+    "website": "https://akkari.io/",
+    "kind": "team",
+    "value": "联合创始人包括 Jeffrey Byun（首席执行官）、Henry A. Lee、Michael Moore",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/akkari",
+    "detail": null
+  },
+  {
+    "website": "https://www.context.dev/",
+    "kind": "team",
+    "value": "Yahia Bakour（创始人兼首席执行官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/contextdev",
+    "detail": null
+  },
+  {
+    "website": "https://www.financialdatasets.ai/",
+    "kind": "team",
+    "value": "Virat Singh（创始人兼首席执行官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/financial-datasets",
+    "detail": null
+  },
+  {
+    "website": "https://boat.dev/",
+    "kind": "team",
+    "value": "联合创始人包括 Anicet Nougaret（首席执行官）、Kirill（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/boat",
+    "detail": null
+  },
+  {
+    "website": "https://www.epsilab.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Joanne Wang、Evan Hu、Matthew Olsen、Fengjiao Peng",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/epsilab-com",
+    "detail": null
+  },
+  {
+    "website": "https://www.summerengine.com/",
+    "kind": "team",
+    "value": "联合创始人包括 Mathias Heide（首席执行官）、Marcus Teller（首席技术官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/summer-engine",
+    "detail": null
+  },
+  {
+    "website": "https://momentic.ai/",
+    "kind": "funding",
+    "value": 3700000,
+    "date": "2025-03-04",
+    "source": "https://www.globenewswire.com/news-release/2025/03/04/3036567/0/en/momentic-raises-seed-round-to-help-developers-accelerate-product-delivery-with-automated-qa.html",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://momentic.ai/",
+    "kind": "funding",
+    "value": 15000000,
+    "date": "2025-11-24",
+    "source": "https://momentic.ai/blog/series-a",
+    "detail": "A 轮"
+  },
+  {
+    "website": "https://argon-ai.com/",
+    "kind": "funding",
+    "value": 5500000,
+    "date": "2025-07-02",
+    "source": "https://www.axios.com/pro/biotech-deals/2025/07/02/argon-ai-raises-seed-drug-development-software",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://www.greptile.com/",
+    "kind": "funding",
+    "value": 25000000,
+    "date": "2025-09-23",
+    "source": "https://www.greptile.com/blog/series-a",
+    "detail": "A 轮"
+  },
+  {
+    "website": "https://laminar.sh/",
+    "kind": "funding",
+    "value": 3000000,
+    "date": "2026-03-23",
+    "source": "https://atlantic.vc/stories/laminar-emerges-from-stealth-to-bring-observability-to-autonomous-ai-agents",
+    "detail": "种子轮，领投方 Atlantic 披露"
+  },
+  {
+    "website": "https://pipeshift.com/",
+    "kind": "funding",
+    "value": 2500000,
+    "date": "2025-01-23",
+    "source": "https://www.globenewswire.com/news-release/2025/01/23/3014451/0/en/Pipeshift-raises-2-5M-to-offer-enterprises-flexibility-and-control-over-their-AI-stack-using-open-source-models.html",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://www.fazeshift.com/",
+    "kind": "funding",
+    "value": 4000000,
+    "date": "2025-01-07",
+    "source": "https://www.prnewswire.com/news-releases/fazeshift-secures-4mm-seed-round-led-by-gradient-to-automate-accounts-receivable-with-ai-302342416.html",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://freebuff.com/",
+    "kind": "funding",
+    "value": 13300000,
+    "date": "2026-12-15",
+    "source": "https://freebuff.com/blog/freebuff-series-a",
+    "detail": "A 轮"
+  },
+  {
+    "website": "https://airweave.ai/",
+    "kind": "funding",
+    "value": 6000000,
+    "date": "2025-07-02",
+    "source": "https://airweave.ai/blog/airweave-raises-6m-seed-round",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://www.astor.app/",
+    "kind": "funding",
+    "value": 5000000,
+    "date": "2026-04-23",
+    "source": "https://www.astor.app/blog/astor-raises-5m-seed",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://promptingcompany.com/",
+    "kind": "funding",
+    "value": 6500000,
+    "date": "2025-10-30",
+    "source": "https://techcrunch.com/2025/10/30/the-prompting-company-snags-6-5m-to-help-products-get-mentioned-in-chatgpt-and-other-ai-apps/",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://bolna.ai/",
+    "kind": "funding",
+    "value": 6300000,
+    "date": "2026-01-21",
+    "source": "https://www.bolna.ai/newsroom/bolna-bags-63-million-seed-funding-led-by-general-catalyst-to-build-indias-voice-ai-platform",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://www.luel.ai/",
+    "kind": "funding",
+    "value": 31200000,
+    "date": "2026-05-15",
+    "source": "https://www.luel.ai/blog/luel-seed-31m-general-catalyst-lightspeed",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://www.toma.com/",
+    "kind": "funding",
+    "value": 17000000,
+    "date": "2025-06-05",
+    "source": "https://www.ycombinator.com/companies/toma",
+    "detail": "A 轮，a16z 领投"
+  },
+  {
+    "website": "https://mem0.ai/",
+    "kind": "event",
+    "value": "公司披露种子轮和 A 轮融资合计 2,400 万美元。",
+    "date": "2025-10-28",
+    "source": "https://mem0.ai/series-a",
+    "detail": null
+  },
+  {
+    "website": "https://www.reactwise.com/",
+    "kind": "event",
+    "value": "公司披露种子前资金合计 340 万美元，其中包含 Innovate UK 补助。",
+    "date": "2025-03-17",
+    "source": "https://www.reactwise.com/news/reactwise-raises-3-4m-to-transform-big-pharma-with-ai-and-self-driving-labs-2e299",
+    "detail": null
+  },
+  {
+    "website": "https://www.mdhub.ai/",
+    "kind": "event",
+    "value": "公司宣布 Amen Clinics 选择其 AI 系统为全美 11 家诊所提供支持。",
+    "date": "2026-11-19",
+    "source": "https://www.mdhub.ai/blog-posts/amen-clinics-selects-mdhub-ai-operating-system",
+    "detail": null
+  },
+  {
+    "website": "https://www.verahealth.ai/",
+    "kind": "event",
+    "value": "公司披露其临床用户数突破 100 万。",
+    "date": "2026-12-03",
+    "source": "https://www.verahealth.ai/blog/vera-health-one-million-clinicians-ce-marking",
+    "detail": null
+  },
+  {
+    "website": "https://www.harperinsure.com/",
+    "kind": "event",
+    "value": "公司披露种子轮和 A 轮合计融资 4,700 万美元。",
+    "date": "2026-02-26",
+    "source": "https://www.harperinsure.com/news/series-a-announcement",
+    "detail": null
+  }
+]

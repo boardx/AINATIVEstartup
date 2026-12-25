@@ -1,0 +1,90 @@
+[
+  {
+    "website": "https://den.talk",
+    "kind": "team",
+    "value": "创始人 Justin Lee、Linus Talacko",
+    "source": "https://den.talk/company",
+    "date": null,
+    "detail": null
+  },
+  {
+    "website": "https://paperinstruments.com",
+    "kind": "team",
+    "value": "创始团队包括 Daanish Khazi（CEO）、Gavin Bains（CTO）、Joseph Besgen",
+    "source": "https://www.ycombinator.com/companies/paper-instruments",
+    "date": null,
+    "detail": null
+  },
+  {
+    "website": "https://thecontextcompany.com",
+    "kind": "team",
+    "value": "联合创始人 Arman Kumaraswamy、Rohil Agarwal",
+    "source": "https://www.ycombinator.com/companies/the-context-company",
+    "date": null,
+    "detail": null
+  },
+  {
+    "website": "https://altur.io",
+    "kind": "team",
+    "value": "创始人 Luis Olave（CEO）、Pedro Fernández（CTO）",
+    "source": "https://www.ycombinator.com/companies/altur",
+    "date": null,
+    "detail": null
+  },
+  {
+    "website": "https://certus-ai.com",
+    "kind": "team",
+    "value": "创始团队包括 Gurveer Singh（CEO）、Adam Gamieldien、Isaac Nichols",
+    "source": "https://techcentral.co.za/19-year-old-capetonians-ai-start-up-wins-y-combinator-backing/",
+    "date": null,
+    "detail": null
+  },
+  {
+    "website": "https://gominimal.ai",
+    "kind": "team",
+    "value": "创始人 Niek Hogenboom（CEO）、Titus Ex（CTO）",
+    "source": "https://gominimal.ai/ai-info",
+    "date": null,
+    "detail": null
+  },
+  {
+    "website": "https://withnixo.com",
+    "kind": "team",
+    "value": "创始人兼 CEO Priya Khandelwal",
+    "source": "https://www.ycombinator.com/companies/nixo",
+    "date": null,
+    "detail": null
+  },
+  {
+    "website": "https://datafruit.ai",
+    "kind": "team",
+    "value": "创始团队包括 Venkat Arun、Abhiram Chennupati、Nick Papciak、Tom Jeong",
+    "source": "https://fondo.com/blog/datafruit-launches",
+    "date": null,
+    "detail": null
+  },
+  {
+    "website": "https://slashy.com",
+    "kind": "team",
+    "value": "创始人 Harsha Gaddipati（CEO）、Dhruv Roongta（CTO）",
+    "source": "https://www.slashy.com/blog/about",
+    "date": null,
+    "detail": null
+  },
+  {
+    "website": "https://pixleyai.com",
+    "kind": "team",
+    "value": "创始人 Krish Iyengar（CEO）、Pranit Agrawal（CTO）",
+    "source": "https://www.ycombinator.com/companies/pixley-ai",
+    "date": null,
+    "detail": null
+  },
+  {
+    "website": "https://sourcebot.dev",
+    "kind": "team",
+    "value": "创始人 Michael Sukkarieh（CEO）、Brendan Kellam（CTO）",
+    "source": "https://www.ycombinator.com/companies/sourcebot",
+    "date": null,
+    "detail": null
+  }
+]

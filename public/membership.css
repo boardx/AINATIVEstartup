@@ -1,0 +1,67 @@
+.membership{max-width:940px}
+.mb-brief{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin:-6px 0 22px;border-left:3px solid #8667f8;padding:4px 0 4px 14px;color:#575971;line-height:1.6}
+.mb-brief a{font-weight:600;color:#5838cb}
+.mb-columns{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:22px;align-items:start}
+.mb-pane{padding:28px;border-radius:19px;border:1px solid var(--line);background:white}
+.mb-billing{background:linear-gradient(133deg,#faf9ff,#f6f5ff);border-color:#e7e3f8}
+.mb-pane h2{font-size:21px;overflow-wrap:anywhere}
+.mb-pane p,.membership #receipts p{line-height:1.7;color:#626478;margin:8px 0 18px}
+.mb-pane p:last-child{margin-bottom:0}
+.mb-pane input{accent-color:var(--violet)}
+.mb-pane .primary,.mb-pane .button{width:100%;height:43px;border-radius:11px;font-weight:550}
+.mb-pane .button+.button,.mb-pane form+.button{margin-top:10px}
+.mb-divider{display:flex;align-items:center;gap:13px;font-size:13px;margin:23px 0;color:var(--muted)}
+.mb-divider:before,.mb-divider:not(:empty):after{content:"";flex:1;border-top:1px solid var(--line)}
+#register label{font-size:16px;font-weight:600}
+#register input{border-radius:10px;border:1px solid #dcdce8;height:44px;width:100%;padding-inline:14px;margin-top:12px}
+#username-help,.mb-pane .mb-small{font-size:13px;margin:10px 0 16px}
+.mb-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mb-link{font-size:13px;color:#6844d8;flex-shrink:0}
+.mb-link:hover{text-decoration:underline}
+.mb-pane .mb-signed{display:flex;align-items:center;gap:6px;color:#217350}
+.mb-pill{color:#22704c;padding:5px 10px;background:#dbf6eb;border-radius:20px;line-height:1.5;font-size:13px}
+.mb-tier{display:flex;align-items:center;gap:12px;padding:17px 18px;margin-bottom:10px;border-radius:13px;background:white;border:1px solid #e2e0f1;line-height:1.45;color:#616376;font-size:13px}
+label.mb-tier{cursor:pointer}
+label.mb-tier:hover{border-color:#b4a5f1}
+.mb-tier:has(input:checked){border-color:var(--violet);box-shadow:0 0 0 1px var(--violet)}
+.mb-tier input,.membership .consent input{width:16px;height:16px;flex:none;margin:0}
+.mb-tier strong,.mb-price b{display:block;color:var(--ink);font-size:18px;font-weight:620;letter-spacing:-.35px}
+.mb-tier strong{margin-bottom:2px}
+.mb-price{margin-left:auto;white-space:nowrap}
+.mb-price b{display:inline-block;font-size:22px;letter-spacing:-.7px}
+.membership .consent{align-items:start;padding:0 0 18px;color:#46485a;font-size:13px;cursor:pointer}
+.membership .consent input{margin-top:2px}
+.mb-billing .mb-notice{padding:12px 14px;line-height:1.65;color:#564093;border-radius:10px;background:#ede8ff}
+.mb-billing .mb-state{color:#855b12}
+.mb-usage{background:#fff;padding:20px;border-radius:13px;margin-bottom:18px}
+.mb-usage strong{display:block;margin:10px 0 4px;font-size:28px}
+.mb-usage strong span{font-size:14px;color:#56596b;font-weight:400}
+.mb-usage progress{height:13px;width:100%;accent-color:var(--violet)}
+.mb-usage p{font-size:13px}
+.mb-pane .mb-error{margin:12px 0 0;color:#a32038;font-size:13px}
+.mb-error:empty{display:none}
+.mb-foot{display:flex;align-items:flex-start;gap:7px;margin-top:22px;font-size:13px;line-height:1.65;color:#65667a}
+.mb-foot .ico{margin-top:2px}
+.mb-foot a{display:inline;color:var(--violet)}
+.membership #receipts{border-top:1px solid var(--line);margin-top:26px;padding-top:22px}
+.membership #receipts .muted{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+@media(max-width:880px){
+ .mb-columns{gap:15px}
+ .mb-pane{padding:21px}
+ .mb-tier{padding:13px;gap:9px}
+}
+@media(max-width:710px){
+ .membership{max-width:490px}
+ .mb-columns{grid-template-columns:1fr}
+ .mb-pane h2{font-size:19px}
+ .membership .subtitle{margin:8px 0 18px;font-size:14px}
+ #register input{font-size:16px}
+}
+@media(max-width:390px){
+ .mb-pane{padding:17px}
+ .mb-tier{font-size:12px;gap:7px;padding:11px}
+ .mb-tier strong,.mb-price b{font-size:16px}
+ .mb-tier input{width:14px;height:14px}
+ .mb-price b{display:block}
+ .mb-price{text-align:right}
+}

@@ -1,0 +1,690 @@
+[
+  {
+    "website": "https://ncompass.tech/",
+    "kind": "team",
+    "value": "联合创始人 Aditya Rajagopal、Diederik Vink",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/ncompass-technologies",
+    "detail": null
+  },
+  {
+    "website": "https://repromptai.com/",
+    "kind": "team",
+    "value": "联合创始人 Lukas Martinelli、Rob Balian",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/reprompt",
+    "detail": null
+  },
+  {
+    "website": "https://www.roe-ai.com/",
+    "kind": "team",
+    "value": "创始人 Richard Meng",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/roe",
+    "detail": "YC 公司页列出的创始人，可能另有其他联合创始人。"
+  },
+  {
+    "website": "https://monumint.com/",
+    "kind": "team",
+    "value": "联合创始人 Tyler Maran、Anna Pojawis",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/monumint",
+    "detail": null
+  },
+  {
+    "website": "https://upsolve.ai/",
+    "kind": "team",
+    "value": "联合创始人 Ka Ling Wu、Serguei Balanovich",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/upsolve-ai",
+    "detail": null
+  },
+  {
+    "website": "https://www.ellipsis.dev/",
+    "kind": "team",
+    "value": "创始人 Hunter Brooks",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/ellipsis",
+    "detail": "YC 公司页列出的创始人，可能另有其他联合创始人。"
+  },
+  {
+    "website": "https://www.ion.design/",
+    "kind": "team",
+    "value": "联合创始人 Samraaj Singh Bath、Samuel Barnholdt",
+    "date": null,
+    "source": "https://www.linkedin.com/posts/y-combinator_ion-design-yc-w24-has-raised18million-activity-7323378291078221824-vOm8",
+    "detail": null
+  },
+  {
+    "website": "https://www.marblism.com/",
+    "kind": "team",
+    "value": "创始人 Ulric Musset",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/marblism",
+    "detail": "YC 公司页列出的创始人，可能另有其他联合创始人。"
+  },
+  {
+    "website": "https://pazi.ai/",
+    "kind": "team",
+    "value": "联合创始人 Zvonimir Sabljić、Leon Ostrež",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/pazi",
+    "detail": null
+  },
+  {
+    "website": "https://camelai.com/",
+    "kind": "team",
+    "value": "联合创始人 Illiana Reed、Isabella Reed、Miguel Salinas",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/camelai",
+    "detail": null
+  },
+  {
+    "website": "https://www.driverai.com/",
+    "kind": "team",
+    "value": "联合创始人 Adam Tilton、Daniel Hensley",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/driver",
+    "detail": null
+  },
+  {
+    "website": "https://www.reformhq.com/",
+    "kind": "team",
+    "value": "联合创始人 Omar Abuhashish、Pradhit Gosula",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/reform",
+    "detail": null
+  },
+  {
+    "website": "https://www.terrakotta.ai/",
+    "kind": "team",
+    "value": "联合创始人 Vincent Wilson、Kusiima Boswell、Gabriel Wilson",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/terrakotta",
+    "detail": null
+  },
+  {
+    "website": "https://opencall.ai/",
+    "kind": "team",
+    "value": "联合创始人 Oliver Silverstein、Eric Mei、Arthur Silverstein",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/opencall",
+    "detail": null
+  },
+  {
+    "website": "https://duckie.ai/",
+    "kind": "team",
+    "value": "联合创始人 Valerie Li、Joel Ritossa",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/duckie",
+    "detail": null
+  },
+  {
+    "website": "https://www.alex.com/",
+    "kind": "team",
+    "value": "联合创始人 Aaron Wang、John Rytel",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/alex-com",
+    "detail": null
+  },
+  {
+    "website": "https://draftaid.io/",
+    "kind": "team",
+    "value": "联合创始人 Mohammed Al-arnawoot、Abdullah Elqabbany、Tahsin Rahman",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/draftaid",
+    "detail": null
+  },
+  {
+    "website": "https://piramidal.ai/",
+    "kind": "team",
+    "value": "联合创始人 Dimitris Sakellariou、Kris Pahuja",
+    "date": null,
+    "source": "https://techcrunch.com/2024/08/23/piramidals-foundation-model-for-brainwaves-could-supercharge-eegs/",
+    "detail": null
+  },
+  {
+    "website": "https://magichour.ai/",
+    "kind": "team",
+    "value": "联合创始人 Runbo Li、David Hu",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/magic-hour",
+    "detail": null
+  },
+  {
+    "website": "https://www.conduit.ai/",
+    "kind": "team",
+    "value": "联合创始人 Cole Rubin、Punn Kam",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/conduit-ai",
+    "detail": null
+  },
+  {
+    "website": "https://www.tryparadigm.ai/",
+    "kind": "team",
+    "value": "创始人 Anna Monaco",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/paradigm",
+    "detail": "YC 公司页列出的创始人，可能另有其他联合创始人。"
+  },
+  {
+    "website": "https://shiboleth.ai/",
+    "kind": "team",
+    "value": "联合创始人 Esty Scheiner、Bivu Dhungana",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/shiboleth",
+    "detail": null
+  },
+  {
+    "website": "https://www.vectorview.ai/",
+    "kind": "team",
+    "value": "联合创始人 Emil Fröberg、Lukas Petersson",
+    "date": null,
+    "source": "https://www.linkedin.com/posts/y-combinator_launch-yc-vectorview-evaluating-the-capabilities-activity-7173422510569406464-RZOS",
+    "detail": "YC 首次介绍 Vectorview 时的创始团队。"
+  },
+  {
+    "website": "https://www.senso.ai/",
+    "kind": "team",
+    "value": "联合创始人 Saroop Bharwani、Thomas Nelson",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/senso",
+    "detail": null
+  },
+  {
+    "website": "https://www.getveles.com/",
+    "kind": "team",
+    "value": "联合创始人 Simon Ooley、Patrick Koperwas",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/veles",
+    "detail": null
+  },
+  {
+    "website": "https://www.lucite.ai/",
+    "kind": "team",
+    "value": "联合创始人 Jason Spector、Richard Greenbaum",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/lucite",
+    "detail": null
+  },
+  {
+    "website": "https://clarum.ai/",
+    "kind": "team",
+    "value": "创始人 Anton Otaner",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/clarum",
+    "detail": "YC 公司页列出的创始人，可能另有其他联合创始人。"
+  },
+  {
+    "website": "https://www.prosights.co/",
+    "kind": "team",
+    "value": "联合创始人 Justin Wu、Aaron Guo",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/prosights",
+    "detail": null
+  },
+  {
+    "website": "https://www.anaphero.com/",
+    "kind": "team",
+    "value": "联合创始人 Ryan Gallagher、Jeffrey Lamothe",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/clarion",
+    "detail": null
+  },
+  {
+    "website": "https://www.yonedalabs.com/",
+    "kind": "team",
+    "value": "联合创始人 Michał Mgeładze-Arciuch、Jan Oboril、Daniel Vlasits",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/yoneda-labs",
+    "detail": null
+  },
+  {
+    "website": "https://www.gumloop.com/",
+    "kind": "team",
+    "value": "联合创始人 Max Brodeur-Urbas、Rahul Behal",
+    "date": null,
+    "source": "https://betakit.com/y-combinator-grad-gumloop-secures-3-1-million-in-seed-funding-to-grow-no-code-automation-tool/",
+    "detail": "Gumloop 原名 AgentHub。"
+  },
+  {
+    "website": "https://cloudcruise.com/",
+    "kind": "team",
+    "value": "联合创始人 Adrian Ziegler、Felix Martin Eckert",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/cloudcruise",
+    "detail": null
+  },
+  {
+    "website": "https://www.basepilot.com/",
+    "kind": "team",
+    "value": "联合创始人 Ken Hendricks、Pascal Wieler",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/basepilot",
+    "detail": null
+  },
+  {
+    "website": "https://brainbaselabs.com/",
+    "kind": "team",
+    "value": "创始人 Gokhan Egri",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/brainbase-labs",
+    "detail": "YC 公司页列出的创始人，可能另有其他联合创始人。"
+  },
+  {
+    "website": "https://www.raindrop.ai/",
+    "kind": "team",
+    "value": "联合创始人 Zubin Koticha、Alexis Gauba、Ben Hylak",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/raindrop",
+    "detail": null
+  },
+  {
+    "website": "https://www.codeviz.ai/",
+    "kind": "team",
+    "value": "联合创始人 Liam Prevelige、Will McCall",
+    "date": null,
+    "source": "https://www.linkedin.com/posts/y-combinator_codeviz-yc-s24-builds-a-visual-map-of-your-activity-7230347603828219904-8wi2",
+    "detail": null
+  },
+  {
+    "website": "https://www.outerport.com/",
+    "kind": "team",
+    "value": "创始人 Towaki Takikawa",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/outerport",
+    "detail": "YC 公司页列出的创始人，可能另有其他联合创始人。"
+  },
+  {
+    "website": "https://www.usemica.com/",
+    "kind": "team",
+    "value": "联合创始人 Achyuta Iyengar、Bharadwaj Swaminathan",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/mica-ai",
+    "detail": null
+  },
+  {
+    "website": "https://www.getpathpilot.com/",
+    "kind": "team",
+    "value": "创始人 Victor Laguna",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/pathpilot",
+    "detail": "YC 公司页列出的创始人，可能另有其他联合创始人。"
+  },
+  {
+    "website": "https://www.deepsim.io/",
+    "kind": "team",
+    "value": "联合创始人 Connor McClellan、Alexander Gabourie、Chuck Koroglu",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/deepsim-inc",
+    "detail": null
+  },
+  {
+    "website": "https://www.wordware.ai/",
+    "kind": "team",
+    "value": "联合创始人 Filip Kozera、Robert Chandler",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/sauna",
+    "detail": "YC 档案以 Sauna 为标题，列出 Wordware 两名创始人的职务。"
+  },
+  {
+    "website": "https://arva.ai/",
+    "kind": "team",
+    "value": "联合创始人 Rhim Shah、Oli Wales",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/arva-ai",
+    "detail": null
+  },
+  {
+    "website": "https://polymet.ai/",
+    "kind": "team",
+    "value": "创始人 Yusuf Hilmi",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/polymet",
+    "detail": "YC 公司页列出的创始人，可能另有其他联合创始人。"
+  },
+  {
+    "website": "https://www.ledgerup.ai/",
+    "kind": "team",
+    "value": "创始人 Bailey Spell",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/ledgerup",
+    "detail": "YC 公司页列出的创始人，可能另有其他联合创始人。"
+  },
+  {
+    "website": "https://camfer.dev/",
+    "kind": "team",
+    "value": "联合创始人 Arya Bastani、Keaton Elvins、Roth Vann",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/camfer",
+    "detail": "YC 将该公司的创始人列入历史团队。"
+  },
+  {
+    "website": "https://tryhelium.com/",
+    "kind": "team",
+    "value": "联合创始人 Zach Witzel、Shishir Jakati",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/helium",
+    "detail": null
+  },
+  {
+    "website": "https://www.lilaclabs.ai/",
+    "kind": "team",
+    "value": "联合创始人 Tony Kam、Shelden Shi",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/lilac-labs",
+    "detail": "YC 将两人列入历史团队。"
+  },
+  {
+    "website": "https://www.coval.ai/",
+    "kind": "team",
+    "value": "创始人 Brooke Hopkins",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/coval",
+    "detail": "YC 公司页列出的创始人，可能另有其他联合创始人。"
+  },
+  {
+    "website": "https://www.joinplanbase.com/",
+    "kind": "team",
+    "value": "联合创始人 Jack Light、Joe Shearman",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/planbase",
+    "detail": null
+  },
+  {
+    "website": "https://www.praxos.ai/",
+    "kind": "team",
+    "value": "联合创始人 Lucas Urbisaia、Soheil Sadabadi",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/praxos",
+    "detail": null
+  },
+  {
+    "website": "https://taxo.ai/",
+    "kind": "team",
+    "value": "创始人 Ahmed Kerwan",
+    "date": null,
+    "source": "https://techcrunch.com/2025/03/28/yc-backed-taxo-raised-5m-to-slash-healthcare-admin-with-its-ai-reasoning-engine/",
+    "detail": "报道时担任首席执行官。"
+  },
+  {
+    "website": "https://www.brighterway.ai/",
+    "kind": "team",
+    "value": "联合创始人 Walker Wells、Jason Apostol",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/brighterway",
+    "detail": null
+  },
+  {
+    "website": "https://zscc.ai/",
+    "kind": "team",
+    "value": "创始人 Elias Almqvist",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/zettascale-computing",
+    "detail": "YC 公司页列出的创始人，可能另有其他联合创始人。"
+  },
+  {
+    "website": "https://www.entangl.com/",
+    "kind": "team",
+    "value": "创始人 Shapol M",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/entangl",
+    "detail": "YC 档案中使用姓氏缩写。"
+  },
+  {
+    "website": "https://rescript.ai/",
+    "kind": "team",
+    "value": "联合创始人 Nikhil Ajjarapu、Alexander Pesendorfer",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/rescript",
+    "detail": null
+  },
+  {
+    "website": "https://www.saphira.ai/",
+    "kind": "team",
+    "value": "联合创始人 Akshay Chalana、Oscar Avatare",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/saphira-ai",
+    "detail": null
+  },
+  {
+    "website": "https://dodo.ai/",
+    "kind": "team",
+    "value": "联合创始人 Dominik Moehrle、Julius Hillebrand、Tim Reinhart",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/dodo",
+    "detail": null
+  },
+  {
+    "website": "https://www.bucket.bot/",
+    "kind": "team",
+    "value": "创始人 Matt Puchalski",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/bucket-robotics",
+    "detail": "YC 公司页列出的创始人，可能另有其他联合创始人。"
+  },
+  {
+    "website": "https://dmodel.ai/",
+    "kind": "team",
+    "value": "联合创始人 Daniel Moon、Anish Tondwalkar",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/d_model",
+    "detail": null
+  },
+  {
+    "website": "https://getunbound.ai/",
+    "kind": "team",
+    "value": "联合创始人 Rajaram Srinivasan、Vignesh Subbiah",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/unbound",
+    "detail": null
+  },
+  {
+    "website": "https://www.pokalabs.com/",
+    "kind": "team",
+    "value": "联合创始人 Malay Shah、Andrew Bass",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/poka-labs",
+    "detail": null
+  },
+  {
+    "website": "https://www.digitalcarbon.ai/",
+    "kind": "team",
+    "value": "联合创始人 Guru Rao、Michael Nguyen",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/digitalcarbon",
+    "detail": null
+  },
+  {
+    "website": "https://www.drillbit.ai/",
+    "kind": "team",
+    "value": "创始人 Alexander Seutin",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/drillbit",
+    "detail": "YC 公司页列出的创始人，可能另有其他联合创始人。"
+  },
+  {
+    "website": "https://useodo.com/",
+    "kind": "team",
+    "value": "联合创始人 Yooni Ahn、Andrew Wagner",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/odo",
+    "detail": null
+  },
+  {
+    "website": "https://www.tradeflowai.com/",
+    "kind": "team",
+    "value": "联合创始人 Taryn Reardon、Liam Breen",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/tradeflow",
+    "detail": null
+  },
+  {
+    "website": "https://www.saturnos.com/",
+    "kind": "team",
+    "value": "联合创始人 Amal Jolly、Michael Ettlinger、Rohit Vaish",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/saturn",
+    "detail": null
+  },
+  {
+    "website": "https://www.runlocal.ai/",
+    "kind": "team",
+    "value": "联合创始人 Ismail Salim、Ivan Chan",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/runlocal-ai",
+    "detail": null
+  },
+  {
+    "website": "https://distro.app/",
+    "kind": "team",
+    "value": "创始人 Jason Sullivan",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/distro",
+    "detail": "YC 公司页列出的创始人，可能另有其他联合创始人。"
+  },
+  {
+    "website": "https://www.humanlayer.dev/",
+    "kind": "team",
+    "value": "创始人 Dexter Horthy",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/humanlayer",
+    "detail": "YC 公司页列出的创始人，可能另有其他联合创始人。"
+  },
+  {
+    "website": "https://piramidal.ai/",
+    "kind": "funding",
+    "value": 6000000,
+    "date": "2024-08-23",
+    "source": "https://techcrunch.com/2024/08/23/piramidals-foundation-model-for-brainwaves-could-supercharge-eegs/",
+    "detail": "种子轮，由 Adverb Ventures 与 Lionheart Ventures 共同领投。"
+  },
+  {
+    "website": "https://www.tryparadigm.ai/",
+    "kind": "funding",
+    "value": 5000000,
+    "date": "2025-08-18",
+    "source": "https://techcrunch.com/2025/08/18/why-paradigm-built-a-spreadsheet-with-an-ai-agent-in-every-cell/",
+    "detail": "种子轮，由 General Catalyst 领投。"
+  },
+  {
+    "website": "https://www.coval.ai/",
+    "kind": "funding",
+    "value": 3300000,
+    "date": "2025-01-23",
+    "source": "https://techcrunch.com/2025/01/23/coval-evaluates-ai-voice-and-chat-agents-like-self-driving-cars/",
+    "detail": "种子轮，MaC Venture Capital 领投，Y Combinator 和 General Catalyst 跟投。"
+  },
+  {
+    "website": "https://taxo.ai/",
+    "kind": "funding",
+    "value": 5000000,
+    "date": "2025-03-28",
+    "source": "https://techcrunch.com/2025/03/28/yc-backed-taxo-raised-5m-to-slash-healthcare-admin-with-its-ai-reasoning-engine/",
+    "detail": "种子轮，由 Y Combinator、General Catalyst 和 Character Capital 领投。"
+  },
+  {
+    "website": "https://www.driverai.com/",
+    "kind": "funding",
+    "value": 8000000,
+    "date": "2024-10-08",
+    "source": "https://www.prnewswire.com/news-releases/driver-launches-with-8m-in-seed-funding-led-by-gv-to-simplify-technical-documentation-and-speed-product-time-to-market-302269404.html",
+    "detail": "种子轮，GV 领投，Y Combinator 等跟投。"
+  },
+  {
+    "website": "https://www.conduit.ai/",
+    "kind": "funding",
+    "value": 3100000,
+    "date": "2025-04-11",
+    "source": "https://www.phocuswire.com/hostai-conduit-strs-artificial-intelligence-investment",
+    "detail": "种子轮，Pi Labs 领投，原名 HostAI。"
+  },
+  {
+    "website": "https://www.conduit.ai/",
+    "kind": "event",
+    "value": "HostAI 宣布更名为 Conduit，继续为住宿服务行业开发客户沟通工具。",
+    "date": "2025-04-11",
+    "source": "https://www.phocuswire.com/hostai-conduit-strs-artificial-intelligence-investment",
+    "detail": null
+  },
+  {
+    "website": "https://www.raindrop.ai/",
+    "kind": "funding",
+    "value": 15000000,
+    "date": "2025-12-01",
+    "source": "https://www.prnewswire.com/news-releases/raindrop-raises-15-million-to-detect-critical-ai-agent-failures-302628853.html",
+    "detail": "种子轮，Lightspeed Venture Partners 领投。"
+  },
+  {
+    "website": "https://www.raindrop.ai/",
+    "kind": "event",
+    "value": "公司宣布 A 轮融资并推出 Raindrop Simulations，披露历次累计融资达到 5,000 万美元。",
+    "date": "2026-09-17",
+    "source": "https://www.raindrop.ai/blog/series-a/",
+    "detail": null
+  },
+  {
+    "website": "https://arva.ai/",
+    "kind": "funding",
+    "value": 3000000,
+    "date": "2025-01-14",
+    "source": "https://www.axios.com/pro/fintech-deals/2025/01/14/kyb-verification-startup-arva-ai-3-million",
+    "detail": "种子轮，公司首席执行官 Rhim Shah 向 Axios 披露。"
+  },
+  {
+    "website": "https://www.coval.ai/",
+    "kind": "funding",
+    "value": 28000000,
+    "date": "2026-06-23",
+    "source": "https://www.coval.ai/blog/coval-series-a",
+    "detail": "A 轮，由 Norwest 领投，采用公司博客发布日期。"
+  },
+  {
+    "website": "https://www.saturnos.com/",
+    "kind": "funding",
+    "value": 15000000,
+    "date": "2025-10-22",
+    "source": "https://www.saturnos.com/journal/saturn-15m-series-a-to-make-quality-financial-advice-accessible",
+    "detail": "A 轮，Singular 与 Shapers 领投。"
+  },
+  {
+    "website": "https://www.senso.ai/",
+    "kind": "event",
+    "value": "Zeta Global 宣布已签署收购 Senso 的正式协议，Senso 创始人及团队将加入 Zeta。",
+    "date": "2026-10-05",
+    "source": "https://investors.zetaglobal.com/news/news-details/2026/Zeta-Global-to-Acquire-Senso-Adding-AI-Engineering-and-Frontier-Model-Connectivity-to-Its-Intelligent-AI-Infrastructure/default.aspx",
+    "detail": null
+  },
+  {
+    "website": "https://www.raindrop.ai/",
+    "kind": "funding",
+    "value": 35000000,
+    "date": "2026-09-17",
+    "source": "https://runtimewire.com/article/raindrop-raises-35m-series-a-launches-agent-simulations",
+    "detail": "A 轮，由 CRV 领投。金额为本轮新增融资。"
+  },
+  {
+    "website": "https://arva.ai/",
+    "kind": "funding",
+    "value": 20000000,
+    "date": "2026-11-17",
+    "source": "https://arva.ai/blog/arva-ai-raises-20m-series-a",
+    "detail": "A 轮，由 Arthur Ventures 领投，Y Combinator 与 Gradient 跟投。"
+  },
+  {
+    "website": "https://www.humanlayer.dev/",
+    "kind": "event",
+    "value": "HumanLayer 宣布加入 Factory，共同开发面向企业和开发者的自动化软件工具。",
+    "date": "2026-11-04",
+    "source": "https://www.humanlayer.dev/blog/humanlayer-joins-factory",
+    "detail": null
+  },
+  {
+    "website": "https://www.humanlayer.dev/",
+    "kind": "event",
+    "value": "HumanLayer 停止提供托管服务，保留开源项目。",
+    "date": "2026-12-04",
+    "source": "https://www.humanlayer.dev/shutdown",
+    "detail": null
+  }
+]

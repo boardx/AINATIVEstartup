@@ -1,0 +1,122 @@
+[
+  {
+    "website": "https://deepgram.com",
+    "date": "2026-12-23",
+    "text": "Flux 语音合成新增 41 种非英语语言的语速调节，支持在通话中途调整。",
+    "url": "https://developers.deepgram.com/changelog/2026/12/23"
+  },
+  {
+    "website": "https://fireworks.ai",
+    "date": "2026-12-22",
+    "text": "正式开放 Flex 和 Spot 两种推理服务，供后台智能体按延迟和重试要求选择。",
+    "url": "https://fireworks.ai/blog/flex-spot-generally-available/"
+  },
+  {
+    "website": "https://elevenlabs.io",
+    "date": "2026-12-21",
+    "text": "更新公告确认，已于 12 月 17 日完成对日本语音 AI 公司 Kotoba 的收购。",
+    "url": "https://elevenlabs.io/blog/kotoba"
+  },
+  {
+    "website": "https://lovable.dev",
+    "date": "2026-12-17",
+    "text": "新增原生移动应用开发功能，可用对话创建 iOS 和 Android 应用，预览后提交至应用商店。",
+    "url": "https://lovable.dev/blog/native-mobile-apps-in-lovable"
+  },
+  {
+    "website": "https://www.harvey.ai",
+    "date": "2026-12-17",
+    "text": "发布 Legal Agent Benchmark 2.0，用多步骤法律任务和律师偏好评估智能体的工作成果。",
+    "url": "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0"
+  },
+  {
+    "website": "https://www.synthesia.io",
+    "date": "2026-12-17",
+    "text": "在 ChatGPT 中开放 Synthesia 首页入口，用户可直接改编、下载或分享近期制作的 Syren 视频。",
+    "url": "https://www.synthesia.io/updates/open-synthesia-home-right-in-chatgpt"
+  },
+  {
+    "website": "https://replit.com",
+    "date": "2026-12-16",
+    "text": "云端智能体新增 GitHub 代码审查功能，还能根据审查意见修改自己提交的代码。",
+    "url": "https://replit.com/blog/cloud-agents-code-review"
+  },
+  {
+    "website": "https://legora.com",
+    "date": "2026-12-09",
+    "text": "推出 Excel 加载项，法律团队可在表格中调用项目文档和法律研究资料，跨工作表更新计算。",
+    "url": "https://legora.com/blog/introducing-the-excel-add-in"
+  },
+  {
+    "website": "https://www.abridge.com",
+    "date": "2026-12-07",
+    "text": "推出整合听写和临床助手的桌面功能，医生可直接向电子病历录入内容并查阅带出处的回答。",
+    "url": "https://www.abridge.com/press-release/abridge-dictation-assistant-desktop"
+  },
+  {
+    "website": "https://decagon.ai",
+    "date": "2026-12-03",
+    "text": "发布客服对话模型 Arcus，另公开 adherence-bench 基准，评测智能体能否按企业规定完成任务。",
+    "url": "https://decagon.ai/blog/arcus-and-adherence-bench"
+  },
+  {
+    "website": "https://vapi.ai",
+    "date": "2026-12-02",
+    "text": "在大会回顾中介绍 Agent Loop，按业务目标评估通话并提出改进方案。产品处于候补登记阶段。",
+    "url": "https://vapi.ai/blog/vapicon-2026-round-up-recordings"
+  },
+  {
+    "website": "https://www.together.ai",
+    "date": "2026-11-24",
+    "text": "正式开放可中断的 GPU 集群算力，在回收资源前提供 5 分钟缓冲期，之后自动补充容量。",
+    "url": "https://www.together.ai/blog/introducing-preemptible-compute-the-same-compute-half-the-price"
+  },
+  {
+    "website": "https://n8n.io",
+    "date": "2026-11-10",
+    "text": "n8n Labs 发布个人智能体 Nod 的研究预览版，可在用户电脑上运行并保存任务记忆。",
+    "url": "https://blog.n8n.io/meet-nod/"
+  },
+  {
+    "website": "https://www.glean.com",
+    "date": "2026-10-21",
+    "text": "介绍通过代码构建企业智能体的插件，开发者可沿用 Glean 的知识图谱、数据权限和审计记录。",
+    "url": "https://www.glean.com/blog/glean-headless-agent-builder"
+  },
+  {
+    "website": "https://www.numeric.io",
+    "date": "2026-10-15",
+    "text": "公布 MCP 服务器接入方法，财务团队可通过 AI 助手读取报表、创建或修改月末结账任务。",
+    "url": "https://www.numeric.io/blog/numeric-mcp-server"
+  },
+  {
+    "website": "https://sierra.ai",
+    "date": "2026-10-06",
+    "text": "宣布与 Meta 等伙伴共同制定 Personal Agent Protocol，规范个人智能体如何代表用户与商家交互。",
+    "url": "https://sierra.ai/blog/introducing-personal-agent-protocol"
+  },
+  {
+    "website": "https://cursor.com",
+    "date": "2026-08-14",
+    "text": "Cursor 宣布 SpaceX 已完成对其收购，Cursor 成为 SpaceX 的一部分。",
+    "url": "https://cursor.com/blog/joining-spacex"
+  },
+  {
+    "website": "https://elicit.com",
+    "date": "2026-08-04",
+    "text": "推出 Elicit Research Agent，可结合科研文献、临床试验、专利和用户上传的资料开展研究。",
+    "url": "https://elicit.com/blog/introducing-elicit-research-agent"
+  },
+  {
+    "website": "https://www.artisan.co",
+    "date": "2026-05-26",
+    "text": "发布销售开发智能体 Ava 2.0，增加内置拨号和多渠道销售活动管理功能。",
+    "url": "https://www.artisan.co/blog/artisan-launches-ava-2-0-first-autonomous-ai-bdr"
+  },
+  {
+    "website": "https://www.magicschool.ai",
+    "date": "2026-01-28",
+    "text": "公布班级写作反馈功能，教师可根据评分标准审核和修改 AI 评语，再发到学生的 Google 文档中。",
+    "url": "https://www.magicschool.ai/blog-posts/ai-teaching-tools-updates-2026"
+  }
+]

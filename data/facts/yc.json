@@ -1,0 +1,970 @@
+[
+  {
+    "website": "https://legora.com/",
+    "kind": "event",
+    "value": "公司宣布从 Leya 更名为 Legora。",
+    "date": "2025-02-19",
+    "source": "https://legora.com/newsroom/leya-is-now-legora",
+    "detail": null
+  },
+  {
+    "website": "https://www.gumloop.com/",
+    "kind": "funding",
+    "value": 50000000,
+    "date": "2026-03-12",
+    "source": "https://www.gumloop.com/blog/series-b",
+    "detail": "Series B"
+  },
+  {
+    "website": "https://adam.new/",
+    "kind": "team",
+    "value": "联合创始人 Zach Dive 担任首席执行官，Aaron Li 担任首席产品官。",
+    "date": "2025-10-31",
+    "source": "https://techcrunch.com/2025/10/31/yc-alum-adam-raises-4-1m-to-turn-viral-text-to-3d-tool-into-ai-copilot/",
+    "detail": null
+  },
+  {
+    "website": "https://adam.new/",
+    "kind": "funding",
+    "value": 4100000,
+    "date": "2025-10-31",
+    "source": "https://techcrunch.com/2025/10/31/yc-alum-adam-raises-4-1m-to-turn-viral-text-to-3d-tool-into-ai-copilot/",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://www.luminal.com/",
+    "kind": "team",
+    "value": "联合创始人为 Joe Fioti、Jake Stevens 和 Matthew Gunton。",
+    "date": "2025-11-17",
+    "source": "https://techcrunch.com/2025/11/17/luminal-raises-5-3-million-to-build-a-better-gpu-code-framework/",
+    "detail": null
+  },
+  {
+    "website": "https://www.luminal.com/",
+    "kind": "funding",
+    "value": 5300000,
+    "date": "2025-11-17",
+    "source": "https://techcrunch.com/2025/11/17/luminal-raises-5-3-million-to-build-a-better-gpu-code-framework/",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://helonic.com/",
+    "kind": "team",
+    "value": "Milind Sagaram 创办了 Articulate（现 Helonic）。",
+    "date": "2026-01-02",
+    "source": "https://ece.illinois.edu/news/grainger-engineering-startups-led-ai-innovation-in-the-y-combinator-fall-2025-batch",
+    "detail": null
+  },
+  {
+    "website": "https://www.cladlabs.ai/",
+    "kind": "team",
+    "value": "Kevin Le 是联合创始人之一。",
+    "date": "2026-01-02",
+    "source": "https://ece.illinois.edu/news/grainger-engineering-startups-led-ai-innovation-in-the-y-combinator-fall-2025-batch",
+    "detail": null
+  },
+  {
+    "website": "https://flick.art/",
+    "kind": "team",
+    "value": "Ray Wang 是联合创始人之一。",
+    "date": "2026-01-02",
+    "source": "https://ece.illinois.edu/news/grainger-engineering-startups-led-ai-innovation-in-the-y-combinator-fall-2025-batch",
+    "detail": null
+  },
+  {
+    "website": "https://www.kaigohealth.ai/",
+    "kind": "team",
+    "value": "联合创始人包括 Peter Chien 和 Kazuki Shin。",
+    "date": "2026-01-02",
+    "source": "https://ece.illinois.edu/news/grainger-engineering-startups-led-ai-innovation-in-the-y-combinator-fall-2025-batch",
+    "detail": null
+  },
+  {
+    "website": "https://clerked.ai/",
+    "kind": "team",
+    "value": "Jeet Chugh 和 Evan Meyer 共同创办了 Mod AI（现 Clerked）。",
+    "date": "2026-01-02",
+    "source": "https://ece.illinois.edu/news/grainger-engineering-startups-led-ai-innovation-in-the-y-combinator-fall-2025-batch",
+    "detail": null
+  },
+  {
+    "website": "https://multifactor.com/",
+    "kind": "team",
+    "value": "创始人兼首席执行官为 Vivek Nair。",
+    "date": null,
+    "source": "https://multifactor.com/company/about-us",
+    "detail": null
+  },
+  {
+    "website": "https://nori.ai/",
+    "kind": "team",
+    "value": "Harish Agarwal 是联合创始人之一。",
+    "date": "2026-01-02",
+    "source": "https://ece.illinois.edu/news/grainger-engineering-startups-led-ai-innovation-in-the-y-combinator-fall-2025-batch",
+    "detail": null
+  },
+  {
+    "website": "https://syntheticsciences.ai/",
+    "kind": "team",
+    "value": "创始人为 Ishaan Gangwani 和 Aayam Bansal。",
+    "date": "2026-03-31",
+    "source": "https://americanbazaaronline.com/2026/03/31/yc-w26-demo-day-highlights-rising-influence-of-ia-entrepreneurs-477926/",
+    "detail": null
+  },
+  {
+    "website": "https://www.zatanna.ai/",
+    "kind": "team",
+    "value": "创始人为 Rithvik Vanga。",
+    "date": "2026-03-31",
+    "source": "https://americanbazaaronline.com/2026/03/31/yc-w26-demo-day-highlights-rising-influence-of-ia-entrepreneurs-477926/",
+    "detail": null
+  },
+  {
+    "website": "https://www.fenrock.ai/",
+    "kind": "team",
+    "value": "创始人为 Charu Sharma。",
+    "date": "2026-03-31",
+    "source": "https://americanbazaaronline.com/2026/03/31/yc-w26-demo-day-highlights-rising-influence-of-ia-entrepreneurs-477926/",
+    "detail": null
+  },
+  {
+    "website": "https://pantainsure.com/",
+    "kind": "funding",
+    "value": 5200000,
+    "date": "2026-07-10",
+    "source": "https://pantainsure.com/news/panta-raises-5-2m",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://ageospatial.com/",
+    "kind": "team",
+    "value": "创始人为 Maaz Sheikh。",
+    "date": "2026-12-10",
+    "source": "https://teamignite.vc/blog/yc-fall-2026-the-8-companies-we-backed",
+    "detail": null
+  },
+  {
+    "website": "https://conus-med.com/",
+    "kind": "team",
+    "value": "首席执行官为 Vincent Paffrath，首席产品官为 Maximilian Becker，首席技术官为 Alexander Schulz。",
+    "date": "2026-12-10",
+    "source": "https://teamignite.vc/blog/yc-fall-2026-the-8-companies-we-backed",
+    "detail": null
+  },
+  {
+    "website": "https://gatherhq.com/",
+    "kind": "team",
+    "value": "联合创始人为 Mayank Mehta 和 Jay Flaherty。",
+    "date": "2026-12-10",
+    "source": "https://teamignite.vc/blog/yc-fall-2026-the-8-companies-we-backed",
+    "detail": null
+  },
+  {
+    "website": "https://hillstar.ai/",
+    "kind": "team",
+    "value": "联合创始人为 Nooshin Behroyan 和 Kenny Stone。",
+    "date": "2026-12-10",
+    "source": "https://teamignite.vc/blog/yc-fall-2026-the-8-companies-we-backed",
+    "detail": null
+  },
+  {
+    "website": "https://lantern.md/",
+    "kind": "team",
+    "value": "Thomas Chan 为创始人兼首席执行官，Justin Tang 为首席技术官。",
+    "date": "2026-12-10",
+    "source": "https://teamignite.vc/blog/yc-fall-2026-the-8-companies-we-backed",
+    "detail": null
+  },
+  {
+    "website": "https://limnion.ai/",
+    "kind": "team",
+    "value": "创始团队包括 Todd Persen。",
+    "date": "2026-12-10",
+    "source": "https://teamignite.vc/blog/yc-fall-2026-the-8-companies-we-backed",
+    "detail": null
+  },
+  {
+    "website": "https://sona8.com/",
+    "kind": "team",
+    "value": "Anton Hantel 为联合创始人之一。",
+    "date": "2026-12-10",
+    "source": "https://teamignite.vc/blog/yc-fall-2026-the-8-companies-we-backed",
+    "detail": null
+  },
+  {
+    "website": "https://multifactor.com/",
+    "kind": "funding",
+    "value": 15000000,
+    "date": "2025-12-04",
+    "source": "https://multifactor.com/blog/multifactor-seed-round-2025",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://autosana.ai/",
+    "kind": "team",
+    "value": "联合创始人为 Yuvan Sundrani 和 Jason Steinberg。",
+    "date": "2026-02-17",
+    "source": "https://siliconangle.com/2026/02/17/autosana-lands-3-2m-automate-mobile-web-ui-testing-agentic-ai/",
+    "detail": null
+  },
+  {
+    "website": "https://video.golpoai.com/",
+    "kind": "team",
+    "value": "联合创始人为 Shraman Kar 和 Shreyas Kar。",
+    "date": null,
+    "source": "https://video.golpoai.com/about",
+    "detail": null
+  },
+  {
+    "website": "https://junocompanion.com/",
+    "kind": "team",
+    "value": "项目由 Isaac Tolley 和 Marshall Gould 共同创立。",
+    "date": "2026-07-09",
+    "source": "https://www.ucl.ac.uk/news/2026/jul/ucl-ai-health-startup-selected-influential-business-accelerator",
+    "detail": null
+  },
+  {
+    "website": "https://agnost.ai/",
+    "kind": "team",
+    "value": "Shubham Palriwala 担任首席执行官，Parth Ajmera 担任首席技术官。",
+    "date": "2026-09-21",
+    "source": "https://www.teamignite.vc/blog/yc-summer-2026-the-17-companies-we-backed-and-why-this-batch-went-down-the-stack",
+    "detail": null
+  },
+  {
+    "website": "https://belvedir.ai/",
+    "kind": "team",
+    "value": "创始人为 Zachary Yu。",
+    "date": "2026-09-21",
+    "source": "https://www.teamignite.vc/blog/yc-summer-2026-the-17-companies-we-backed-and-why-this-batch-went-down-the-stack",
+    "detail": null
+  },
+  {
+    "website": "https://deepreach.ai/",
+    "kind": "team",
+    "value": "首席执行官为 Tim Li，联合创始人包括 Chris Liu。",
+    "date": "2026-09-21",
+    "source": "https://www.teamignite.vc/blog/yc-summer-2026-the-17-companies-we-backed-and-why-this-batch-went-down-the-stack",
+    "detail": null
+  },
+  {
+    "website": "https://hardwareintelligence.ai/",
+    "kind": "team",
+    "value": "首席执行官为 Athreya Anand，首席技术官为 Rishov Sarkar。",
+    "date": "2026-09-21",
+    "source": "https://www.teamignite.vc/blog/yc-summer-2026-the-17-companies-we-backed-and-why-this-batch-went-down-the-stack",
+    "detail": null
+  },
+  {
+    "website": "https://openvector.com/",
+    "kind": "team",
+    "value": "首席执行官为 Andrey Gizdov。",
+    "date": "2026-09-21",
+    "source": "https://www.teamignite.vc/blog/yc-summer-2026-the-17-companies-we-backed-and-why-this-batch-went-down-the-stack",
+    "detail": null
+  },
+  {
+    "website": "https://www.palisade.run/",
+    "kind": "team",
+    "value": "Jonathan Salama 独立创办了公司。",
+    "date": "2026-09-21",
+    "source": "https://www.teamignite.vc/blog/yc-summer-2026-the-17-companies-we-backed-and-why-this-batch-went-down-the-stack",
+    "detail": null
+  },
+  {
+    "website": "https://www.getpennant.ai/",
+    "kind": "team",
+    "value": "首席执行官为 Ryan Nowicki Stewart。",
+    "date": "2026-09-21",
+    "source": "https://www.teamignite.vc/blog/yc-summer-2026-the-17-companies-we-backed-and-why-this-batch-went-down-the-stack",
+    "detail": null
+  },
+  {
+    "website": "https://synphony.co/",
+    "kind": "team",
+    "value": "联合创始人为 Sean Wu 和 Lucas Amlicke。",
+    "date": "2026-10-05",
+    "source": "https://thesantaclara.org/bronco-led-robotics-startup-synphony-wows-silicon-valley/",
+    "detail": null
+  },
+  {
+    "website": "https://keyframelabs.com/",
+    "kind": "event",
+    "value": "发布 Lotus 研究预览版，用户可与搭载双工模型的虚拟角色 Zara 实时对话。",
+    "date": "2026-12-03",
+    "source": "https://keyframelabs.com/blog/lotus-1",
+    "detail": null
+  },
+  {
+    "website": "https://voquillvoice.com/",
+    "kind": "team",
+    "value": "Michael Gibson 为联合创始人兼首席执行官。",
+    "date": "2026-10-13",
+    "source": "https://techcyte.com/resources/voquill-new-lis-and-ai-assisted-reporting/",
+    "detail": null
+  },
+  {
+    "website": "https://voquillvoice.com/",
+    "kind": "event",
+    "value": "与 Techcyte 达成产品集成，将实验室信息系统与 AI 报告助手接入 Fusion AP。",
+    "date": "2026-10-13",
+    "source": "https://techcyte.com/resources/voquill-new-lis-and-ai-assisted-reporting/",
+    "detail": null
+  },
+  {
+    "website": "https://video.golpoai.com/",
+    "kind": "funding",
+    "value": 4100000,
+    "date": "2025-10-20",
+    "source": "https://www.globenewswire.com/news-release/2025/10/20/3169162/0/en/brothers-19-and-20-stanford-dropouts-raise-4-1m-in-oversubscribed-seed-round-to-build-golpo-ai-and-reimagine-ai-video-generation.html",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://www.assemblyhoa.com/",
+    "kind": "team",
+    "value": "Allen Liou 和 Shreyas Bharadwaj 共同创办公司，分别担任首席执行官和首席技术官。",
+    "date": null,
+    "source": "https://www.assemblyhoa.com/about-us",
+    "detail": null
+  },
+  {
+    "website": "https://aircaps.com/",
+    "kind": "team",
+    "value": "创始人包括 Nirbhay Singh Narang。",
+    "date": null,
+    "source": "https://bigredai.org/startup/aircaps",
+    "detail": null
+  },
+  {
+    "website": "https://www.zalos.ai/",
+    "kind": "team",
+    "value": "联合创始人 William Fairbairn 担任首席执行官，Hung Hoang 担任首席技术官。",
+    "date": null,
+    "source": "https://www.zalos.ai/about",
+    "detail": null
+  },
+  {
+    "website": "https://www.zalos.ai/",
+    "kind": "funding",
+    "value": 3600000,
+    "date": "2026-03-24",
+    "source": "https://www.forbes.com/sites/ilonalimonta-volkova/2026/03/24/zalos-raises-36m-to-bring-computer-agents-to-the-cfos-office/",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://absurd.com/",
+    "kind": "team",
+    "value": "创始人为 Philip Ho、Daniel Kathein 和 Damian Chng。",
+    "date": "2026-02-09",
+    "source": "https://fondo.com/blog/absurd-launches",
+    "detail": null
+  },
+  {
+    "website": "https://www.claybird.com/",
+    "kind": "team",
+    "value": "联合创始人为 Abdullah Nauman 和 Saad Jamal。",
+    "date": "2026-02-09",
+    "source": "https://fondo.com/blog/claybird-launches",
+    "detail": null
+  },
+  {
+    "website": "https://www.eigenpal.com/",
+    "kind": "team",
+    "value": "联合创始人为 Matej Novak 和 Jedrzej Blaszyk。",
+    "date": "2026-02-09",
+    "source": "https://fondo.com/blog/eigenpal-launches",
+    "detail": null
+  },
+  {
+    "website": "https://payna.com/",
+    "kind": "team",
+    "value": "联合创始人为 Aaron Chen 和 He Song。",
+    "date": null,
+    "source": "https://payna.com/about",
+    "detail": null
+  },
+  {
+    "website": "https://www.agenticfabriq.com/",
+    "kind": "team",
+    "value": "联合创始人为 Paulina Xu 和 Matthew Xu。",
+    "date": "2026-03-11",
+    "source": "https://fondo.com/blog/agentic-fabriq-launches",
+    "detail": null
+  },
+  {
+    "website": "https://www.deeptrace.com/",
+    "kind": "event",
+    "value": "宣布正式推出用于排查生产环境故障的 AI 运维助手。",
+    "date": "2026-03-01",
+    "source": "https://deeptrace.com/blog/introducing-deeptrace",
+    "detail": null
+  },
+  {
+    "website": "https://veritus.com/",
+    "kind": "team",
+    "value": "Joshua March、David Schlesinger 和 Joey Stein 共同创办公司，March 担任首席执行官。",
+    "date": "2026-02-05",
+    "source": "https://www.fintechfutures.com/venture-capital-funding/exclusive-veritus-raises-10-1m-seed-funding-to-power-voice-first-ai-agents-for-lenders",
+    "detail": null
+  },
+  {
+    "website": "https://veritus.com/",
+    "kind": "funding",
+    "value": 10100000,
+    "date": "2026-02-05",
+    "source": "https://www.fintechfutures.com/venture-capital-funding/exclusive-veritus-raises-10-1m-seed-funding-to-power-voice-first-ai-agents-for-lenders",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://www.tryremy.ai/",
+    "kind": "team",
+    "value": "Ben Kaye 是联合创始人之一。",
+    "date": "2026-03-24",
+    "source": "https://insights.teamignite.ventures/p/we-backed-16-companies-from-ycs-winter",
+    "detail": null
+  },
+  {
+    "website": "https://www.getbluma.com/",
+    "kind": "team",
+    "value": "由 Alisa Wu 和 Stephen Ni 共同创办。",
+    "date": "2026-03-18",
+    "source": "https://fondo.com/blog/bluma-launches",
+    "detail": null
+  },
+  {
+    "website": "https://agentphone.ai/",
+    "kind": "team",
+    "value": "联合创始人为 Manav Modi 和 Meet Modi。",
+    "date": "2026-12-09",
+    "source": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "detail": null
+  },
+  {
+    "website": "https://agentphone.ai/",
+    "kind": "funding",
+    "value": 4500000,
+    "date": "2026-12-09",
+    "source": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://www.humanbehavior.co/",
+    "kind": "team",
+    "value": "联合创始人为首席执行官 Amogh Chaturvedi、首席运营官 Chirag Kawediya 和首席技术官 Skyler Ji。",
+    "date": "2025-09-03",
+    "source": "https://techcrunch.com/2025/09/03/these-20-and-22-year-olds-raised-5m-from-yc-general-catalyst-to-study-online-behavior-using-vision-ai/",
+    "detail": null
+  },
+  {
+    "website": "https://www.humanbehavior.co/",
+    "kind": "funding",
+    "value": 5000000,
+    "date": "2025-09-03",
+    "source": "https://techcrunch.com/2025/09/03/these-20-and-22-year-olds-raised-5m-from-yc-general-catalyst-to-study-online-behavior-using-vision-ai/",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://heypocket.com/",
+    "kind": "team",
+    "value": "由 Akshay Narisetti 和 Gabriel Dymowski 共同创办。",
+    "date": "2026-06-29",
+    "source": "https://techcrunch.com/2026/06/29/pocket-raises-11m-in-bet-on-rising-demand-for-ai-note-taking-devices/",
+    "detail": null
+  },
+  {
+    "website": "https://rentahuman.ai/",
+    "kind": "team",
+    "value": "Alexander Liteplo 和 Patricia Tani 共同创办了平台。",
+    "date": "2026-02-12",
+    "source": "https://www.wired.com/story/i-tried-rentahuman-ai-agents-hired-me-to-hype-their-ai-startups/",
+    "detail": null
+  },
+  {
+    "website": "https://www.halluminate.ai/",
+    "kind": "team",
+    "value": "联合创始人 Jerry Wu 担任首席执行官，Wyatt Marshall 担任首席技术官。",
+    "date": "2026-10-01",
+    "source": "https://fortune.com/2026/10/01/halluminate-raises-30-million-series-a-oakhc-ft/",
+    "detail": null
+  },
+  {
+    "website": "https://www.halluminate.ai/",
+    "kind": "funding",
+    "value": 30000000,
+    "date": "2026-10-01",
+    "source": "https://fortune.com/2026/10/01/halluminate-raises-30-million-series-a-oakhc-ft/",
+    "detail": "Series A"
+  },
+  {
+    "website": "https://pally.com/",
+    "kind": "team",
+    "value": "Haz Hubble 是联合创始人之一。",
+    "date": "2025-07-03",
+    "source": "https://techcrunch.com/2025/07/03/who-is-soham-parekh-the-serial-moonlighter-silicon-valley-startups-cant-stop-hiring/",
+    "detail": null
+  },
+  {
+    "website": "https://www.humanarchive.ai/",
+    "kind": "team",
+    "value": "由 Samay Maini、Rushil Agarwal、Shloke Patel 和 Raj Patel 创办，Raj Patel 担任首席执行官。",
+    "date": "2026-05-26",
+    "source": "https://techcrunch.com/2026/05/26/human-archive-taps-into-indias-services-startups-to-collect-data-for-physical-ai/",
+    "detail": null
+  },
+  {
+    "website": "https://klarifys.com/",
+    "kind": "team",
+    "value": "联合创始人 Moody Abdul 担任首席执行官，Alexander Bergholm 担任首席技术官。",
+    "date": "2026-06-30",
+    "source": "https://www.tradingview.com/news/eqs%3Afee3b4aea094b%3A0-klarify-launches-ai-operating-system-for-therapists-as-mental-health-industry-faces-workforce-and-insurance-crisis/",
+    "detail": null
+  },
+  {
+    "website": "https://klarifys.com/",
+    "kind": "event",
+    "value": "正式面向公众推出为心理治疗师设计的 AI 工作平台。",
+    "date": "2026-06-30",
+    "source": "https://www.tradingview.com/news/eqs%3Afee3b4aea094b%3A0-klarify-launches-ai-operating-system-for-therapists-as-mental-health-industry-faces-workforce-and-insurance-crisis/",
+    "detail": null
+  },
+  {
+    "website": "https://upliftai.org/",
+    "kind": "team",
+    "value": "联合创始人为 Zaid Qureshi 和 Hammad Malik，后者担任首席执行官。",
+    "date": "2026-01-29",
+    "source": "https://www.brecorder.com/news/amp/40404485",
+    "detail": null
+  },
+  {
+    "website": "https://upliftai.org/",
+    "kind": "funding",
+    "value": 3500000,
+    "date": "2026-01-29",
+    "source": "https://www.brecorder.com/news/amp/40404485",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://www.relixir.ai/",
+    "kind": "team",
+    "value": "Sean Dorje 担任联合创始人兼首席执行官。",
+    "date": "2025-08-05",
+    "source": "https://prtimes.jp/main/html/rd/p/000000090.000076641.html",
+    "detail": null
+  },
+  {
+    "website": "https://www.relixir.ai/",
+    "kind": "funding",
+    "value": 2000000,
+    "date": "2025-11-11",
+    "source": "https://www.thesaasnews.com/news/relixir-raises-2-million-seed-round/",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://www.perfectly.so/",
+    "kind": "team",
+    "value": "Gary Luo 是联合创始人兼首席技术官。",
+    "date": "2026-12-04",
+    "source": "https://www.tinyfish.ai/blog/perfectly-tinyfish-employer-context-ai-recruiting",
+    "detail": null
+  },
+  {
+    "website": "https://www.cosmicrobotics.com/",
+    "kind": "team",
+    "value": "联合创始人 James Emerick 担任首席执行官，Lewis Jones 担任首席技术官。",
+    "date": null,
+    "source": "https://foundation.jll.com/wp-content/uploads/2025/02/2024_AR_FINAL.pdf#page=8",
+    "detail": null
+  },
+  {
+    "website": "https://www.asendia.ai/",
+    "kind": "team",
+    "value": "Rihab Lajmi 是联合创始人之一。",
+    "date": "2026-06-01",
+    "source": "https://vendordirectory.shrm.org/company/939603/news/3821097/staffing-industry-spotlight-rihab-lajmi",
+    "detail": null
+  },
+  {
+    "website": "https://ontora.com/",
+    "kind": "team",
+    "value": "创始团队包括 Leon Iwanowitsch、David Korn 和 Maximilian Arnold。",
+    "date": null,
+    "source": "https://ontora.com/imprint",
+    "detail": null
+  },
+  {
+    "website": "https://usetorus.com/",
+    "kind": "team",
+    "value": "联合创始人 Marcus Lima 担任首席执行官，Rahul Thayil 担任首席技术官。",
+    "date": null,
+    "source": "https://usetorus.com/team/",
+    "detail": null
+  },
+  {
+    "website": "https://www.healthcare.glnkco.com/",
+    "kind": "team",
+    "value": "联合创始人为 Raouf Abujaber 和 Rayan Ghandour。",
+    "date": null,
+    "source": "https://www.marooncapitalventures.com/our-founders",
+    "detail": null
+  },
+  {
+    "website": "https://getbluejay.ai/",
+    "kind": "team",
+    "value": "创始团队包括 Faraz Siddiqi 和 Rohan Vasishth。",
+    "date": null,
+    "source": "https://www.marooncapitalventures.com/our-founders",
+    "detail": null
+  },
+  {
+    "website": "https://velvetlab.ai/",
+    "kind": "team",
+    "value": "创始团队包括 Lucas Mantovani 和 Lucas Tucker。",
+    "date": null,
+    "source": "https://www.marooncapitalventures.com/our-founders",
+    "detail": null
+  },
+  {
+    "website": "https://www.wafer.ai/",
+    "kind": "team",
+    "value": "联合创始人为 Emilio Andere 和 Steven Arellano。",
+    "date": null,
+    "source": "https://www.marooncapitalventures.com/our-founders",
+    "detail": null
+  },
+  {
+    "website": "https://www.wafer.ai/",
+    "kind": "funding",
+    "value": 40000000,
+    "date": "2026-09-01",
+    "source": "https://www.wafer.ai/blog/series-a",
+    "detail": "Series A"
+  },
+  {
+    "website": "https://biostackplatforms.com/",
+    "kind": "team",
+    "value": "Sanat Mishra 和 Parth Patwa 共同创办公司，分别担任首席执行官和首席技术官。",
+    "date": null,
+    "source": "https://biostackplatforms.com/team",
+    "detail": null
+  },
+  {
+    "website": "https://biostackplatforms.com/",
+    "kind": "funding",
+    "value": 9500000,
+    "date": "2026-10-22",
+    "source": "https://www.prnewswire.com/news-releases/biostack-raises-9-5m-to-turn-global-hospital-data-into-multimodal-training-datasets-for-medical-ai-302916123.html",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://biostackplatforms.com/",
+    "kind": "event",
+    "value": "推出医疗数据基础设施网络，把来自不同医院的病历整理成适用于模型训练的数据集。",
+    "date": "2026-10-22",
+    "source": "https://www.prnewswire.com/news-releases/biostack-raises-9-5m-to-turn-global-hospital-data-into-multimodal-training-datasets-for-medical-ai-302916123.html",
+    "detail": null
+  },
+  {
+    "website": "https://replicas.dev/",
+    "kind": "team",
+    "value": "Connor Loi 和 Saai Arora 在旧金山共同创办公司。",
+    "date": null,
+    "source": "https://replicas.dev/about",
+    "detail": null
+  },
+  {
+    "website": "https://callab.ai/",
+    "kind": "team",
+    "value": "Haithem Kchaou 担任联合创始人兼首席执行官。",
+    "date": "2026-09-13",
+    "source": "https://www.voiceaispace.com/industry-conversations/haithem-kchaou",
+    "detail": null
+  },
+  {
+    "website": "https://spaceflow.tech/",
+    "kind": "team",
+    "value": "联合创始人为首席执行官 Emre Isik、Hakan Enes Aksu 和 Ali Eren Aytekin。",
+    "date": null,
+    "source": "https://lyracap.vc/network/spaceflow",
+    "detail": null
+  },
+  {
+    "website": "https://www.getcoach.com/",
+    "kind": "team",
+    "value": "创始团队包括 Thomas Pérez、Mathieu Pérez 和 Nicolas Sebag。",
+    "date": "2026-12-15",
+    "source": "https://etudiant.lefigaro.fr/article/etudes/audencia-wharton-puis-y-combinator-thomas-perez-lance-coach-son-coach-de-poche-pour-commerciaux-20261215/",
+    "detail": null
+  },
+  {
+    "website": "https://decawork.ai/",
+    "kind": "team",
+    "value": "联合创始人为 Aman Raj 与 Sarthak Aggarwal，后者担任首席技术官。",
+    "date": "2026-12-24",
+    "source": "https://yourstory.com/2026/12/yc-backed-founder-built-flightradar24-trains",
+    "detail": null
+  },
+  {
+    "website": "https://nebusec.ai/",
+    "kind": "team",
+    "value": "Eten Zou 和 Yuan Tan 共同创办公司，分别担任首席执行官和首席技术官。",
+    "date": null,
+    "source": "https://nebusec.ai/about/",
+    "detail": null
+  },
+  {
+    "website": "https://www.captain.dev/",
+    "kind": "team",
+    "value": "联合创始人为首席执行官 Lewis Lien Polansky 和首席技术官 Edgar Babajanyan。",
+    "date": null,
+    "source": "https://www.captain.dev/",
+    "detail": null
+  },
+  {
+    "website": "https://sitefire.ai/",
+    "kind": "team",
+    "value": "官网列明 Jochen Madler 与 Vincent Jeltsch 共同担任德国运营实体的董事总经理。",
+    "date": "2026-01-08",
+    "source": "https://sitefire.ai/imprint",
+    "detail": null
+  },
+  {
+    "website": "https://everyapp.com/",
+    "kind": "team",
+    "value": "创始人为 Ben Senescu。",
+    "date": "2026-10-30",
+    "source": "https://fondo.com/blog/everyapp-puts-agent-built-business-tools-inside-your-own-cloudflare-account",
+    "detail": null
+  },
+  {
+    "website": "https://perfectbit.ai/",
+    "kind": "team",
+    "value": "由 Peter Vajda 和 Seiji Yamamoto 共同创办。",
+    "date": null,
+    "source": "https://zaka.vc/perfectbit-building-the-verified-data-layer-for-physical-ai/",
+    "detail": null
+  },
+  {
+    "website": "https://pantainsure.com/",
+    "kind": "team",
+    "value": "创始人兼首席执行官为 Vincent Chen。",
+    "date": "2026-08-28",
+    "source": "https://www.forbes.com/councils/forbestechcouncil/2026/08/28/the-five-moves-that-separate-ai-native-companies-from-everyone-else/",
+    "detail": null
+  },
+  {
+    "website": "https://www.ossus.com/",
+    "kind": "team",
+    "value": "Kaan Sirin 是联合创始人兼首席执行官。",
+    "date": null,
+    "source": "https://slush.org/2026-speakers/kaan-sirin",
+    "detail": null
+  },
+  {
+    "website": "https://userlens.io/",
+    "kind": "team",
+    "value": "联合创始人为 Hai Ta 和 Ankur Dahama。",
+    "date": null,
+    "source": "https://nordic9.com/companies/userlens/",
+    "detail": null
+  },
+  {
+    "website": "https://joinmarble.ai/",
+    "kind": "team",
+    "value": "Aakar Khanna 和 Arjun Chaliha 共同创办公司，Khanna 担任首席执行官。",
+    "date": "2026-11-17",
+    "source": "https://joinmarble.ai/blogs/seed-announcement",
+    "detail": null
+  },
+  {
+    "website": "https://joinmarble.ai/",
+    "kind": "funding",
+    "value": 5500000,
+    "date": "2026-11-17",
+    "source": "https://joinmarble.ai/blogs/seed-announcement",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://locke.inc/",
+    "kind": "team",
+    "value": "创始人包括 Parth Badhwar。",
+    "date": "2026-08-31",
+    "source": "https://runtimewire.com/article/locke-ai-agents-lobbyists-government-contracts",
+    "detail": null
+  },
+  {
+    "website": "https://fabraix.com/",
+    "kind": "team",
+    "value": "按照投资方 Byld 的介绍，公司由 Ahmed Aly 和 Ibrahim Abdu 共同创办。",
+    "date": null,
+    "source": "https://www.byld.vc/portfolio",
+    "detail": null
+  },
+  {
+    "website": "https://0.security/",
+    "kind": "team",
+    "value": "联合创始人为 Fabian Zbinden 和 Doruk Tan Ozturk。",
+    "date": "2026-11-09",
+    "source": "https://runtimewire.com/article/0security-launches-0cloud-github-pull-request-security",
+    "detail": null
+  },
+  {
+    "website": "https://0.security/",
+    "kind": "event",
+    "value": "发布面向 GitHub 团队的 0cloud，将自动安全审查接入代码变更流程。",
+    "date": "2026-11-09",
+    "source": "https://runtimewire.com/article/0security-launches-0cloud-github-pull-request-security",
+    "detail": null
+  },
+  {
+    "website": "https://marengox.com/",
+    "kind": "team",
+    "value": "联合创始人 Emil Ares 担任首席执行官，Gad Marconi 担任首席技术官。",
+    "date": null,
+    "source": "https://lyracap.vc/network/marengo",
+    "detail": null
+  },
+  {
+    "website": "https://instaagent.com/",
+    "kind": "team",
+    "value": "创始团队包括首席执行官 Kyle Wong 和联合创始人 Colin Tseung。",
+    "date": "2026-07-13",
+    "source": "https://podscan.fm/podcasts/k1wOi9tTPTLc/episodes/start-kyle-wong-co-founder-amp-ceo-instaagent-scale-marketing-campaigns-across-hundreds-of-personas",
+    "detail": null
+  },
+  {
+    "website": "https://keyframelabs.com/",
+    "kind": "team",
+    "value": "公司由 Parth Radia 与 Kaahan Radia 共同创办，分别担任首席执行官和首席技术官。",
+    "date": "2026-10-13",
+    "source": "https://runtimewire.com/article/keyframe-persona-2-live-word-level-emotion-control",
+    "detail": null
+  },
+  {
+    "website": "https://keyframelabs.com/",
+    "kind": "event",
+    "value": "推出虚拟人模型 Persona 2.0 Live 预览，允许开发者按词控制情绪表达。",
+    "date": "2026-10-13",
+    "source": "https://runtimewire.com/article/keyframe-persona-2-live-word-level-emotion-control",
+    "detail": null
+  },
+  {
+    "website": "https://plan0.ai/",
+    "kind": "team",
+    "value": "公司列出的创始团队包括首席执行官 Arash Barati 和 Dimitris Pagonakis。",
+    "date": null,
+    "source": "https://wellfound.com/company/plan0-ai",
+    "detail": null
+  },
+  {
+    "website": "https://www.plena.health/",
+    "kind": "team",
+    "value": "Eyad Abdalla 是联合创始人兼首席执行官。",
+    "date": "2026-10-20",
+    "source": "https://gastrobroadcast.com/2026/10/20/clear-bottlenecks-that-delay-care-rosenberg-plena-health/",
+    "detail": null
+  },
+  {
+    "website": "https://superlog.sh/",
+    "kind": "team",
+    "value": "由 Nicolò Magnante 和 Arseniy Shishaev 共同创办，前者担任首席执行官。",
+    "date": "2026-06-02",
+    "source": "https://fondo.com/blog/start-pod-nicolo-magnante",
+    "detail": null
+  },
+  {
+    "website": "https://mem.store/",
+    "kind": "team",
+    "value": "联合创始人为 Diwank Singh Tomer 和 Ishita Jindal。",
+    "date": "2026-11-13",
+    "source": "https://indiaaipulse.com/en/news/memstore-on-agent-memory-contradictions-and-deletion",
+    "detail": null
+  },
+  {
+    "website": "https://www.usechamber.io/",
+    "kind": "team",
+    "value": "创始人包括 Charles Ding。",
+    "date": "2026-01-23",
+    "source": "https://www.streetinsider.com/Evertise%2BFinancial/Y%2BCombinator%2BAccepts%2BAI%2BInfrastructure%2BStartup%2BChamber%2BInto%2BW26%2BBatch/25883382.html",
+    "detail": null
+  },
+  {
+    "website": "https://runanywhere.ai/",
+    "kind": "team",
+    "value": "创始人为 Sanchit Monga 和 Shubham Malhotra。",
+    "date": null,
+    "source": "https://runanywhere.ai/about",
+    "detail": null
+  },
+  {
+    "website": "https://runanywhere.ai/",
+    "kind": "event",
+    "value": "公开推出端侧 AI 平台，企业可部署和管理直接在手机及边缘设备上运行的多模态应用。",
+    "date": "2026-03-03",
+    "source": "https://www.eqs-news.com/news/corporate-news/runanywhere-launches-production-grade-on-device-ai-platform-to-power-enterprise-scale-ai-on-devices/7720cd85-01b2-4214-a313-ebc20c73fcd5_en",
+    "detail": null
+  },
+  {
+    "website": "https://www.deeptrace.com/",
+    "kind": "team",
+    "value": "Andy Lee 是联合创始人之一。",
+    "date": null,
+    "source": "https://integrate.fyi/podcasts/scaling-devtools/episodes/finding-your-first-10-customers-with-andy-lee-from-deeptrace-568f0a",
+    "detail": null
+  },
+  {
+    "website": "https://6thsense.dev/",
+    "kind": "team",
+    "value": "Matt Wulff 是联合创始人之一。",
+    "date": null,
+    "source": "https://www.listennotes.com/podcasts/the-robotics-stack/is-this-tactile-glove-the-CGOtZ8D4lkp/",
+    "detail": null
+  },
+  {
+    "website": "https://www.evergrovelabs.com/",
+    "kind": "team",
+    "value": "联合创始人为 Jacob Chia 和 Sid Unnithan。",
+    "date": null,
+    "source": "https://app.dealroom.co/companies/evergrove_1",
+    "detail": null
+  },
+  {
+    "website": "https://www.protent.ai/",
+    "kind": "team",
+    "value": "创始团队包括 Srihan Balaji 和 Abhisheik Sharma。",
+    "date": null,
+    "source": "https://app.dealroom.co/companies/protent",
+    "detail": null
+  },
+  {
+    "website": "https://www.manifoldindustries.ai/",
+    "kind": "team",
+    "value": "创始团队包括 Nicolas Yeh 和 Joshua Ibrahim。",
+    "date": null,
+    "source": "https://www.thealmanac.ai/article/nicolas-yeh",
+    "detail": null
+  },
+  {
+    "website": "https://getbluejay.ai/",
+    "kind": "funding",
+    "value": 4000000,
+    "date": "2025-08-30",
+    "source": "https://www.hindustantimes.com/trending/us/techies-rohan-vasishth-and-faraz-siddiqi-quit-amazon-and-microsoft-their-ai-firm-just-raised-4-million-101756541470525-amp.html",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://www.humanarchive.ai/",
+    "kind": "funding",
+    "value": 8200000,
+    "date": "2026-05-26",
+    "source": "https://dealroom.co/news/129695-human-archive-raises-8-2m-to-turn-india-s-gig-workers-into-robot-trainer/",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://heypocket.com/",
+    "kind": "funding",
+    "value": 11000000,
+    "date": "2026-06-29",
+    "source": "https://heypocket.com/blog/pocket-raises-dollar11m-seed-round-to-build-the-ai-note-taker-for-the-real-world",
+    "detail": "Seed"
+  }
+]

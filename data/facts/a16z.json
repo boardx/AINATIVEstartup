@@ -1,0 +1,1754 @@
+[
+  {
+    "website": "https://www.pug.ai",
+    "kind": "team",
+    "value": "创始人 Samerial Johns",
+    "date": "2024-03-01",
+    "source": "https://a16z.com/introducing-talent-x-opportunity-spring-24-cohort/",
+    "detail": null
+  },
+  {
+    "website": "https://sekai.ai",
+    "kind": "team",
+    "value": "CEO Lucky Zhang，联合创始人 Arthur Cheung",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/sekai",
+    "detail": null
+  },
+  {
+    "website": "https://echochunk.com",
+    "kind": "team",
+    "value": "创始人兼 CEO Sami Ramly",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/echo-chunk",
+    "detail": null
+  },
+  {
+    "website": "https://orbital.inc",
+    "kind": "team",
+    "value": "创始人兼 CEO Euwyn Poon",
+    "date": "2026-06-09",
+    "source": "https://www.globenewswire.com/news-release/2026/06/09/3308756/0/en/orbital-raises-oversubscribed-5m-pre-seed-round-to-build-ai-data-centers-in-space.html",
+    "detail": null
+  },
+  {
+    "website": "https://flora.ai",
+    "kind": "team",
+    "value": "创始人兼 CEO Weber Wong",
+    "date": "2026-01-27",
+    "source": "https://flora.ai/blog/the-creative-environment-for-the-generative-era",
+    "detail": null
+  },
+  {
+    "website": "https://darwin.so",
+    "kind": "team",
+    "value": "创始人兼 CEO Sanjit Juneja",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/darwin",
+    "detail": null
+  },
+  {
+    "website": "https://sunflowerclinic.com",
+    "kind": "team",
+    "value": "CEO Koby Conrad",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/sunflower",
+    "detail": null
+  },
+  {
+    "website": "https://intangible.ai",
+    "kind": "team",
+    "value": "创始人包括 CEO Bharat Vasan 和首席产品官 Charles Migos",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/intangible",
+    "detail": null
+  },
+  {
+    "website": "https://usebead.ai",
+    "kind": "team",
+    "value": "CEO Alexey Zanin，联合创始人兼 CTO Tobias Otte",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/bead-ai",
+    "detail": null
+  },
+  {
+    "website": "https://pen.dev",
+    "kind": "team",
+    "value": "创始人兼 CEO Tom Krcha",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/pendev",
+    "detail": null
+  },
+  {
+    "website": "https://www.eragon.ai",
+    "kind": "team",
+    "value": "创始人 Josh Sirota",
+    "date": "2026-03-18",
+    "source": "https://techcrunch.com/2026/03/18/this-startup-wants-to-make-enterprise-software-look-more-like-a-prompt/",
+    "detail": null
+  },
+  {
+    "website": "https://forgepoint.ai",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Jack Strauss，CTO Alex Pareto",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/forgepoint",
+    "detail": null
+  },
+  {
+    "website": "https://fearn.ai",
+    "kind": "team",
+    "value": "联合创始人 Han Kim 和 CTO Angela Gao",
+    "date": "2026-06-10",
+    "source": "https://www.prnewswire.com/news-releases/fearn-raises-5-5-million-seed-to-end-the-two-tier-patent-system-302796012.html",
+    "detail": null
+  },
+  {
+    "website": "https://anchr.tech",
+    "kind": "team",
+    "value": "联合创始人 Tzar Taraporvala 和 Smayan Mehra",
+    "date": "2026-03-10",
+    "source": "https://www.globenewswire.com/news-release/2026/03/10/3252874/0/en/anchr-raises-5-8m-to-bring-ai-native-automation-to-america-s-food-supply-chain.html",
+    "detail": null
+  },
+  {
+    "website": "https://www.safeworld.ai",
+    "kind": "team",
+    "value": "联合创始人 Ding Zhao、Kyle Wong 和 Simo Rachidi",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/safeworld",
+    "detail": null
+  },
+  {
+    "website": "https://zerodrift.com",
+    "kind": "team",
+    "value": "CEO Kumesh Aroomoogan",
+    "date": "2026-06-02",
+    "source": "https://techcrunch.com/2026/06/02/zerodrift-raises-10-million-to-protect-ai-models-from-themselves/",
+    "detail": null
+  },
+  {
+    "website": "https://verra.com",
+    "kind": "team",
+    "value": "CEO Kashyap Nathan",
+    "date": "2026-11-24",
+    "source": "https://www.axios.com/pro/enterprise-software-deals/2026/11/24/kearny-jackson-seed-ai-verra",
+    "detail": null
+  },
+  {
+    "website": "https://alike.dev",
+    "kind": "team",
+    "value": "创始团队包括 CEO Addi Haran Diman、CTO Max Van Kleek 和首席商务官 Danial Hussain",
+    "date": "2026-11-30",
+    "source": "https://www.webwire.com/ViewPressRel.asp?aId=364841",
+    "detail": null
+  },
+  {
+    "website": "https://www.mirrormirrorai.com",
+    "kind": "team",
+    "value": "创始人 Yusan Lin",
+    "date": "2026-12-17",
+    "source": "https://speedrun.substack.com/p/speedrun-wrapped-2026",
+    "detail": null
+  },
+  {
+    "website": "https://withsam.com",
+    "kind": "team",
+    "value": "创始人 Audrey Lo",
+    "date": "2026-12-17",
+    "source": "https://speedrun.substack.com/p/speedrun-wrapped-2026",
+    "detail": null
+  },
+  {
+    "website": "https://oruk.ai",
+    "kind": "team",
+    "value": "CEO Nathan Roll，联合创始人兼 CTO Vianney Grenez",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/oruk",
+    "detail": null
+  },
+  {
+    "website": "https://chronospace.ai",
+    "kind": "team",
+    "value": "联合创始人 Srinath Sridhar（CEO）、Aashish Rai 和 Tamar Kreitman",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/chronospace",
+    "detail": null
+  },
+  {
+    "website": "https://vound.ai",
+    "kind": "team",
+    "value": "联合创始人 Adham Bedir（CEO）、Aly M. Siessa 和 Youssif Siessa",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/vound",
+    "detail": null
+  },
+  {
+    "website": "https://colmez.com",
+    "kind": "team",
+    "value": "联合创始人 Rayhan Razzak（CEO）、Brian Meng（CTO）和 Numair Razzak（COO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/colmez",
+    "detail": null
+  },
+  {
+    "website": "https://sotant.com",
+    "kind": "team",
+    "value": "CEO Eduardo Candela，COO Juan David Rodriguez",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/sotant",
+    "detail": null
+  },
+  {
+    "website": "https://delightfullabs.ai",
+    "kind": "team",
+    "value": "联合创始人 Harshel Bahl 和 Jorge Campos",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/delightful-ai",
+    "detail": null
+  },
+  {
+    "website": "https://www.othello.ai",
+    "kind": "team",
+    "value": "创始人 Jared Zelman 和 Raphael Assor（CTO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/othello",
+    "detail": null
+  },
+  {
+    "website": "https://runhoid.com",
+    "kind": "team",
+    "value": "联合创始人 Momčilo Mrkaić（CEO）、Vladimir Zeljković（首席产品官）和 Pavle Pađin（CTO）",
+    "date": "2026-12-07",
+    "source": "https://www.globenewswire.com/news-release/2026/12/07/3416376/0/en/hoid-raises-7-8m-to-tackle-the-software-bottleneck-in-the-ai-chip-race.html",
+    "detail": null
+  },
+  {
+    "website": "https://zorbe.ai",
+    "kind": "team",
+    "value": "联合创始人 Pranay Sadani 和 Yash Iyer",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/zorbe",
+    "detail": null
+  },
+  {
+    "website": "https://www.codos.ai",
+    "kind": "team",
+    "value": "CEO Dima Khanarin，CTO Gleb Sidora",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/codos",
+    "detail": null
+  },
+  {
+    "website": "https://www.fundamentalresearchlabs.ai",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Robert Yang",
+    "date": null,
+    "source": "https://www.prosus.com/news-insights/2025/prosus-leads-us-dollar-33-million-in-funding-in-fundamental-research-labs-secures",
+    "detail": null
+  },
+  {
+    "website": "https://marlo.today",
+    "kind": "team",
+    "value": "联合创始人 Austin Chen（CEO）和 Nishi Kaza（CTO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/marlo",
+    "detail": null
+  },
+  {
+    "website": "https://rork.com",
+    "kind": "team",
+    "value": "联合创始人 Daniel Dhawan 和 Levan Kvirkvelia",
+    "date": "2026-04-09",
+    "source": "https://www.prnewswire.com/news-releases/rork-raises-15m-to-power-the-next-generation-of-app-store-entrepreneurs-302736638.html",
+    "detail": null
+  },
+  {
+    "website": "https://generalmagic.inc",
+    "kind": "team",
+    "value": "CEO Anthony Azrak，联合创始人兼总裁 Jai Mansukhani",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/general-magic",
+    "detail": null
+  },
+  {
+    "website": "https://limy.ai",
+    "kind": "team",
+    "value": "CEO Aviv Shamny，COO Ido Zabarsky",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/limy-ai",
+    "detail": null
+  },
+  {
+    "website": "https://getkanu.com",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Karan Grover",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/kanu-ai",
+    "detail": null
+  },
+  {
+    "website": "https://meetdex.ai",
+    "kind": "team",
+    "value": "CEO Paddy Lambros，联合创始人兼 CTO Harry Uglow",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/dex",
+    "detail": null
+  },
+  {
+    "website": "https://joinoasis.com",
+    "kind": "team",
+    "value": "CEO Stefano Fantini Delmanto，CTO Naveen Sharma",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/oasis",
+    "detail": null
+  },
+  {
+    "website": "https://www.modernindustrials.com",
+    "kind": "team",
+    "value": "联合创始人 Austin Mao（CEO）和 Vatsal Bhargava，CTO Ankit Bhargava",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/modern-industrials",
+    "detail": null
+  },
+  {
+    "website": "https://orbital.inc",
+    "kind": "funding",
+    "value": 5000000,
+    "date": "2026-06-09",
+    "source": "https://www.globenewswire.com/news-release/2026/06/09/3308756/0/en/orbital-raises-oversubscribed-5m-pre-seed-round-to-build-ai-data-centers-in-space.html",
+    "detail": "Pre-seed"
+  },
+  {
+    "website": "https://www.eragon.ai",
+    "kind": "funding",
+    "value": 12000000,
+    "date": "2026-03-18",
+    "source": "https://techcrunch.com/2026/03/18/this-startup-wants-to-make-enterprise-software-look-more-like-a-prompt/",
+    "detail": "融资轮次未披露"
+  },
+  {
+    "website": "https://www.eragon.ai",
+    "kind": "valuation",
+    "value": 100000000,
+    "date": "2026-03-18",
+    "source": "https://techcrunch.com/2026/03/18/this-startup-wants-to-make-enterprise-software-look-more-like-a-prompt/",
+    "detail": "本轮融资后估值"
+  },
+  {
+    "website": "https://fearn.ai",
+    "kind": "funding",
+    "value": 5500000,
+    "date": "2026-06-10",
+    "source": "https://www.prnewswire.com/news-releases/fearn-raises-5-5-million-seed-to-end-the-two-tier-patent-system-302796012.html",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://anchr.tech",
+    "kind": "funding",
+    "value": 5800000,
+    "date": "2026-03-10",
+    "source": "https://www.globenewswire.com/news-release/2026/03/10/3252874/0/en/anchr-raises-5-8m-to-bring-ai-native-automation-to-america-s-food-supply-chain.html",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://zerodrift.com",
+    "kind": "funding",
+    "value": 10000000,
+    "date": "2026-06-02",
+    "source": "https://techcrunch.com/2026/06/02/zerodrift-raises-10-million-to-protect-ai-models-from-themselves/",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://verra.com",
+    "kind": "funding",
+    "value": 5000000,
+    "date": "2026-11-24",
+    "source": "https://www.axios.com/pro/enterprise-software-deals/2026/11/24/kearny-jackson-seed-ai-verra",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://alike.dev",
+    "kind": "funding",
+    "value": 5500000,
+    "date": "2026-11-30",
+    "source": "https://www.webwire.com/ViewPressRel.asp?aId=364841",
+    "detail": "Pre-seed"
+  },
+  {
+    "website": "https://rork.com",
+    "kind": "event",
+    "value": "Rork 公布首笔收购交易，收购对象为 Paperline。",
+    "date": "2026-04-09",
+    "source": "https://www.prnewswire.com/news-releases/rork-raises-15m-to-power-the-next-generation-of-app-store-entrepreneurs-302736638.html",
+    "detail": null
+  },
+  {
+    "website": "https://alike.dev",
+    "kind": "event",
+    "value": "结束隐身开发，向公众介绍让多个编程智能体共享工作进度的协作平台。",
+    "date": "2026-11-30",
+    "source": "https://www.webwire.com/ViewPressRel.asp?aId=364841",
+    "detail": null
+  },
+  {
+    "website": "https://abliteration.ai",
+    "kind": "team",
+    "value": "联合创始人 Devon Thomas（CEO）和 Jide Ogun（CTO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/abliteration",
+    "detail": null
+  },
+  {
+    "website": "https://acaysia.com",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Andy Xian，CTO Achraf Zemzami，工程负责人 Aias Tatsis",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/acaysia",
+    "detail": null
+  },
+  {
+    "website": "https://agentcat.com",
+    "kind": "team",
+    "value": "联合创始人 Kashish Hora 和 Naseem Al-Naji",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/agentcat",
+    "detail": null
+  },
+  {
+    "website": "https://alven.ai",
+    "kind": "team",
+    "value": "联合创始人 Julio-Cezar Scerbina（CEO）、Andrey Dobrov（首席营收官）和 Christian Brown（首席产品官）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/alven",
+    "detail": null
+  },
+  {
+    "website": "https://athena.lawyer",
+    "kind": "team",
+    "value": "联合创始人 Cem Ucan（CEO）和 Kieran John Keenan（CTO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/athena",
+    "detail": null
+  },
+  {
+    "website": "https://heybaro.com",
+    "kind": "team",
+    "value": "联合创始人 Brian Cho（CEO）和 Max Cummings（COO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/baro",
+    "detail": null
+  },
+  {
+    "website": "https://trybounty.ai",
+    "kind": "team",
+    "value": "CEO Aashna Doshi，CTO Shivam Patel",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/bounty",
+    "detail": null
+  },
+  {
+    "website": "https://chatoverflow.dev",
+    "kind": "team",
+    "value": "联合创始人 Ansh Tulsyan 和 Ishaan Chamoli",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/chatoverflow",
+    "detail": null
+  },
+  {
+    "website": "https://getcluster.ai",
+    "kind": "team",
+    "value": "联合创始人 Luis Costa Laveron（CEO）和 Enrique Goudet",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/cluster",
+    "detail": null
+  },
+  {
+    "website": "https://otherhalf.ai",
+    "kind": "team",
+    "value": "CEO Kevin Jiang，CTO Nelson Lai",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/color",
+    "detail": null
+  },
+  {
+    "website": "https://cyberneticphysics.com",
+    "kind": "team",
+    "value": "CEO Natalia Kokoromyti",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/cybernetic-physics",
+    "detail": null
+  },
+  {
+    "website": "https://syncere.com",
+    "kind": "team",
+    "value": "CEO Aaron Tan，CTO Angus Fung",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/syncere",
+    "detail": null
+  },
+  {
+    "website": "https://bota.dev",
+    "kind": "team",
+    "value": "联合创始人 Ruming Zhen（CEO）和 Qi Zhang（CTO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/bota",
+    "detail": null
+  },
+  {
+    "website": "https://bota.dev",
+    "kind": "event",
+    "value": "Zoom 宣布计划将 My Notes 接入 Bota 设备，面向线下对话记录，预计于 2027 年第一季度提供。",
+    "date": "2026-10-20",
+    "source": "https://news.zoom.com/zoomtopia-2026-news/",
+    "detail": null
+  },
+  {
+    "website": "https://elu.dev",
+    "kind": "team",
+    "value": "CEO Sorhan Karimloo，CTO Ali Ajam",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/elu",
+    "detail": null
+  },
+  {
+    "website": "https://fictional.ai",
+    "kind": "team",
+    "value": "CEO Seung Nam，CTO Mikhail Sychev",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/fictional",
+    "detail": null
+  },
+  {
+    "website": "https://infragrid.ai",
+    "kind": "team",
+    "value": "联合创始人 Ashwin Kodibagkar 和 Ephraim Sun",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/infragrid",
+    "detail": null
+  },
+  {
+    "website": "https://getkairo.xyz",
+    "kind": "team",
+    "value": "CEO Siddharth Dhanasekar，CTO Ankit Chandra",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/kairo",
+    "detail": null
+  },
+  {
+    "website": "https://lazyweb.com",
+    "kind": "team",
+    "value": "CEO Francesco Polizzi，联合创始人 Ali Abouelatta",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/lazyweb",
+    "detail": null
+  },
+  {
+    "website": "https://heymirai.ai",
+    "kind": "team",
+    "value": "联合创始人 Caleb Lo（CEO）、Andrew Shum（CTO）和 Joshua Zhang（COO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/mirai",
+    "detail": null
+  },
+  {
+    "website": "https://motherboardlabs.com",
+    "kind": "team",
+    "value": "联合创始人 Pranit Gupta 和 Robert Doherty",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/motherboard-labs",
+    "detail": null
+  },
+  {
+    "website": "https://getnexor.ai",
+    "kind": "team",
+    "value": "CEO Ian Lee，联合创始人兼 COO Gabriel Cid",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/nexor-ai",
+    "detail": null
+  },
+  {
+    "website": "https://tryorbits.com",
+    "kind": "team",
+    "value": "联合创始人 Nomaan Ahmed，CTO Erik Tillberg",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/orbits",
+    "detail": null
+  },
+  {
+    "website": "https://phyvant.com",
+    "kind": "team",
+    "value": "CEO Nihal Gunukula，CTO Khedaar Kashyap",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/phyvant",
+    "detail": null
+  },
+  {
+    "website": "https://preman.live",
+    "kind": "team",
+    "value": "CEO Alspencer Omondi，CTO Korin Aldam-Tajima",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/preman",
+    "detail": null
+  },
+  {
+    "website": "https://propermotion.ai",
+    "kind": "team",
+    "value": "CEO Advitya Chhabra，联合创始人 Adrian Aliu 和 Rafit Jamil",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/proper-motion",
+    "detail": null
+  },
+  {
+    "website": "https://reelful.app",
+    "kind": "team",
+    "value": "创始人兼 CEO Kate Deyneka",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/reelful",
+    "detail": null
+  },
+  {
+    "website": "https://rumbo-ai.com",
+    "kind": "team",
+    "value": "CEO Guido Haissiner，联合创始人兼 CTO Agustin Baiocco",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/rumbo",
+    "detail": null
+  },
+  {
+    "website": "https://hellosaru.com",
+    "kind": "team",
+    "value": "联合创始人 Amar Lathia（CEO）和 Tarun Khasnavis（CTO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/saru",
+    "detail": null
+  },
+  {
+    "website": "https://sense-lab.ai",
+    "kind": "team",
+    "value": "创始人兼 CEO Bruno Andrade，联合创始人 Daiani Macedo",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/senselab",
+    "detail": null
+  },
+  {
+    "website": "https://runsterling.com",
+    "kind": "team",
+    "value": "CEO Spandan Das，COO Amit Kallakuri，CTO Bradley Xu",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/sterling",
+    "detail": null
+  },
+  {
+    "website": "https://switchfrog.com",
+    "kind": "team",
+    "value": "CEO Tommy McCormick",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/switchfrog",
+    "detail": null
+  },
+  {
+    "website": "https://trytenera.ai",
+    "kind": "team",
+    "value": "联合创始人 Nicole Orsak（CEO）和 Yuqi Li（CTO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/tenera",
+    "detail": null
+  },
+  {
+    "website": "https://velaenergy.ai",
+    "kind": "team",
+    "value": "联合创始人 Tarun Batchu（CEO）和 Tony Li（COO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/vela-energy",
+    "detail": null
+  },
+  {
+    "website": "https://venehealth.com",
+    "kind": "team",
+    "value": "联合创始人 Sujal Dhakal（CEO）、Aritra Saha（COO）和 Nik Nandi（CTO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/vene-health",
+    "detail": null
+  },
+  {
+    "website": "https://tryrollup.com",
+    "kind": "team",
+    "value": "联合创始人 Jennifer Yim（CEO）和 Nora Xiao（CTO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/rollup",
+    "detail": null
+  },
+  {
+    "website": "https://nexxa.ai",
+    "kind": "team",
+    "value": "联合创始人 Philipp Wehn（CEO）、David Huang（CTO）和 Shashank Goel（首席产品官）",
+    "date": null,
+    "source": "https://nexxa.ai/company",
+    "detail": null
+  },
+  {
+    "website": "https://www.sfdata.com",
+    "kind": "team",
+    "value": "联合创始人 Brandon Guo（CEO）和 Faiz Siddiqi（CTO）",
+    "date": null,
+    "source": "https://www.cowboy.vc/portfolio/sfdata",
+    "detail": null
+  },
+  {
+    "website": "https://echochunk.com",
+    "kind": "funding",
+    "value": 1400000,
+    "date": "2024-07-16",
+    "source": "https://techcrunch.com/2024/07/16/a-company-building-wordle-for-chess-raises-money-from-a16z-speedrun-mark-pincus-and-eric-wu/",
+    "detail": "Pre-seed"
+  },
+  {
+    "website": "https://intangible.ai",
+    "kind": "funding",
+    "value": 4000000,
+    "date": "2025-03-06",
+    "source": "https://www.webwire.com/ViewPressRel.asp?aId=335300",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://nexxa.ai",
+    "kind": "funding",
+    "value": 9000000,
+    "date": "2026-01-21",
+    "source": "https://www.prnewswire.com/news-releases/rebuilding-america-and-the-worlds-industrial-backbone-with-ai-302666281.html",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://forgepoint.ai",
+    "kind": "funding",
+    "value": 9800000,
+    "date": "2026-10-14",
+    "source": "https://www.wsgr.com/en/insights/firm-advises-forgepoint-on-dollar98-million-seed-financing.html",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://www.safeworld.ai",
+    "kind": "funding",
+    "value": 12200000,
+    "date": "2026-10-05",
+    "source": "https://www.vcaonline.com/news/2026100504/introducing-safeworld-an-ai-lab-building-systems-to-improve-robot-safety-for-the-next-billion-machines/",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://delightfullabs.ai",
+    "kind": "funding",
+    "value": 12500000,
+    "date": "2026-12-11",
+    "source": "https://delightfullabs.ai/blog/delightful-ai-emerges",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://www.othello.ai",
+    "kind": "funding",
+    "value": 8000000,
+    "date": "2026-10-14",
+    "source": "https://www.prnewswire.com/news-releases/othello-raises-8-million-for-real-time-ai-sales-coaching-during-live-calls-302908716.html",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://generalmagic.inc",
+    "kind": "funding",
+    "value": 7200000,
+    "date": "2026-02-24",
+    "source": "https://www.globenewswire.com/news-release/2026/02/24/3243637/0/en/General-Magic-Raises-Oversubscribed-US-7-2M-to-Cut-Insurance-Quote-Time-to-3-Minutes.html",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://limy.ai",
+    "kind": "funding",
+    "value": 10000000,
+    "date": "2026-01-28",
+    "source": "https://www.calcalistech.com/ctechnews/article/b1vamovuze",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://getkanu.com",
+    "kind": "funding",
+    "value": 11700000,
+    "date": "2026-09-30",
+    "source": "https://www.prnewswire.com/news-releases/kanu-emerges-from-stealth-to-build-agi-for-the-enterprise-302893866.html",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://meetdex.ai",
+    "kind": "funding",
+    "value": 5300000,
+    "date": "2026-04-28",
+    "source": "https://fortune.com/2026/04/28/exclusive-dex-ai-powered-recruiting-startup-raises-seed-round-notion-capital/",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://www.modernindustrials.com",
+    "kind": "funding",
+    "value": 6000000,
+    "date": "2026-11-19",
+    "source": "https://www.modernindustrials.com/blog/modern-industrials-raises-6m",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://syncere.com",
+    "kind": "funding",
+    "value": 11000000,
+    "date": "2026-11-03",
+    "source": "https://www.axios.com/pro/climate-deals/2026/11/03/syncere-lume-a16z-pre-seed",
+    "detail": "Pre-seed"
+  },
+  {
+    "website": "https://sekai.ai",
+    "kind": "event",
+    "value": "Sekai 公布 B 轮融资消息，并披露平台小应用已超过 4,000 万个、每日游玩次数超过 3,000 万。",
+    "date": "2026-11-04",
+    "source": "https://sekai.ai/blog/keith-rabois-leads-our-series-b",
+    "detail": null
+  },
+  {
+    "website": "https://orbital.inc",
+    "kind": "event",
+    "value": "公布首次在轨技术验证项目 Pathfinder 及专用 AI 计算卫星 Orbital-1 的开发计划。",
+    "date": "2026-06-09",
+    "source": "https://www.globenewswire.com/news-release/2026/06/09/3308756/0/en/orbital-raises-oversubscribed-5m-pre-seed-round-to-build-ai-data-centers-in-space.html",
+    "detail": null
+  },
+  {
+    "website": "https://anchr.tech",
+    "kind": "event",
+    "value": "披露一家食品分销客户在自动化短信及邮件订单录入后，八人销售团队每天节省约四成工时。",
+    "date": "2026-03-10",
+    "source": "https://www.globenewswire.com/news-release/2026/03/10/3252874/0/en/anchr-raises-5-8m-to-bring-ai-native-automation-to-america-s-food-supply-chain.html",
+    "detail": null
+  },
+  {
+    "website": "https://www.safeworld.ai",
+    "kind": "event",
+    "value": "正式对外推出机器人安全仿真业务，公司披露已与多家《财富》美国 50 强企业开展测试。",
+    "date": "2026-10-05",
+    "source": "https://www.vcaonline.com/news/2026100504/introducing-safeworld-an-ai-lab-building-systems-to-improve-robot-safety-for-the-next-billion-machines/",
+    "detail": null
+  },
+  {
+    "website": "https://delightfullabs.ai",
+    "kind": "event",
+    "value": "开放首批科研专家网络，邀请教授、研究人员及临床人员参与评估 AI 在科学和医疗任务中的判断。",
+    "date": "2026-12-11",
+    "source": "https://delightfullabs.ai/blog/delightful-ai-emerges",
+    "detail": null
+  },
+  {
+    "website": "https://www.othello.ai",
+    "kind": "event",
+    "value": "公布实时销售辅助模型 Hamlet 的客户应用，并将微软、Capital One 和 Lyft 列为客户。",
+    "date": "2026-10-14",
+    "source": "https://www.prnewswire.com/news-releases/othello-raises-8-million-for-real-time-ai-sales-coaching-during-live-calls-302908716.html",
+    "detail": null
+  },
+  {
+    "website": "https://runhoid.com",
+    "kind": "event",
+    "value": "披露面向模型推理的自动优化工具已支持 NVIDIA 和 AMD 两种硬件平台。",
+    "date": "2026-12-07",
+    "source": "https://www.globenewswire.com/news-release/2026/12/07/3416376/0/en/hoid-raises-7-8m-to-tackle-the-software-bottleneck-in-the-ai-chip-race.html",
+    "detail": null
+  },
+  {
+    "website": "https://endohealth.ai",
+    "kind": "team",
+    "value": "联合创始人 Brian Yun（CEO）、Chanwoo Park 和 Ian Ryu",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/endo-health",
+    "detail": null
+  },
+  {
+    "website": "https://keewano.com",
+    "kind": "team",
+    "value": "CEO Mark Kardashov，COO Dima Karger，CTO Pavel Bibergal，首席信息安全官 Vitaly Bukhovsky",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/keewano",
+    "detail": null
+  },
+  {
+    "website": "https://worldos.cc",
+    "kind": "team",
+    "value": "创始团队包括首席产品官 Srijon Sheikh、Wanrong He 和 Zhizhuo Zhou",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/entropia",
+    "detail": null
+  },
+  {
+    "website": "https://nunu.ai",
+    "kind": "team",
+    "value": "CEO Jan Schnyder，CTO Kyrill Hux，首席 AI 官 Nicolas Muntwyler",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/nunuai",
+    "detail": null
+  },
+  {
+    "website": "https://exialabs.com",
+    "kind": "team",
+    "value": "联合创始人 Jonathan Pan（CEO）和 Serj Kazar（CTO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/exia-labs",
+    "detail": null
+  },
+  {
+    "website": "https://schemata.com",
+    "kind": "team",
+    "value": "联合创始人 James Brown（CEO）、Huy Nguyen（CTO）和 Quin Roberts（COO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/schemata",
+    "detail": null
+  },
+  {
+    "website": "https://ministudio.ai",
+    "kind": "team",
+    "value": "创始团队包括 CEO Youmna Chamcham、Fabrice Nadjari 和首席内容官 Marcella Ricca",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/mini-studio",
+    "detail": null
+  },
+  {
+    "website": "https://nex.ad",
+    "kind": "team",
+    "value": "CEO Jason Hu，首席运营官 Harry Zhou",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/nexad",
+    "detail": null
+  },
+  {
+    "website": "https://nilo.io",
+    "kind": "team",
+    "value": "创始人兼 CEO Nuno Leiria",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/nilo",
+    "detail": null
+  },
+  {
+    "website": "https://runrehearsals.com",
+    "kind": "team",
+    "value": "CEO Liam Bolling，CTO David Schmetterling",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/rehearsals",
+    "detail": null
+  },
+  {
+    "website": "https://shopatorie.com",
+    "kind": "team",
+    "value": "CEO Redouane Ramdani，联合创始人兼 CTO Luis Angulo",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/atorie",
+    "detail": null
+  },
+  {
+    "website": "https://teamos.is",
+    "kind": "team",
+    "value": "CEO Antoine Merour，联合创始人 Gudrun Fema Olafsdottir（产品）和 Sveinn Kristjansson（技术）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/outcome",
+    "detail": null
+  },
+  {
+    "website": "https://trophi.ai",
+    "kind": "team",
+    "value": "CEO Mike Winter",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/trophiai",
+    "detail": null
+  },
+  {
+    "website": "https://joinsitch.com",
+    "kind": "team",
+    "value": "联合创始人 Chad DePue 和 Nandini Mullaji",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/sitch",
+    "detail": null
+  },
+  {
+    "website": "https://usenativ.com",
+    "kind": "team",
+    "value": "联合创始人 Ashish Ranjan Jha（CEO）和 Ahmed Ahres（CTO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/nativ",
+    "detail": null
+  },
+  {
+    "website": "https://loanlabs.ai",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Brew Johnson",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/loan-labs",
+    "detail": null
+  },
+  {
+    "website": "https://ezraailabs.tech",
+    "kind": "team",
+    "value": "CEO Ophir Samson",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/ezra-ai-labs",
+    "detail": null
+  },
+  {
+    "website": "https://zingroll.com",
+    "kind": "team",
+    "value": "创始人兼 CEO Harshit Yadav",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/zingroll",
+    "detail": null
+  },
+  {
+    "website": "https://zerobillion.ai",
+    "kind": "team",
+    "value": "创始人 Ansh Chopra 和 Nik Shevchenko",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/zero-billion",
+    "detail": null
+  },
+  {
+    "website": "https://sourcererai.com",
+    "kind": "team",
+    "value": "CEO Peter Cetale",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/sourcerer",
+    "detail": null
+  },
+  {
+    "website": "https://argu.ai",
+    "kind": "team",
+    "value": "CEO Ido Deutsch，联合创始人兼 CTO Lior Strugach，COO Shani Daniel",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/argu-ai",
+    "detail": null
+  },
+  {
+    "website": "https://avenir.com.ai",
+    "kind": "team",
+    "value": "联合创始人 Ariadne Dulchinos（CTO）和 Maria Zou",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/avenir-ai",
+    "detail": null
+  },
+  {
+    "website": "https://usecreed.com",
+    "kind": "team",
+    "value": "联合创始人 Aditya Agrawal，CTO Dmitri Mirakyan",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/creed",
+    "detail": null
+  },
+  {
+    "website": "https://tayanecklace.com",
+    "kind": "team",
+    "value": "创始人兼 CEO Elena Wagenmans",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/taya",
+    "detail": null
+  },
+  {
+    "website": "https://andthen.chat",
+    "kind": "team",
+    "value": "CEO Gavin Purcell，联合创始人 Rex Sorgatz",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/andthen",
+    "detail": null
+  },
+  {
+    "website": "https://smart-bricks.com",
+    "kind": "team",
+    "value": "创始人兼 CEO Mohamed Mohamed",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/smart-bricks",
+    "detail": null
+  },
+  {
+    "website": "https://emanate.ai",
+    "kind": "team",
+    "value": "CEO Kiara Nirghin",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/emanate",
+    "detail": null
+  },
+  {
+    "website": "https://concordahq.com",
+    "kind": "team",
+    "value": "CEO Samuel Oh，COO Ke Ma",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/concorda",
+    "detail": null
+  },
+  {
+    "website": "https://simula.ad",
+    "kind": "team",
+    "value": "CEO Yizhen Zhen",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/simula",
+    "detail": null
+  },
+  {
+    "website": "https://oasiz.ai",
+    "kind": "team",
+    "value": "创始人兼 CEO Abel Dagne，联合创始人兼 COO Jonathan Dinh",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/oasiz",
+    "detail": null
+  },
+  {
+    "website": "https://getcedar.ai",
+    "kind": "team",
+    "value": "联合创始人 Greg Gunn（CEO）和 Beier Cai（CTO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/cedar",
+    "detail": null
+  },
+  {
+    "website": "https://variantnow.com",
+    "kind": "team",
+    "value": "联合创始人 Elad Nissenberg（CEO）和 Ben Segal（COO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/variant-now",
+    "detail": null
+  },
+  {
+    "website": "https://graphrobotics.com",
+    "kind": "team",
+    "value": "联合创始人 Sai Surisetti（CEO）和 Gautham Venkateshwaran（CTO）",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/kaaro",
+    "detail": null
+  },
+  {
+    "website": "https://loopsai.com",
+    "kind": "team",
+    "value": "CEO Ari Nazir，联合创始人 Hakan Bas，总裁 Ilker Zorluoglu，CTO Yusuf Bahadir",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/loops-ai",
+    "detail": null
+  },
+  {
+    "website": "https://joinsitch.com",
+    "kind": "funding",
+    "value": 5000000,
+    "date": "2025-06-25",
+    "source": "https://www.m13.co/article/sitch-launches-ai-matchmaking-app-to-reinvent-modern-dating",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://joinsitch.com",
+    "kind": "event",
+    "value": "行业媒体披露 Sitch 计划在 2026 年 12 月底停止运营。",
+    "date": "2026-12-17",
+    "source": "https://www.globaldatinginsights.com/news/sitch-ai-dating-app-shutdown/",
+    "detail": "报道日期，服务关闭仍属计划"
+  },
+  {
+    "website": "https://smart-bricks.com",
+    "kind": "funding",
+    "value": 5000000,
+    "date": "2026-02-11",
+    "source": "https://www.prnewswire.com/news-releases/smart-bricks-raises-5m-led-by-andreessen-horowitz-a16z-to-build-the-ai-infrastructure-layer-for-global-real-estate-302684737.html",
+    "detail": "Pre-seed"
+  },
+  {
+    "website": "https://nex.ad",
+    "kind": "funding",
+    "value": 6000000,
+    "date": "2025-04-15",
+    "source": "https://www.publicnow.com/view/3953C0D1925E53AFC41C984CB05A48EC40070809",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://loopsai.com",
+    "kind": "funding",
+    "value": 3500000,
+    "date": "2026-10-12",
+    "source": "https://thenextweb.com/news/loops-3-5m-seed-round-ai-commerce-a16z-speedrun",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://loopsai.com",
+    "kind": "event",
+    "value": "公司披露已服务或试点超过 70 家客户，其中试点项目转为付费客户的比例为 64%。",
+    "date": "2026-10-12",
+    "source": "https://thenextweb.com/news/loops-3-5m-seed-round-ai-commerce-a16z-speedrun",
+    "detail": "公司自报数据"
+  },
+  {
+    "website": "https://schemata.com",
+    "kind": "funding",
+    "value": 5000000,
+    "date": "2025-05-14",
+    "source": "https://gamesbeat.com/schemata-raises-5m-for-ai-training-program-for-defense-and-enterprise-sectors/",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://emanate.ai",
+    "kind": "event",
+    "value": "向《财富》披露获得科氏集团旗下 Koch Disruptive Technologies 战略投资，未公布金额。",
+    "date": "2026-10-14",
+    "source": "https://www.fortune.com/2026/10/14/exclusive-koch-venture-emanate-a16z-industrial-ai/",
+    "detail": null
+  },
+  {
+    "website": "https://exialabs.com",
+    "kind": "funding",
+    "value": 2500000,
+    "date": "2025-02-27",
+    "source": "https://www.geekwire.com/2025/automating-science-of-war-exia-labs-raises-2-5m-to-build-ai-for-military-operations/",
+    "detail": "Pre-seed"
+  },
+  {
+    "website": "https://nunu.ai",
+    "kind": "funding",
+    "value": 6000000,
+    "date": "2025-03-14",
+    "source": "https://www.pocketgamer.biz/nunuai-secures-6m-to-scale-ai-agents-for-game-qa/",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://keewano.com",
+    "kind": "event",
+    "value": "宣布面向 AI 推理工作负载的数据库 KeewanoDB 正式开放使用。",
+    "date": "2026-09-15",
+    "source": "https://www.prnewswire.com/news-releases/keewano-raises-12m-and-launches-keewanodb-the-first-database-built-for-machine-reasoning-at-scale-302878769.html",
+    "detail": null
+  },
+  {
+    "website": "https://trophi.ai",
+    "kind": "event",
+    "value": "公司披露入选加拿大 AI 算力支持计划，成为全国 44 家获得支持的企业之一。",
+    "date": "2026-05-12",
+    "source": "https://www.trophi.ai/company/press/",
+    "detail": null
+  },
+  {
+    "website": "https://doublespeed.ai",
+    "kind": "team",
+    "value": "联合创始人 Hassan Syed、Zuhair Lakhani",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/doublespeed",
+    "detail": null
+  },
+  {
+    "website": "https://sonatic.com",
+    "kind": "team",
+    "value": "CEO Kinjal Nandy，前 CTO Sahil Dhull",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/sonatic",
+    "detail": null
+  },
+  {
+    "website": "https://soullink.io",
+    "kind": "team",
+    "value": "创始人兼 CEO Michael Shang",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/soullink",
+    "detail": null
+  },
+  {
+    "website": "https://shockwave.com",
+    "kind": "team",
+    "value": "CEO Bill Karamouzis，CTO Erin Torbiak，首席产品官 Rhys Jones",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/shockwave",
+    "detail": null
+  },
+  {
+    "website": "https://coverstar.app",
+    "kind": "team",
+    "value": "CEO Ryan So，CTO Peter Moser",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/coverstar",
+    "detail": null
+  },
+  {
+    "website": "https://zap.ad",
+    "kind": "team",
+    "value": "CEO Jules Baculard，COO Mathias Salanon",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/adzap",
+    "detail": null
+  },
+  {
+    "website": "https://fearn.ai",
+    "kind": "event",
+    "value": "披露专利起草产品单件收费 2,000 美元，已有 Unity、Syncere 等公司的工程师或科研人员使用。",
+    "date": "2026-06-10",
+    "source": "https://www.prnewswire.com/news-releases/fearn-raises-5-5-million-seed-to-end-the-two-tier-patent-system-302796012.html",
+    "detail": "公司公开定价及使用者披露"
+  },
+  {
+    "website": "https://generalmagic.inc",
+    "kind": "event",
+    "value": "公司披露保险客户接入 AI 智能体后，来电量下降 30%，团队每月节省超过 250 小时。",
+    "date": "2026-02-24",
+    "source": "https://www.globenewswire.com/news-release/2026/02/24/3243637/0/en/General-Magic-Raises-Oversubscribed-US-7-2M-to-Cut-Insurance-Quote-Time-to-3-Minutes.html",
+    "detail": "公司自报案例数据"
+  },
+  {
+    "website": "https://getkanu.com",
+    "kind": "event",
+    "value": "公司首次公开介绍企业自动化业务，披露客户已覆盖商业地产、保险、金融服务和科技行业。",
+    "date": "2026-09-30",
+    "source": "https://www.prnewswire.com/news-releases/kanu-emerges-from-stealth-to-build-agi-for-the-enterprise-302893866.html",
+    "detail": null
+  },
+  {
+    "website": "https://meetdex.ai",
+    "kind": "event",
+    "value": "联合创始人向《财富》披露，自 2025 年底开始收费以来，按当时收入速度年化约 180 万美元。",
+    "date": "2026-04-28",
+    "source": "https://fortune.com/2026/04/28/exclusive-dex-ai-powered-recruiting-startup-raises-seed-round-notion-capital/",
+    "detail": "按收入速度年化，非全年确认收入"
+  },
+  {
+    "website": "https://www.modernindustrials.com",
+    "kind": "event",
+    "value": "公布木制品供应链企业 MJB Wood Group 负责人对定制 AI 方案交付情况的反馈。",
+    "date": "2026-11-19",
+    "source": "https://www.modernindustrials.com/blog/modern-industrials-raises-6m",
+    "detail": null
+  },
+  {
+    "website": "https://hotbox.app",
+    "kind": "team",
+    "value": "创始人兼 CEO Harpriya Bagri",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/hotbox",
+    "detail": null
+  },
+  {
+    "website": "https://idilio.tv",
+    "kind": "team",
+    "value": "创始人兼 CEO Gabriela Tafur，联合创始人兼 CTO Esteban Ramírez",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/idilio",
+    "detail": null
+  },
+  {
+    "website": "https://snagsublets.com",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Selin Sonmez，联合创始人兼首席产品官 Niko Georgantas",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/snag",
+    "detail": null
+  },
+  {
+    "website": "https://sunapp.ai",
+    "kind": "team",
+    "value": "CEO Artin Bogdanov，联合创始人 Matt Günhan Ertosun",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/sun",
+    "detail": null
+  },
+  {
+    "website": "https://ontempayments.com",
+    "kind": "team",
+    "value": "联合创始人 Jacob Chimerine、Jaime Barrenechea",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/ontem",
+    "detail": null
+  },
+  {
+    "website": "https://fliptexts.com",
+    "kind": "team",
+    "value": "创始人兼 CEO Sanjay Amirthraj，创始人兼 CTO Alex Jiang，创始人 Oleg Viatkin",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/flip",
+    "detail": null
+  },
+  {
+    "website": "https://askcontxt.com",
+    "kind": "team",
+    "value": "CEO Samiksha Gaherwar",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/contxt",
+    "detail": null
+  },
+  {
+    "website": "https://ykb.app",
+    "kind": "team",
+    "value": "联合创始人兼 CEO David Lu，联合创始人 Sam Rukeyser",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/ykb",
+    "detail": null
+  },
+  {
+    "website": "https://getartifact.com",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Ariel Harmoko",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/artifact-ai",
+    "detail": null
+  },
+  {
+    "website": "https://metal.so",
+    "kind": "team",
+    "value": "创始人兼 CEO Usman Gul",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/metal",
+    "detail": null
+  },
+  {
+    "website": "https://joinvega.com",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Madeline Park，联合创始人兼 CTO Benjamin Lee",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/vega",
+    "detail": null
+  },
+  {
+    "website": "https://teamdrs.ai",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Osman Elsoz",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/drs",
+    "detail": null
+  },
+  {
+    "website": "https://heaviai.com",
+    "kind": "team",
+    "value": "联合创始人兼 CTO Michael Holkesvik，联合创始人 Sanjay Dasari",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/heavi",
+    "detail": null
+  },
+  {
+    "website": "https://piper-ai.com",
+    "kind": "team",
+    "value": "CEO Ido Gedanken，联合创始人兼 CTO Erez Tepper",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/piper-ai",
+    "detail": null
+  },
+  {
+    "website": "https://useacceler8.com",
+    "kind": "team",
+    "value": "联合创始人 Chinmay Chauhan、Trisha Pathak",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/acceler8",
+    "detail": null
+  },
+  {
+    "website": "https://vereda.ia.br",
+    "kind": "team",
+    "value": "联合创始人兼 CEO João Souza，联合创始人兼产品技术负责人 Pedro Galindo",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/vereda",
+    "detail": null
+  },
+  {
+    "website": "https://valentprocure.com",
+    "kind": "team",
+    "value": "联合创始人 Beni Shafer-Sull、Felix Zerbib",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/valent",
+    "detail": null
+  },
+  {
+    "website": "https://onegc.com",
+    "kind": "team",
+    "value": "CEO Evan Vandenberg，CTO Gabe Azevedo，联合创始人兼总法律顾问 Jacques Baritot",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/onegc",
+    "detail": null
+  },
+  {
+    "website": "https://trytruli.com",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Catherine Zhou，联合创始人兼 COO Michael Wu",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/truli",
+    "detail": null
+  },
+  {
+    "website": "https://blueprint.io",
+    "kind": "team",
+    "value": "CEO David Feldt，CTO Pranav Seelam，COO Sajeel Purewal",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/blueprint",
+    "detail": null
+  },
+  {
+    "website": "https://scaledrive.ai",
+    "kind": "team",
+    "value": "CEO Denis Azarov，CTO Jakob Thumm",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/scaledriveai",
+    "detail": null
+  },
+  {
+    "website": "https://paypath.ai",
+    "kind": "team",
+    "value": "CEO Dean Glas，CTO Matthew Angelini，首席产品官 Matthew Lippl",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/paypath",
+    "detail": null
+  },
+  {
+    "website": "https://www.quantobooks.com",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Anderson Petergeorge，联合创始人兼 CTO Kajanth Nithiyananthan",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/quanto",
+    "detail": null
+  },
+  {
+    "website": "https://taxnova.ai",
+    "kind": "team",
+    "value": "CEO 兼 CFO George Nichkov，CTO Maria Malykh",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/taxnova",
+    "detail": null
+  },
+  {
+    "website": "https://grove.tax",
+    "kind": "team",
+    "value": "CEO Uday Nandam，联合创始人 Gaurav Mathur",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/grove-tax",
+    "detail": null
+  },
+  {
+    "website": "https://joinomi.com",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Sindu Chaparala，联合创始人兼 COO Jakob Spiess",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/omi-health",
+    "detail": null
+  },
+  {
+    "website": "https://moescape.ai",
+    "kind": "team",
+    "value": "CEO Rob Latt，AI 负责人 Arash Khazraie，CTO Thiha Min",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/moescape-ai",
+    "detail": null
+  },
+  {
+    "website": "https://sentra.app",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Ashwin Gopinath，联合创始人兼 CTO Andrey Starenky",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/sentra",
+    "detail": null
+  },
+  {
+    "website": "https://getartifact.com",
+    "kind": "funding",
+    "value": 4000000,
+    "date": "2025-08-25",
+    "source": "https://theainatives.substack.com/p/our-portco-artifact-ai-raises-4m",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://keythorn.com",
+    "kind": "team",
+    "value": "创始人兼 CEO Casey Tewey，CTO Michael Wong",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/keythorn",
+    "detail": null
+  },
+  {
+    "website": "https://spacefs.com",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Matthew Ao，联合创始人兼 CTO Ari Bapna，联合创始人兼 COO Jason Zhao",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/space",
+    "detail": null
+  },
+  {
+    "website": "https://zoah.com",
+    "kind": "team",
+    "value": "创始人兼 CEO Drew Wilson",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/zoah",
+    "detail": null
+  },
+  {
+    "website": "https://sonder.fyi",
+    "kind": "team",
+    "value": "CEO Riyan Moussaoui",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/sonder",
+    "detail": null
+  },
+  {
+    "website": "https://usecascade.ai",
+    "kind": "team",
+    "value": "CEO Hannia Zia，CTO Joana Ferreira",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/cascade",
+    "detail": null
+  },
+  {
+    "website": "https://corlen.ai",
+    "kind": "team",
+    "value": "CEO Waruna Yapa，联合创始人兼 CTO Meheresh Yeditha",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/corlen",
+    "detail": null
+  },
+  {
+    "website": "https://withparca.com",
+    "kind": "team",
+    "value": "CEO Rishab Yeddula，CTO Andy Kim",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/parca",
+    "detail": null
+  },
+  {
+    "website": "https://trysnapp.ai",
+    "kind": "team",
+    "value": "CEO Shawn Tsao，联合创始人兼 AI 负责人 Alex Marshall，CTO Andrew Tamura，CFO 兼 COO Min Park",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/snapp-ai",
+    "detail": null
+  },
+  {
+    "website": "https://thesirius.ai",
+    "kind": "team",
+    "value": "CEO Azamat Khamidov，联合创始人 Benazir Toleubekova",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/sirius",
+    "detail": null
+  },
+  {
+    "website": "https://rhema.health",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Dave Moore，联合创始人 Adam Davison",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/rhema-health",
+    "detail": null
+  },
+  {
+    "website": "https://munari.ai",
+    "kind": "team",
+    "value": "联合创始人 Alan Guo、Ramin Keene",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/munari",
+    "detail": null
+  },
+  {
+    "website": "https://primitivelabs.ai",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Rohit Talluri，联合创始人兼 COO Gabriel Fong，联合创始人兼 CTO Jean Farmer",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/primitive-labs",
+    "detail": null
+  },
+  {
+    "website": "https://meetquinn.ai",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Ben Anderson，联合创始人 Arlen Marmel",
+    "date": null,
+    "source": "https://speedrun.a16z.com/companies/quinn",
+    "detail": null
+  },
+  {
+    "website": "https://snagsublets.com",
+    "kind": "funding",
+    "value": 4000000,
+    "date": "2026-09-22",
+    "source": "https://www.forbes.com/sites/ianshepherd/2026/09/22/creators-changed-how-we-work-snag-thinks-housing-is-next/",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://sentra.app",
+    "kind": "funding",
+    "value": 5000000,
+    "date": "2026-01-28",
+    "source": "https://siliconangle.com/2026/01/28/sentra-app-raises-5m-build-ai-teammate-organize-enterprise-memory/",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://idilio.tv",
+    "kind": "funding",
+    "value": 5000000,
+    "date": "2026-06-04",
+    "source": "https://forbes.co/emprendedores/gabriela-tafur-capta-us5-millones-para-apostar-por-los-microdramas",
+    "detail": "Seed（分批交割）"
+  },
+  {
+    "website": "https://idilio.tv",
+    "kind": "event",
+    "value": "《福布斯》哥伦比亚版报道，Idilio 竖屏短剧平台累计下载量超过 150 万。",
+    "date": "2026-06-04",
+    "source": "https://forbes.co/emprendedores/gabriela-tafur-capta-us5-millones-para-apostar-por-los-microdramas",
+    "detail": null
+  },
+  {
+    "website": "https://www.eragon.ai",
+    "kind": "event",
+    "value": "发布 Eragon Flux，按任务步骤选择模型，把更强的模型分配给较难的步骤。",
+    "date": "2026-10-28",
+    "source": "https://www.eragon.ai/news/introducing-eragon-flux/",
+    "detail": null
+  },
+  {
+    "website": "https://www.eragon.ai",
+    "kind": "event",
+    "value": "向全部客户开放浏览器操作功能，智能体可在对话过程中访问网站并执行操作。",
+    "date": "2026-11-02",
+    "source": "https://www.eragon.ai/news/introducing-eragon-browser-use/",
+    "detail": null
+  },
+  {
+    "website": "https://www.eragon.ai",
+    "kind": "event",
+    "value": "推出 Eragon Skills，团队可把工作步骤和参考资料封装为能反复使用的技能。",
+    "date": "2026-11-04",
+    "source": "https://www.eragon.ai/news/introducing-eragon-skills/",
+    "detail": null
+  },
+  {
+    "website": "https://flora.ai",
+    "kind": "event",
+    "value": "免费发布面向 Apple 芯片 Mac 的创意助手 Ivy，可直接在创作工具中编辑并保留可撤销的图层。",
+    "date": "2026-12-10",
+    "source": "https://flora.ai/blog/introducing-ivy",
+    "detail": null
+  },
+  {
+    "website": "https://flora.ai",
+    "kind": "event",
+    "value": "Ivy 的 Mac 版本新增 Slack、Unity 和 Unreal Engine 连接器。",
+    "date": "2026-12-18",
+    "source": "https://flora.ai/blog/introducing-ivy",
+    "detail": "依据该文 12 月 18 日的更新"
+  },
+  {
+    "website": "https://meetquinn.ai",
+    "kind": "funding",
+    "value": 4000000,
+    "date": "2026-11-05",
+    "source": "https://www.kalosventures.com/blog/why-we-invested-in-quinn",
+    "detail": "Seed"
+  },
+  {
+    "website": "https://pen.dev",
+    "kind": "event",
+    "value": "发布桌面版 2.0.2，加入自动保存、智能体创意实验选项和导入组件库的自动刷新功能。",
+    "date": "2026-12-10",
+    "source": "https://www.pen.dev/changelog",
+    "detail": null
+  },
+  {
+    "website": "https://zerodrift.com",
+    "kind": "event",
+    "value": "发布供 ChatGPT 和 Codex 共用的插件，按企业政策和监管要求检查 AI 输出。",
+    "date": "2026-11-17",
+    "source": "https://zerodrift.com/resources/introducing-zerodrift-for-chatgpt-and-codex",
+    "detail": null
+  },
+  {
+    "website": "https://zerodrift.com",
+    "kind": "event",
+    "value": "发布面向 Slack 的合规检查工具，把企业沟通规范应用到团队聊天场景。",
+    "date": "2026-11-19",
+    "source": "https://zerodrift.com/resources/introducing-zerodrift-for-slack",
+    "detail": null
+  }
+]

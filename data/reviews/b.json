@@ -1,0 +1,375 @@
+[
+  {
+    "id": "Q5380344",
+    "result": "inactive",
+    "note": "爱尔兰政府评估报告确认，Enterprise Ireland 在 2012 年 2 月以 New Frontiers 取代旧计划。2024–2026 年应按后续项目另查。",
+    "source": "https://enterprise.gov.ie/en/publications/publication-files/forf%C3%A1s/evaluation-of-enterprise-supports-for-start-ups-and-entrepreneurship.pdf#page=12",
+    "extra": "https://www.newfrontiers.ie/blog/turn-dreaming-into-doing-updates-new-frontiers-programme",
+    "programs": []
+  },
+  {
+    "id": "Q21592473",
+    "result": "found",
+    "note": "EF 官方确认 Davis AI 两名创始人在 2025 年德国首期 Bridge 驻留计划结识。记录按创始团队参营年份归档。",
+    "source": "https://www.joinef.com/posts/2026-q2-portfolio-news/",
+    "extra": "https://www.joinef.com/posts/introducing-the-bridge/?trk=article-ssr-frontend-pulse_little-text-block",
+    "programs": [
+      "Entrepreneurs First – The Bridge (Germany)"
+    ]
+  },
+  {
+    "id": "Q131542852",
+    "result": "other",
+    "note": "EU|BIC 是由欧洲商业与创新中心网络推动的质量认证。2025 年影响力报告汇总多家中心的数据，具体企业需要按当地孵化机构核验。",
+    "source": "https://ebn.eu/2025/07/14/eubic-impact-2025/",
+    "extra": "https://www.undp.org/africa/press-releases/undp-and-ebn-partner-strengthen-quality-standards-africas-incubators",
+    "programs": []
+  },
+  {
+    "id": "Q126956034",
+    "result": "no-list",
+    "note": "捷克 ESA BIC 的公开资助表列出孵化起止日。表内最晚的入驻日期为 2023 年 11 月，部分项目延续到 2025 年，尚缺 2024–2026 年新入驻的 AI 名单。",
+    "source": "https://www.esa-bic.cz/list-of-supported-startups/",
+    "extra": "https://www.esa-bic.cz/news/a-spectacular-afternoon-at-the-prague-planetarium-celebrated-the-czech-journey-to-space-project/",
+    "programs": []
+  },
+  {
+    "id": "Q22077760",
+    "result": "found",
+    "note": "已核对 2024、2025、2026 三届科技公益加速器公告，收录庭审转录、健康筛查和政策分析等 AI 团队，标明非营利属性。",
+    "source": "https://www.ffwd.org/blog/press-release-2026-accelerator-cohort",
+    "extra": "https://www.ffwd.org/blog/meet-the-2025-accelerator-cohort",
+    "programs": [
+      "Fast Forward Accelerator (United States)"
+    ]
+  },
+  {
+    "id": "Q141657538",
+    "result": "no-list",
+    "note": "法国大东部地区的文化艺术孵化器公布了 2026 年第八届 17 个入选项目，未核实其中有独立经营的 AI 创业企业。",
+    "source": "https://www.bliiida.fr/en/actualites/incubateur-fluxus-lancement-de-lincubation-pour-les-17-projets-de-la-promo-2026",
+    "extra": "https://www.bliiida.fr/en/fluxus",
+    "programs": []
+  },
+  {
+    "id": "Q135278491",
+    "result": "found",
+    "note": "福冈市 High Growth Program 的 2025 年度路演名单和 2026 年度入选公告分别确认营销、供应链分析与养老机构运营团队。",
+    "source": "https://growth-next.com/news/high-growth-program-2026-startups",
+    "extra": "https://growth-next.com/news/fgnightintokyo2025",
+    "programs": [
+      "Fukuoka Growth Next High Growth Program (Japan)"
+    ]
+  },
+  {
+    "id": "Q136125901",
+    "result": "no-list",
+    "note": "贝宁 Future Studio 提供 8 至 12 周的早期辅导和 3 至 6 个月的加速支持。申请页尚未提供可核对的 2024–2026 年 AI 团队名单。",
+    "source": "https://futurestudio.bj/programs",
+    "extra": "https://futurestudio.bj/apply?program=Incubation+Program",
+    "programs": []
+  },
+  {
+    "id": "Q20539309",
+    "result": "found",
+    "note": "核对 gener8tor 及合作方的正式公告，已建档 2024 年俄克拉何马城、2025 年金融与综合加速计划、2026 年五大湖水务等批次。",
+    "source": "https://www.gener8tor.com/news/northwestern-mutual-accelerator-powered-by-gener8tor-adds-five-new-startups-with-fall-2025-program",
+    "extra": "https://www.gener8tor.com/news/great-lakes-innovation-accelerator-awards-500000-to-five-ai-driven-startups-tackling-critical-water-challenges-e6a9b",
+    "programs": [
+      "Northwestern Mutual Accelerator powered by gener8tor (United States)",
+      "gener8tor Oklahoma City Investment Accelerator (United States)",
+      "Bronze Valley Investment Accelerator powered by gener8tor (United States)",
+      "gener8tor Great Lakes Innovation Accelerator (United States)",
+      "gener8tor gBETA at Marshall’s iCenter (United States)",
+      "gener8tor gBETA Alaska (United States)",
+      "U.S. Venture Sustainability Accelerator powered by gener8tor (United States)"
+    ]
+  },
+  {
+    "id": "Q140782497",
+    "result": "other",
+    "note": "Goatstarter 将业务描述为共同创业与投资，列出自建 AI 产品以及创始团队 2024 年的收购经历。未核实独立的 2024–2026 年外部加速批次。",
+    "source": "https://www.goatstarter.com/en/",
+    "extra": "https://www.goatstarter.com/ventures/en/",
+    "programs": []
+  },
+  {
+    "id": "Q22077989",
+    "result": "other",
+    "note": "Google 将 ATAP 描述为开展交互技术和硬件研究的内部团队。未发现 2024–2026 年面向独立初创公司的招募和入选名单。",
+    "source": "https://blog.google/company-news/outreach-and-initiatives/accessibility/small-gestures-big-impact-google-ataps-latest-work/",
+    "extra": "https://blog.google/products-and-platforms/devices/pixel/new-features-pixel4/",
+    "programs": []
+  },
+  {
+    "id": "Q138675625",
+    "result": "found",
+    "note": "Google 官方确认 Launchpad 非洲区和印度区已更名。按后续的 Google for Startups Accelerator 地区项目关联已入库的 2024–2026 年批次。",
+    "source": "https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/google-for-startups-accelerator-africa/",
+    "extra": "https://india.googleblog.com/2020/02/",
+    "programs": [
+      "Google for Startups Accelerator – Africa",
+      "Google for Startups Accelerator – India"
+    ]
+  },
+  {
+    "id": "Q137181448",
+    "result": "found",
+    "note": "核对了 Greentown Labs 2024 年第一、三季度新入驻成员及 2025 年 Go x M-Lab 入选团队，按园区成员与专项加速计划区分。",
+    "source": "https://greentownlabs.com/greentown-labs-and-m-lab-announce-startup-cohort-for-greentown-go-x-m-lab-2025/",
+    "extra": "https://greentownlabs.com/meet-our-members-introducing-greentowns-newest-startups-of-q1-2024/",
+    "programs": [
+      "Greentown Go x M-Lab (United States)",
+      "Greentown Labs Membership (United States)"
+    ]
+  },
+  {
+    "id": "Q121754699",
+    "result": "unresolved",
+    "note": "奥地利州政府资料和 2016 年当地报道显示，Völkermarkt 的 GIG 曾出售给 KEPS。尚未查明 2024–2026 年该地址孵化项目的运营主体与团队名单。",
+    "source": "https://www.ktn.gv.at/DE/repos/files/ktn.gv.at/Abteilungen/Abt2/Wirtschaft%20div./Beteiligungsbericht%20Land%20K%C3%A4rnten%202015.pdf?exp=84979&fps=8ba7e6b385bfb0201bdb580c70f5d21867fcf9bb#page=39",
+    "extra": "https://www.meinbezirk.at/voelkermarkt/c-wirtschaft/impulszentrum-auftuermen_a1790846",
+    "programs": []
+  },
+  {
+    "id": "Q17123441",
+    "result": "found",
+    "note": "按亚琛工业大学现行 RWTH Incubation Program 核对 2025 年秋季班，确认设备调参、软件需求管理和医学文献综述团队。",
+    "source": "https://www.rwth-innovation.de/en/start-ups/support/incubation-programm/fall-batch-2025",
+    "extra": "https://www.rwth-innovation.de/en/aktuelles/aktuelle-detailseiten/incubation-fall-batch-2025-kopie",
+    "programs": [
+      "RWTH Incubation Program (Germany)"
+    ]
+  },
+  {
+    "id": "Q17148689",
+    "result": "found",
+    "note": "SOSV 公布了 HAX 2024 和 2025 年路演企业。按公开展示年份记录，可核对机器人、工业视觉及医疗影像等项目。",
+    "source": "https://sosv.com/hax-2025-demo-day/",
+    "extra": "https://sosv.com/hax-san-francisco-demo-day/",
+    "programs": [
+      "HAX Demo Day (United States)"
+    ]
+  },
+  {
+    "id": "Q57697715",
+    "result": "no-list",
+    "note": "Heavybit 目前说明其为企业基础设施方向的投资机构，向组合公司提供持续辅导。未查到可将 2024–2026 年投资对应到正式加速批次的名单。",
+    "source": "https://www.heavybit.com/faq",
+    "extra": "https://www.heavybit.com/",
+    "programs": []
+  },
+  {
+    "id": "Q17078643",
+    "result": "found",
+    "note": "乌干达 Hive Colab 报道 Neexa AI 随青年创业学院代表团参加 2024 年 COMEUP，年份对应公开项目活动，首次入学时间待核。",
+    "source": "https://hivecolab.org/node/231",
+    "extra": "https://neexa.co/company/about/",
+    "programs": [
+      "Hive Colab – Youth Startup Academy Uganda (Uganda)"
+    ]
+  },
+  {
+    "id": "Q130395155",
+    "result": "no-list",
+    "note": "以色列阿什杜德本地媒体报道了共享办公和创业合作案例，尚未核实 2024–2026 年有明确批次的 AI 企业。港口另设的加速计划单独看待。",
+    "source": "https://ashdod.smu.co.il/kivunimashdod-hubashdod/",
+    "extra": "https://ashdodnet.com/%D7%90%D7%A9%D7%93%D7%95%D7%93-%D7%91%D7%A7%D7%94%D7%99%D7%9C%D7%94/%D7%9E%D7%95%D7%93%D7%9C-%D7%99%D7%99%D7%97%D7%95%D7%93%D7%99-%D7%91%D7%94%D7%90%D7%91-%D7%90%D7%A9%D7%93%D7%95%D7%93-725700",
+    "programs": []
+  },
+  {
+    "id": "Q5928261",
+    "result": "other",
+    "note": "英国哈德斯菲尔德媒体中心以创意产业办公和社区活动为主。2025 年三十周年报道介绍了早期使用者，未核实近三年 AI 孵化班。",
+    "source": "https://www.themediacentre.org/",
+    "extra": "https://huddersfieldhub.co.uk/the-media-centre-in-huddersfield-reaches-30-year-milestone-and-has-set-some-big-names-on-their-way/",
+    "programs": []
+  },
+  {
+    "id": "Q127328199",
+    "result": "no-list",
+    "note": "冰岛海洋集群有蓝色经济成员目录和投资活动，成员包括成熟企业及研究机构，未核实 2024–2026 年加入孵化项目的 AI 团队。",
+    "source": "https://sjavarklasinn.is/en/our-community/",
+    "extra": "https://sjavarklasinn.is/en/invest-in-blue/",
+    "programs": []
+  },
+  {
+    "id": "Q141470270",
+    "result": "no-list",
+    "note": "多伦多大学密西沙加分校 ICUBE 开设一年制 Venture Forward。2025 年 LumberVision 获 AI 比赛奖项，但未核实团队入孵或成立独立公司。",
+    "source": "https://icubeutm.ca/venture-forward/",
+    "extra": "https://icubeutm.ca/icube-weston-forests-ai-innovation-challenge-winner-lumbervision/",
+    "programs": []
+  },
+  {
+    "id": "Q3147850",
+    "result": "found",
+    "note": "瑞典隆德 Ideon 在 2026 年 12 月介绍了刚从孵化计划毕业的 Inceptron。记录采用毕业年份，首次入驻日待核。",
+    "source": "https://ideon.se/ideoncompanynews/alumni-inceptron-more-ai-every-watt/",
+    "extra": "https://ideon.se/how-we-help-startups/start-program/",
+    "programs": [
+      "Ideon Science Park Incubation Program (Sweden)"
+    ]
+  },
+  {
+    "id": "Q140679542",
+    "result": "found",
+    "note": "肯尼亚 iHub 2024 年第二届 Mastercard Foundation 教育科技计划列出 Kuze.ai，项目档案另有 AI 学习评估资料。",
+    "source": "https://futureoflearning.ihub.co.ke/announcement-cohort-2-ihub-kenya-2024-mastercard-foundation-edtech-fellowship/",
+    "extra": "https://futureoflearning.ihub.co.ke/startup-directory/kuze-ai/",
+    "programs": [
+      "iHub Mastercard Foundation EdTech Fellowship (Kenya)"
+    ]
+  },
+  {
+    "id": "Q141704288",
+    "result": "found",
+    "note": "科英布拉创业中心公布将孵化 Stryng.io，当地媒体在 2026 年 3 月确认其进入葡萄牙的计划。未见批次编号。",
+    "source": "https://incoimbra.pt/stryng-io-coimbra-inteligencia-artificial-marketing-digital/",
+    "extra": "https://www.diariocoimbra.pt/2026/03/10/stryng-io-chega-a-portugal-para-acelerar-o-marketing-digital-das-empresas-com-inteligencia-artificial/",
+    "programs": [
+      "inCoimbra Startup Hub (Portugal)"
+    ]
+  },
+  {
+    "id": "Q135439904",
+    "result": "no-list",
+    "note": "葡萄牙 The Rock 披露了孵化器建设资助和企业项目新闻，仍缺 2024–2026 年 AI 企业入驻的具体日期和证明。",
+    "source": "https://therock.pt/ficha-de-projeto/",
+    "extra": "https://therock.pt/blackroute-e-ethiack-ajudam-forcas-armadas-a-reforcar-ciberdefesa-nacional/",
+    "programs": []
+  },
+  {
+    "id": "Q99446434",
+    "result": "found",
+    "note": "巴黎高商 2024 年秋季至 2026 年秋季的五份批次公告列出医疗、建筑、招聘及其他 AI 创业团队，部分附创始人姓名。",
+    "source": "https://www.hec.edu/fr/institut-entrepreneuriat-innovation/actualites/incubateur-hec-paris-promo-janvier-2026",
+    "extra": "https://www.hec.edu/fr/institut-entrepreneuriat-innovation/actualites/incubateur-hec-paris-bienvenue-aux-nouvelles-startups-fall-2024",
+    "programs": [
+      "Incubateur HEC Paris (France)"
+    ]
+  },
+  {
+    "id": "Q140323388",
+    "result": "found",
+    "note": "India Accelerator 与 Inc42 于 2025 年联合举办首届 BIGShift。主办方列出 13 家深科技企业，已筛选有明确 AI 业务和官网者。",
+    "source": "https://inc42.com/buzz/meet-the-13-deeptech-startups-from-bigshifts-first-cohort/",
+    "extra": "https://www.indiaaccelerator.co/programs/",
+    "programs": [
+      "India Accelerator & Inc42 BIGShift (India)"
+    ]
+  },
+  {
+    "id": "Q111948552",
+    "result": "found",
+    "note": "南澳州政府和大学公示 2025 年与 2026 年 Venture Catalyst 团队。已区分航天专项与综合创业项目。",
+    "source": "https://sasic.sa.gov.au/news/unisa-welcomes-2025-venture-catalyst-space-cohort/",
+    "extra": "https://icc.adelaide.edu.au/newsroom/2026/meet-the-sa-based-startups-shaping-what-comes-next/",
+    "programs": [
+      "Innovation & Collaboration Centre Venture Catalyst Space (Australia)",
+      "Innovation & Collaboration Centre Venture Catalyst (Australia)"
+    ]
+  },
+  {
+    "id": "Q31837229",
+    "result": "no-list",
+    "note": "德国 IZB 提供园区生命科学企业目录。未核实 2024–2026 年明确在 Martinsried 园区新入驻且经营 AI 产品的团队。",
+    "source": "https://www.izb-online.de/hotspot-for-life-sciences/start-ups-im-izb/",
+    "extra": "https://www.izb-online.de/",
+    "programs": []
+  },
+  {
+    "id": "Q135935406",
+    "result": "no-list",
+    "note": "几内亚 Jatropha Hub 由创业培训项目发展而来，另设数字制造实验室。未找到可核对 2024–2026 年 AI 入驻公司的批次公告。",
+    "source": "https://jatropha-hub.org/a-propos-de-nous/",
+    "extra": "https://jatropha-hub.org/fablab/",
+    "programs": []
+  },
+  {
+    "id": "Q5583845",
+    "result": "other",
+    "note": "Jigsaw 是 Google 内部技术团队。其 AI 项目涉及公共讨论与信息分析，未见 2024–2026 年外部创业公司孵化名单。",
+    "source": "https://www.jigsaw.google/",
+    "extra": "https://blog.google/company-news/outreach-and-initiatives/google-org/sensemaking-ai/",
+    "programs": []
+  },
+  {
+    "id": "Q10542829",
+    "result": "found",
+    "note": "瑞典卡尔马科学园在 2025 年 2 月专文介绍 Stefan Terdell 携 ProvAI 进入孵化项目，另有企业自述佐证其文档问答业务。",
+    "source": "https://kalmarsciencepark.se/nyheter/en-trygg-ai-assistent/",
+    "extra": "https://www.provai.eu/company",
+    "programs": [
+      "Kalmar Science Park Inkubatorprogrammet (Sweden)"
+    ]
+  },
+  {
+    "id": "Q30263131",
+    "result": "found",
+    "note": "卡罗琳医学院 2026 年 12 月 10 日公告确认 Humantheory 等四家衍生企业入选孵化计划，并介绍其精神医学 AI 产品。",
+    "source": "https://www.kiinnovation.se/news/four-karolinska-institutet-spinouts-join-the-ki-incubator/",
+    "extra": "https://www.kiinnovation.se/incubator-companies/",
+    "programs": [
+      "Karolinska Institutet Innovation – KI Incubator (Sweden)"
+    ]
+  },
+  {
+    "id": "Q107572760",
+    "result": "no-list",
+    "note": "斯洛文尼亚 Trbovlje 的 Katapult 招收有实体产品的团队，尚缺 2024–2026 年 AI 入选名单。与挪威同名加速器分开核查。",
+    "source": "https://katapult.si/pridruzi-nam-se",
+    "extra": "https://katapult.si/novice/delovno-mesto-direktor",
+    "programs": []
+  },
+  {
+    "id": "Q65237724",
+    "result": "found",
+    "note": "Aika Solutions 的公开企业资料标注 KIUAS S24 并介绍工地 AI 系统。Kiuas 的同期启动活动确认 S24 对应 2024 年春季。",
+    "source": "https://fi.linkedin.com/company/aika-solutions-oy",
+    "extra": "https://luma.com/76juyjpu",
+    "programs": [
+      "Kiuas Accelerator (Finland)"
+    ]
+  },
+  {
+    "id": "Q131577787",
+    "result": "no-list",
+    "note": "刚果（金）的 Kivu Entrepreneurs 介绍了创业学院 60 小时培训和孵化支持，未找到 2024–2026 年按公司和年份列出的 AI 学员档案。",
+    "source": "https://www.kivuentrepreneurs.com/about",
+    "extra": "https://www.kivuentrepreneurs.com/programs",
+    "programs": []
+  },
+  {
+    "id": "Q140680254",
+    "result": "no-list",
+    "note": "卢旺达 kLab 2026 年第二期学院公布 79 名学员结业，涵盖软件、数据分析和物联网。尚缺这些学员创办 AI 公司并入孵的证据。",
+    "source": "https://klab.rw/news/klab-academy-celebrates-the-graduation-of-79-young-innovators-in-cohort-2",
+    "extra": "https://www.klab.rw/about",
+    "programs": []
+  },
+  {
+    "id": "Q108411759",
+    "result": "no-list",
+    "note": "旧金山 La Cocina 为食品创业者提供厨房和孵化支持，2026 年活动介绍六家在孵商家，未核实 AI 产品团队。",
+    "source": "https://www.lacocinasf.org/events/pop-up-dinner",
+    "extra": "https://www.lacocinasf.org/events",
+    "programs": []
+  },
+  {
+    "id": "Q136377597",
+    "result": "no-list",
+    "note": "布基纳法索 La Fabrique 扶持社会影响力企业。2026 年 Biibop 和 AgriMinga 的招聘公告未给出 AI 项目入孵资料。",
+    "source": "https://www.lafabrique-bf.com/actualite/biibop-stage-en-liaison-et-logistique/",
+    "extra": "https://www.lafabrique-bf.com/actualite/agriminga-stage-en-commerce-et-developpement-des-ventes/",
+    "programs": []
+  },
+  {
+    "id": "Q124713446",
+    "result": "no-list",
+    "note": "犹他大学这一中心组织学生评估科研成果的商业化潜力。学院另有 2024 年 MBC Global 名单，尚缺该中心自身的 2024–2026 年 AI 团队记录。",
+    "source": "https://lassonde.utah.edu/venture/about/",
+    "extra": "https://lassonde.utah.edu/master-of-business-creation-program-expands-globally/",
+    "programs": []
+  }
+]

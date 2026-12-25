@@ -1,0 +1,314 @@
+[
+  {
+    "website": "https://vambe.ai",
+    "kind": "funding",
+    "value": 3850000,
+    "date": "2024-12-04",
+    "source": "https://techcrunch.com/2024/12/04/latam-startup-vambe-sees-arr-skyrocket-after-pivot-to-conversational-ai/",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://www.algorized.com",
+    "kind": "funding",
+    "value": 13000000,
+    "date": "2026-02-10",
+    "source": "https://www.prnewswire.com/news-releases/algorized-secures-series-a-to-build-the-edge-native-nervous-system-for-physical-ai-302683153.html",
+    "detail": "A 轮"
+  },
+  {
+    "website": "https://scorecard.io",
+    "kind": "funding",
+    "value": 3750000,
+    "date": "2025-09-25",
+    "source": "https://www.scorecard.io/blog/scorecard-raises-3-75m-to-test-and-deploy-ai-agents-100x-faster",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://scorecard.io",
+    "kind": "team",
+    "value": "创始人兼 CEO Darius Emrani",
+    "date": "2025-09-25",
+    "source": "https://www.scorecard.io/blog/scorecard-raises-3-75m-to-test-and-deploy-ai-agents-100x-faster",
+    "detail": "种子轮公告所列职务"
+  },
+  {
+    "website": "https://www.greyparrot.ai/",
+    "kind": "event",
+    "value": "Greyparrot 与 Bollegraaf 宣布回收行业合作，协议包括移交机器视觉业务和现金投资，两部分合计 1,280 万美元。",
+    "date": "2024-02-07",
+    "source": "https://www.greyparrot.ai/bollegraaf-and-greyparrot-partnership",
+    "detail": null
+  },
+  {
+    "website": "https://www.antiverse.io/",
+    "kind": "funding",
+    "value": 9300000,
+    "date": "2026-03-03",
+    "source": "https://blog.tensor.ventures/p/portfolio-news-antiverse-raises-93m",
+    "detail": "A 轮（投资机构公告日）"
+  },
+  {
+    "website": "https://cogna.co/",
+    "kind": "funding",
+    "value": 15000000,
+    "date": "2024-11-11",
+    "source": "https://www.notioncapital.com/resources/why-we-invested-in-cogna",
+    "detail": "A 轮"
+  },
+  {
+    "website": "https://praktika.ai/",
+    "kind": "funding",
+    "value": 35500000,
+    "date": "2024-05-22",
+    "source": "https://tech.eu/2024/05/22/language-app-pratika-raises-a-355m-series-a-round",
+    "detail": "A 轮"
+  },
+  {
+    "website": "https://metaphysic.ai/",
+    "kind": "event",
+    "value": "Metaphysic 与 Prime Focus Technologies 宣布技术和团队整合完成，统一以 BRAHMA AI 名称提供影视与媒体制作服务。",
+    "date": "2025-11-12",
+    "source": "https://www.prnewswire.com/news-releases/prime-focus-technologies-and-metaphysic-unite-as-brahma-ai-the-future-of-enterprise-media-and-content-302613167.html",
+    "detail": null
+  },
+  {
+    "website": "https://www.nory.ai/",
+    "kind": "funding",
+    "value": 16000000,
+    "date": "2024-05-22",
+    "source": "https://www.nory.ai/blog/nory-secures-series-a-funding-to-spearhead-ai-across-hospitality",
+    "detail": "A 轮（公司公告日）"
+  },
+  {
+    "website": "https://www.definely.com/",
+    "kind": "funding",
+    "value": 7000000,
+    "date": "2024-05-08",
+    "source": "https://www.definely.com/blogs/definely-secures-7m-in-series-a-funding-to-change-how-the-worlds-top-lawyers-access-and-understand-contracts",
+    "detail": "A 轮"
+  },
+  {
+    "website": "https://www.definely.com/",
+    "kind": "team",
+    "value": "联合创始人兼 CSO Feargus MacDaeid",
+    "date": "2024-05-08",
+    "source": "https://www.definely.com/blogs/definely-secures-7m-in-series-a-funding-to-change-how-the-worlds-top-lawyers-access-and-understand-contracts",
+    "detail": "A 轮公告所列职务"
+  },
+  {
+    "website": "https://granola.ai/",
+    "kind": "funding",
+    "value": 20000000,
+    "date": "2024-10-23",
+    "source": "https://www.granola.ai/blog/series-a",
+    "detail": "A 轮"
+  },
+  {
+    "website": "https://granola.ai/",
+    "kind": "funding",
+    "value": 43000000,
+    "date": "2025-05-14",
+    "source": "https://techcrunch.com/2025/05/14/ai-note-taking-app-granola-raises-43m-at-250m-valuation-launches-collaborative-features/",
+    "detail": "B 轮"
+  },
+  {
+    "website": "https://granola.ai/",
+    "kind": "valuation",
+    "value": 250000000,
+    "date": "2025-05-14",
+    "source": "https://techcrunch.com/2025/05/14/ai-note-taking-app-granola-raises-43m-at-250m-valuation-launches-collaborative-features/",
+    "detail": "B 轮披露估值"
+  },
+  {
+    "website": "https://granola.ai/",
+    "kind": "valuation",
+    "value": 1500000000,
+    "date": "2026-03-25",
+    "source": "https://techcrunch.com/2026/03/25/granola-raises-125m-hits-1-5b-valuation-as-it-expands-from-meeting-notetaker-to-enterprise-ai-app/",
+    "detail": "C 轮披露估值"
+  },
+  {
+    "website": "https://www.ultromics.com/",
+    "kind": "funding",
+    "value": 55000000,
+    "date": "2025-07-31",
+    "source": "https://www.ultromics.com/press-releases/ultromics-lands-55m-series-c-to-tackle-undiagnosed-heart-failure-at-scale",
+    "detail": "C 轮"
+  },
+  {
+    "website": "https://wordsmith.ai/",
+    "kind": "funding",
+    "value": 25000000,
+    "date": "2025-06-03",
+    "source": "https://www.wordsmith.ai/blog/wordsmith-ai-raises-25-million-series-a",
+    "detail": "A 轮"
+  },
+  {
+    "website": "https://trame-labs.com/",
+    "kind": "funding",
+    "value": 4000000,
+    "date": "2026-12-09",
+    "source": "https://fundingdata.com/r/tramelabs/i118954",
+    "detail": "种子前轮"
+  },
+  {
+    "website": "https://trame-labs.com/",
+    "kind": "team",
+    "value": "联合创始人 Mathilde Dujon（CEO）和 Nolwenn Belliard（COO）",
+    "date": null,
+    "source": "https://trame-labs.com/manifeste",
+    "detail": null
+  },
+  {
+    "website": "https://dunia.ai/",
+    "kind": "funding",
+    "value": 11500000,
+    "date": "2024-10-23",
+    "source": "https://www.elaia.com/wp-content/uploads/2024/10/PR-Dunia.pdf",
+    "detail": "早期融资（Elaia 和 redalpine 共同领投）"
+  },
+  {
+    "website": "https://www.implicity.fr/",
+    "kind": "event",
+    "value": "Implicity 宣布，利用心脏设备远程监测数据评估心力衰竭恶化风险的算法获得美国 FDA 许可。",
+    "date": "2024-05-17",
+    "source": "https://implicity.com/implicity-earns-fda-clearance-for-new-heart-failure-prediction-algorithm/",
+    "detail": null
+  },
+  {
+    "website": "https://www.iktos.ai/",
+    "kind": "event",
+    "value": "Iktos 与施维雅宣布多年合作，利用 AI 辅助分子设计和自动化实验开展肿瘤及神经系统疾病的药物研发。",
+    "date": "2026-01-08",
+    "source": "https://www.m-ventures.com/news/iktos-enters-strategic-1b-multi-target-ai-partnership-with-servier-to-advance-drug-discovery-in-oncology-and-neurology",
+    "detail": null
+  },
+  {
+    "website": "https://terzo.ai/",
+    "kind": "funding",
+    "value": 16000000,
+    "date": "2022-11-16",
+    "source": "https://terzo.ai/blog/terzo-raises-16m-series-a-for-ai-powered-contract-intelligence",
+    "detail": "A 轮"
+  },
+  {
+    "website": "https://www.enkryptai.com/",
+    "kind": "funding",
+    "value": 2350000,
+    "date": "2024-02-27",
+    "source": "https://www.enkryptai.com/newsroom/enkrypt-ai-secures-2-35-million-in-seed-round",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://inworld.ai/",
+    "kind": "valuation",
+    "value": 500000000,
+    "date": "2023-08-02",
+    "source": "https://techcrunch.com/2023/08/02/inworld-a-generative-ai-platform-for-creating-npcs-lands-fresh-investment/",
+    "detail": "融资公告时的投后估值"
+  },
+  {
+    "website": "https://inworld.ai/",
+    "kind": "event",
+    "value": "Inworld 正式推出 Realtime TTS-2 语音模型，可参考对话中的语气和节奏生成语音。",
+    "date": "2026-08-31",
+    "source": "https://inworld.ai/blog/realtime-tts-2",
+    "detail": null
+  },
+  {
+    "website": "https://www.goodfire.com",
+    "kind": "funding",
+    "value": 50000000,
+    "date": "2025-04-17",
+    "source": "https://www.goodfire.com/blog/announcing-our-50m-series-a",
+    "detail": "A 轮"
+  },
+  {
+    "website": "https://www.goodfire.com",
+    "kind": "funding",
+    "value": 150000000,
+    "date": "2026-02-05",
+    "source": "https://www.goodfire.com/blog/our-series-b",
+    "detail": "B 轮"
+  },
+  {
+    "website": "https://www.goodfire.com",
+    "kind": "valuation",
+    "value": 1250000000,
+    "date": "2026-02-05",
+    "source": "https://www.goodfire.com/blog/our-series-b",
+    "detail": "B 轮披露估值"
+  },
+  {
+    "website": "https://www.goodfire.com",
+    "kind": "valuation",
+    "value": 2100000000,
+    "date": "2026-12-15",
+    "source": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "detail": "C 轮披露估值"
+  },
+  {
+    "website": "https://artificialanalysis.ai",
+    "kind": "event",
+    "value": "Artificial Analysis 发布 Intelligence Index 5.1 版，使用九项评测对比 AI 模型能力。",
+    "date": "2026-12-18",
+    "source": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+    "detail": null
+  },
+  {
+    "website": "https://www.inceptionlabs.ai",
+    "kind": "funding",
+    "value": 50000000,
+    "date": "2025-11-06",
+    "source": "https://techcrunch.com/2025/11/06/inception-raises-50-million-to-build-diffusion-models-for-code-and-text/",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://sync.so",
+    "kind": "funding",
+    "value": 5500000,
+    "date": "2024-08-16",
+    "source": "https://sync.so/blog/news",
+    "detail": "种子轮（公司博客披露日）"
+  },
+  {
+    "website": "https://sync.so",
+    "kind": "event",
+    "value": "Sync 宣布与 Kapwing 合作，为其 AI Personas 视频工具提供口型同步功能。",
+    "date": "2024-09-19",
+    "source": "https://sync.so/blog/news",
+    "detail": null
+  },
+  {
+    "website": "https://vapi.ai",
+    "kind": "funding",
+    "value": 20000000,
+    "date": "2024-12-11",
+    "source": "https://vapi.ai/blog/vapi-secures-20m-to-start-the-voice-revolution-2",
+    "detail": "A 轮"
+  },
+  {
+    "website": "https://sapien.ai",
+    "kind": "funding",
+    "value": 8700000,
+    "date": "2024-10-28",
+    "source": "https://sapien.ai/blog/sapien-seed-round-general-catalyst",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://sapien.ai",
+    "kind": "team",
+    "value": "CEO Ron Nachum",
+    "date": "2024-10-28",
+    "source": "https://sapien.ai/blog/sapien-seed-round-general-catalyst",
+    "detail": "种子轮公告所列职务"
+  },
+  {
+    "website": "https://www.spore.bio/",
+    "kind": "funding",
+    "value": 23000000,
+    "date": "2025-02-19",
+    "source": "https://techcrunch.com/2025/02/19/sporebio-raises-23m-to-apply-machine-learning-to-microbiology-testing/",
+    "detail": "A 轮"
+  }
+]

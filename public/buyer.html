@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare AI products | Global Startup</title>
+<meta name="description" content="Turn a workflow into a shortlist with three product sources, a decision test and a clear subscription price.">
+<link rel="icon" href="/venturescope/logo.svg"><link rel="stylesheet" href="/venturescope/buyer.css">
+<script type="module" src="/venturescope/buyer.js"></script></head>
+<body>
+<header><div><a class="brand" href="/venturescope/buyer"><img src="/venturescope/logo.svg" alt="">Global Startup</a>
+<nav><a href="/">中文</a><button id="account-link" class="quiet">Sign in</button></nav></div></header>
+<main>
+<div class="hero"><div class="eyebrow">Product research</div>
+<h1>Which AI tools fit your workflow?</h1>
+<p>Check three candidates and their sources for free. Get a two-week test plan and a decision brief with a subscription.</p></div>
+<section class="split">
+<div id="left">
+<form class="card" id="request">
+<h2>What are you deciding?</h2><div id="choices" class="choices"></div>
+<label for="question">Your question</label><textarea id="question" name="question" required minlength="10" maxlength="600" rows="5"></textarea>
+<small>Use an example without confidential or personal information.</small>
+<div class="fields">
+<label>Role<select name="role"><option value="product">Product or strategy lead</option><option value="founder">Founder</option><option value="investor">Investor</option><option value="other">Other</option></select></label>
+<label>Purchase role<select name="buyer"><option value="exploring">Exploring</option><option value="sponsor">Recommending</option><option value="owner">Budget owner</option></select></label>
+<label>Decision expected<select name="days"><option value="30">In 30 days</option><option value="90" selected>In 90 days</option><option value="180">In 6 months</option></select></label>
+<label>AI requests per day<input type="number" required min="1" max="240" name="volume" value="5"></label>
+</div>
+<button class="primary" type="submit">Preview sources &amp; price <span>→</span></button>
+<small>Previewing saves no question and starts no subscription.</small>
+</form>
+</div>
+<aside class="card tint" id="preview" aria-live="polite"></aside>
+</section>
+<p class="status" role="status" id="status"></p>
+<section class="card" id="account"></section>
+<section id="reports" hidden><div class="row"><h2>Your briefs</h2><button id="refresh">Refresh</button></div><div id="list"></div></section>
+<footer>Global Startup · Subscriptions are billed by boardx.us via Stripe. Each plan covers one account. No consulting, data license or additional seats are included. <a href="/#about">Sources &amp; privacy (中文)</a></footer>
+</main>
+</body></html>

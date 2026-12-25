@@ -1,0 +1,594 @@
+[
+  {
+    "website": "https://with-andy.com/",
+    "kind": "team",
+    "value": "联合创始人 Tiantian Zha（CEO）和 Max Akhterov",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/andy-ai",
+    "detail": null
+  },
+  {
+    "website": "https://tryintercept.com/",
+    "kind": "team",
+    "value": "联合创始人 Sasha Zhang（CEO）和 Jordan Wick",
+    "date": null,
+    "source": "https://www.crunchbase.com/organization/intercept-5802",
+    "detail": null
+  },
+  {
+    "website": "https://www.nuanced.dev/",
+    "kind": "team",
+    "value": "联合创始人 Ayman Nadeem 和 Dylan Drover",
+    "date": null,
+    "source": "https://www.linkedin.com/posts/y-combinator_launch-yc-nuanced-detect-ai-generated-activity-7160693788032524291-ioys",
+    "detail": "YC 首次介绍产品时的创始团队"
+  },
+  {
+    "website": "https://www.trytrueclaim.com/",
+    "kind": "team",
+    "value": "联合创始人 Barbora Howell（CEO）和 Bobby Bayer（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/trueclaim",
+    "detail": null
+  },
+  {
+    "website": "https://shepherd.study/",
+    "kind": "team",
+    "value": "联合创始人 Moyosoreoluwa Orekoya（CEO）、Marcella Imoisili（CTO）、Kehinde Williams（COO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/shepherd-2",
+    "detail": null
+  },
+  {
+    "website": "https://www.elayne.com/",
+    "kind": "team",
+    "value": "联合创始人 Adria Ferrier 和 Rebecca Lee",
+    "date": null,
+    "source": "https://www.ycombinator.com/founders/rebecca-lee",
+    "detail": null
+  },
+  {
+    "website": "https://www.retrofix.ai/",
+    "kind": "team",
+    "value": "联合创始人 Isaac Toscano（CEO）和 Daniel Portela（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/retrofix",
+    "detail": null
+  },
+  {
+    "website": "https://silurian.ai/",
+    "kind": "team",
+    "value": "联合创始人 Mark Baum、Nikhil Shankar、Jayesh Gupta 和 Cristian Bodnar",
+    "date": null,
+    "source": "https://www.geekwire.com/2024/a-better-weather-forecast-microsoft-vets-lead-startup-outperforming-traditional-sources/",
+    "detail": "2024 年创始团队"
+  },
+  {
+    "website": "https://conveo.ai/",
+    "kind": "team",
+    "value": "联合创始人 Dieter De Mesmaeker（CEO）和 Hendrik Van Hove（首席营收官）",
+    "date": null,
+    "source": "https://conveo.ai/about",
+    "detail": null
+  },
+  {
+    "website": "https://raycaster.ai/",
+    "kind": "team",
+    "value": "联合创始人 Levi Lian 和 Anthony Humay",
+    "date": null,
+    "source": "https://goldhouse.org/people/levilian-anthony-humay/",
+    "detail": null
+  },
+  {
+    "website": "https://www.galini.ai/",
+    "kind": "team",
+    "value": "联合创始人 Shaun Ayrton（CEO）和 Raul Zablah（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/galini",
+    "detail": null
+  },
+  {
+    "website": "https://www.ctgt.ai/",
+    "kind": "team",
+    "value": "联合创始人 Cyril Gorlla 和 Trevor Tuttle",
+    "date": null,
+    "source": "https://www.johnzeratsky.com/p/ctgts-lessons-from-character-labs",
+    "detail": "早期投资人对创始团队的回顾"
+  },
+  {
+    "website": "https://www.abundant.ai/",
+    "kind": "team",
+    "value": "创始团队包括 Jesse Hu、Meji Abidoye 和 Ke Huang",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/abundant",
+    "detail": null
+  },
+  {
+    "website": "https://browser-use.com/",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Magnus Müller",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/browser-use",
+    "detail": null
+  },
+  {
+    "website": "https://www.nextbyte.ai/",
+    "kind": "team",
+    "value": "联合创始人 Matt Stallone 和 Jason Madeano",
+    "date": null,
+    "source": "https://www.linkedin.com/posts/y-combinator_nextbyte-yc-w25-is-building-an-ai-recruiter-activity-7302402409631232001-OAA7",
+    "detail": "YC 发布 NextByte 时列出的团队"
+  },
+  {
+    "website": "https://www.rebolt.ai/",
+    "kind": "team",
+    "value": "联合创始人 Celia Manzano 和 Javier Sanchez",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/rebolt/jobs",
+    "detail": null
+  },
+  {
+    "website": "https://www.retrofit.shop/",
+    "kind": "team",
+    "value": "联合创始人 Sandra Lifshits 和 Maddy Yip",
+    "date": null,
+    "source": "https://www.linkedin.com/posts/sandra-lifshits_weve-got-big-news-im-thrilled-to-announce-activity-7288280004218478593-Hedd",
+    "detail": "产品发布时的创始团队"
+  },
+  {
+    "website": "https://www.getauctor.com/",
+    "kind": "team",
+    "value": "联合创始人 William Sun（CEO）、Matthew Blackburn（CTO）、Anthony Sky Ng-Thow-Hing（产品负责人）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/auctor",
+    "detail": null
+  },
+  {
+    "website": "https://www.oncactus.com/",
+    "kind": "team",
+    "value": "联合创始人 Ajith Govind（CEO）和 Avinash Joshi（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/oncactus",
+    "detail": null
+  },
+  {
+    "website": "https://scalarfield.io/",
+    "kind": "team",
+    "value": "联合创始人 Amandeep Singh（CEO）和 Ramakant Yadav（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/scalar-field/jobs",
+    "detail": null
+  },
+  {
+    "website": "https://www.sim.ai/",
+    "kind": "team",
+    "value": "联合创始人 Emir Karabeg（CEO）和 Waleed Latif（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/sim",
+    "detail": null
+  },
+  {
+    "website": "https://sygaldry.com/",
+    "kind": "team",
+    "value": "YC 列出的创始团队还包括 Idalia Friedson",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/sygaldry-technologies",
+    "detail": null
+  },
+  {
+    "website": "https://www.vybe.build/",
+    "kind": "team",
+    "value": "联合创始人 Quang Hoang（CEO）和 Fabien Devos（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/vybe",
+    "detail": null
+  },
+  {
+    "website": "https://www.dedaluslabs.ai/",
+    "kind": "team",
+    "value": "联合创始人 Catherine Di（CEO）和 Windsor Nguyen（CTO）",
+    "date": null,
+    "source": "https://www.crunchbase.com/organization/dedalus-labs",
+    "detail": null
+  },
+  {
+    "website": "https://solvatechnology.com/",
+    "kind": "team",
+    "value": "联合创始人 Herman Båverud Olsson（CEO）、Sorena Amini（COO）、Linus Malmén（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/solva",
+    "detail": null
+  },
+  {
+    "website": "https://pingo.ai/",
+    "kind": "team",
+    "value": "联合创始人 Michael Xing（CEO）和 Morrie Schonfeld",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/pingo",
+    "detail": null
+  },
+  {
+    "website": "https://procindex.com/",
+    "kind": "team",
+    "value": "联合创始人 Neha Suresh（CEO）和 Akash Thakur（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/procindex",
+    "detail": null
+  },
+  {
+    "website": "https://www.useboom.ai/",
+    "kind": "team",
+    "value": "联合创始人 Juan Casian（CEO）、Sergio Garcia 和 Jose Toscano（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/boom-ai",
+    "detail": null
+  },
+  {
+    "website": "https://www.sorce.jobs/",
+    "kind": "team",
+    "value": "创始团队包括 Daniel Ajayi（CTO）和 David Alade（COO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/sorce",
+    "detail": null
+  },
+  {
+    "website": "https://lunabill.com/",
+    "kind": "team",
+    "value": "联合创始人 Suhail Parry（CEO）和 David Day（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/lunabill",
+    "detail": null
+  },
+  {
+    "website": "https://tryasimov.ai/",
+    "kind": "team",
+    "value": "联合创始人 Lyem Ningthou 和 Anshul Verma",
+    "date": null,
+    "source": "https://fondo.com/blog/asimov-launches",
+    "detail": null
+  },
+  {
+    "website": "https://www.avoice.co/",
+    "kind": "team",
+    "value": "联合创始人 Chawin Asavasaetakul（CEO）和 Chawit Asavasaetakul（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/avoice",
+    "detail": null
+  },
+  {
+    "website": "https://buttoncomputer.com/",
+    "kind": "team",
+    "value": "创始人兼 CEO Chris Nolet",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/button-computer",
+    "detail": null
+  },
+  {
+    "website": "https://codewisp.ai/",
+    "kind": "team",
+    "value": "创始人 Elvin Fu",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/codewisp",
+    "detail": null
+  },
+  {
+    "website": "https://www.lexius.ai/",
+    "kind": "team",
+    "value": "联合创始人 David Elskamp（CEO）和 Liam Webster（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/lexius",
+    "detail": null
+  },
+  {
+    "website": "https://www.mousecat.ai/",
+    "kind": "team",
+    "value": "联合创始人 Nicholas Aldridge（CEO）和 Joseph McAllister（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/mousecat",
+    "detail": null
+  },
+  {
+    "website": "https://opalitehealth.com/",
+    "kind": "team",
+    "value": "联合创始人 Cathleen Kuo（CEO）和 Alex Mehregan（CTO），产品负责人 Joshua Fink",
+    "date": null,
+    "source": "https://opalitehealth.com/company",
+    "detail": null
+  },
+  {
+    "website": "https://sonarly.com/",
+    "kind": "team",
+    "value": "联合创始人 Dimittri Choudhury（CEO）和 Alexandre Klobb",
+    "date": null,
+    "source": "https://www.batchpro.co/company/sonarly",
+    "detail": "Sonarly 参加 YC W26 时的团队"
+  },
+  {
+    "website": "https://terranox.ai/",
+    "kind": "team",
+    "value": "联合创始人 Jade Checlair（CEO）和 Leeav Lipton（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/terranox-ai",
+    "detail": null
+  },
+  {
+    "website": "https://www.shofo.ai/",
+    "kind": "team",
+    "value": "联合创始人 Braiden Dishman（CEO）、Andre Braga（AI 负责人）、Alexzendor Misra（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/shofo",
+    "detail": null
+  },
+  {
+    "website": "https://www.argalabs.com/",
+    "kind": "team",
+    "value": "联合创始人 Phillip Li（CEO）和 Akira Tong（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/arga-labs",
+    "detail": null
+  },
+  {
+    "website": "https://www.complir.io/",
+    "kind": "team",
+    "value": "联合创始人 Gustav Bang（CEO）、Marc Kaa Brejner（CTO）、Tine Kühnel（首席产品官）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/complir",
+    "detail": null
+  },
+  {
+    "website": "https://lightsprint.ai/",
+    "kind": "team",
+    "value": "联合创始人 Ben Ong（CEO）、Benedict Chan、Heng Hong Lee",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/lightsprint",
+    "detail": null
+  },
+  {
+    "website": "https://ploy.ai/",
+    "kind": "team",
+    "value": "创始人 Bryant Chou",
+    "date": null,
+    "source": "https://ploy.ai/about",
+    "detail": null
+  },
+  {
+    "website": "https://www.sazabi.com/",
+    "kind": "team",
+    "value": "创始人兼 CEO Sherwood Callaway",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/sazabi",
+    "detail": null
+  },
+  {
+    "website": "https://www.bloomylearning.com/",
+    "kind": "team",
+    "value": "创始人兼 CEO Alex Southmayd",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/bloomy",
+    "detail": null
+  },
+  {
+    "website": "https://perceptronml.com/",
+    "kind": "team",
+    "value": "联合创始人 Michael Marcotte（CEO）和 Peyton Marcotte（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/perceptron-ml",
+    "detail": null
+  },
+  {
+    "website": "https://www.datoric.com/",
+    "kind": "team",
+    "value": "联合创始人 Nikhil Reddy（CEO）和 Jeffrey Lin（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/datoric",
+    "detail": null
+  },
+  {
+    "website": "https://www.traceforce.ai/",
+    "kind": "team",
+    "value": "联合创始人 Xia Hua（CEO）和 Varun Wadhwa（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/traceforce",
+    "detail": null
+  },
+  {
+    "website": "https://radley.health/",
+    "kind": "team",
+    "value": "联合创始人 Maryam Jahed（CEO）和 Seak Meng Lay（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/radley",
+    "detail": null
+  },
+  {
+    "website": "https://www.rex.inc/",
+    "kind": "team",
+    "value": "联合创始人 Merlin Kafka（CEO）和 Lewis Blackwood（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/rex-inc",
+    "detail": null
+  },
+  {
+    "website": "https://allia.health/",
+    "kind": "team",
+    "value": "联合创始人 Amie Leighton（CEO）和 Saroosh Khan（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/allia-health",
+    "detail": null
+  },
+  {
+    "website": "https://www.dialoguslabs.com/",
+    "kind": "team",
+    "value": "联合创始人 Juberth Rodriguez、Hans Ibarra 和 Rodrigo Terán",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/duet-machines",
+    "detail": "YC 的 Duet Machines 条目保留了 Dialogus 首次发布时的团队介绍"
+  },
+  {
+    "website": "https://www.markovstudios.com/",
+    "kind": "team",
+    "value": "联合创始人 Dev Mandal（CEO）和 Harish Ashok（CTO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/markov",
+    "detail": null
+  },
+  {
+    "website": "https://www.deepmark.me/",
+    "kind": "team",
+    "value": "联合创始人 Slavko Kovačević（CEO）和 Kosta Pavlović（CSO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/deepmark",
+    "detail": null
+  },
+  {
+    "website": "https://gojinko.com/",
+    "kind": "team",
+    "value": "联合创始人 Kevin Gauthier 和 Sebastien Texier 担任联席 CEO，联合创始人 Shuai Zhang 担任 CTO",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/jinko",
+    "detail": null
+  },
+  {
+    "website": "https://plek.ai/",
+    "kind": "team",
+    "value": "创始人兼 CEO Pierre Bouquet",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/plek-ai",
+    "detail": null
+  },
+  {
+    "website": "https://www.hiyam.ai/",
+    "kind": "team",
+    "value": "创始团队包括 Yu Qin（CTO）、Crystal Shan 和 Shan Zhong（CEO）",
+    "date": null,
+    "source": "https://www.ycombinator.com/companies/yam/jobs",
+    "detail": null
+  },
+  {
+    "website": "https://www.trytrueclaim.com/",
+    "kind": "funding",
+    "value": 2100000,
+    "date": "2024-04-29",
+    "source": "https://en.ain.ua/2024/04/29/trueclaim-raises-2-1m-pre-seed-round/",
+    "detail": "种子前轮（媒体报道约 210 万美元）"
+  },
+  {
+    "website": "https://conveo.ai/",
+    "kind": "funding",
+    "value": 5300000,
+    "date": "2025-03-06",
+    "source": "https://tech.eu/2025/03/06/y-combinator-backed-conveo-raises-53m-seed-to-develop-ai-powered-research-coworker",
+    "detail": "种子轮（媒体披露日）"
+  },
+  {
+    "website": "https://conveo.ai/",
+    "kind": "funding",
+    "value": 50000000,
+    "date": "2026-09-02",
+    "source": "https://www.balderton.com/news/conveo-raises-50m-to-help-fortune-500-brands-understand-what-consumers-want-next/",
+    "detail": "A 轮（投资机构公告日）"
+  },
+  {
+    "website": "https://www.ctgt.ai/",
+    "kind": "funding",
+    "value": 7200000,
+    "date": "2025-02-20",
+    "source": "https://www.globenewswire.com/news-release/2025/02/20/3029732/0/en/ctgt-raises-7-2m-to-help-enterprises-break-through-the-limits-of-ai-compute-with-a-new-approach-to-customizing-training-and-deploying-models-that-s-500x-faster.html",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://www.getauctor.com/",
+    "kind": "event",
+    "value": "Auctor 宣布红杉资本领投的 A 轮融资，公司历次累计融资达 2,000 万美元。",
+    "date": "2026-04-15",
+    "source": "https://www.globenewswire.com/news-release/2026/04/15/3274475/0/en/Auctor-Raises-20M-Led-by-Sequoia-Capital-to-Build-the-AI-System-of-Action-for-the-Enterprise-Software-Implementation-Market.html",
+    "detail": "未单独披露本轮金额"
+  },
+  {
+    "website": "https://www.oncactus.com/",
+    "kind": "funding",
+    "value": 750000,
+    "date": "2024-12-06",
+    "source": "https://oncactus.com/blog/cactus-preseed-750k",
+    "detail": "种子前轮（当时使用 Cravd 名称）"
+  },
+  {
+    "website": "https://www.oncactus.com/",
+    "kind": "funding",
+    "value": 7000000,
+    "date": "2025-11-05",
+    "source": "https://oncactus.com/blog/cactus-raises-7m-seed",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://www.sim.ai/",
+    "kind": "funding",
+    "value": 7500000,
+    "date": "2025-11-12",
+    "source": "https://www.sim.ai/blog/series-a",
+    "detail": "A 轮"
+  },
+  {
+    "website": "https://www.vybe.build/",
+    "kind": "funding",
+    "value": 10000000,
+    "date": "2025-12-10",
+    "source": "https://www.vybe.build/blog/vybe-raises-10m-seed-funding",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://www.dedaluslabs.ai/",
+    "kind": "funding",
+    "value": 11000000,
+    "date": "2025-10-15",
+    "source": "https://www.dedaluslabs.ai/blog/dedalus-seed-round",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://www.argalabs.com/",
+    "kind": "funding",
+    "value": 10000000,
+    "date": "2026-08-26",
+    "source": "https://techcrunch.com/2026/08/26/arga-is-building-a-better-way-to-train-enterprise-ai-agents/",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://www.complir.io/",
+    "kind": "funding",
+    "value": 11000000,
+    "date": "2026-09-16",
+    "source": "https://www.complir.io/resources/news/complir-raises-11m-seed",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://lightsprint.ai/",
+    "kind": "funding",
+    "value": 6100000,
+    "date": "2026-10-13",
+    "source": "https://lightsprint.ai/blog/lightsprint-raises-6-1m",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://ploy.ai/",
+    "kind": "funding",
+    "value": 27000000,
+    "date": "2026-06-17",
+    "source": "https://ploy.ai/about",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://www.sazabi.com/",
+    "kind": "funding",
+    "value": 8000000,
+    "date": "2026-06-25",
+    "source": "https://www.prnewswire.com/news-releases/sazabi-raises-8-million-seed-round-to-build-the-ai-native-observability-platform-for-fast-moving-engineering-teams-302810085.html",
+    "detail": "种子轮"
+  },
+  {
+    "website": "https://www.bloomylearning.com/",
+    "kind": "funding",
+    "value": 3000000,
+    "date": "2026-10-13",
+    "source": "https://www.bloomylearning.com/blog/seed-round",
+    "detail": "种子轮"
+  }
+]

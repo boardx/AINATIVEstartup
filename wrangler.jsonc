@@ -1,0 +1,28 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "venturescope-ai",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-24",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "global-startup.org/", "zone_name": "global-startup.org" },
+    { "pattern": "global-startup.org/venturescope/*", "zone_name": "global-startup.org" }
+  ],
+  "preview_urls": false,
+  "upload_source_maps": true,
+  "observability": { "enabled": true, "head_sampling_rate": 0.1 },
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*", "/venturescope/*"] },
+  "d1_databases": [{
+    "binding":"DB",
+    "database_name":"venturescope-ai-data",
+    "database_id":"937333f8-bbbd-45a8-83d5-231dc1c0b90a"
+  }],
+  "ai": { "binding": "AI" },
+  "ratelimits": [
+    { "name":"AUTH_LIMIT", "namespace_id":"583273", "simple":{"limit":30,"period":60} },
+    { "name":"WRITE_LIMIT", "namespace_id":"583271", "simple":{"limit":8,"period":60} },
+    { "name":"READ_LIMIT", "namespace_id":"583272", "simple":{"limit":90,"period":60} }
+  ],
+  "triggers": {"crons":["2,7,12,17,22,27,32,37,42,47,52,57 * * * *"]}
+}

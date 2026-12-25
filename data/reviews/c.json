@@ -1,0 +1,367 @@
+[
+  {
+    "id": "Q123188529",
+    "result": "no-list",
+    "note": "圣莫尼卡早期加速器的沿革页介绍投资和四个月的办公支持，未核到 2024–2026 年 AI 学员名单。",
+    "source": "https://launchpad.la/about/story/",
+    "extra": null,
+    "programs": []
+  },
+  {
+    "id": "Q116531549",
+    "result": "no-list",
+    "note": "巴黎 Le Cargo 面向数字和文化创意企业。市政公告及当前场地介绍未列出 2024–2026 年分批入驻的 AI 创业公司。",
+    "source": "https://presse.paris.fr/communiques/9978",
+    "extra": "https://be-cosmo.org/lieux-be-cosmo/lieu-le-cargo",
+    "programs": []
+  },
+  {
+    "id": "Q116736299",
+    "result": "no-list",
+    "note": "捷克利贝雷茨的 Výkop 项目辅导创业者验证产品。公开案例有 nullspaces，未能确认其在 2024–2026 年以 AI 项目入营。",
+    "source": "https://lipo.ink/en/vykop",
+    "extra": "https://lipo.ink/cs/pribeh/do-nullspaces-vstoupil-investor-firma-bude-rozsirovat-tym",
+    "programs": []
+  },
+  {
+    "id": "Q141968344",
+    "result": "other",
+    "note": "立陶宛创业生态目录将其介绍为使用自有资金投资和辅导早期团队的机构，未查到 2024–2026 年分期孵化名单。",
+    "source": "https://www.startuplithuania.com/ecosystem/lost-astronaut-2/",
+    "extra": null,
+    "programs": []
+  },
+  {
+    "id": "Q6783960",
+    "result": "found",
+    "note": "核实了 2024 年瑞士、2025 年瑞士、英国和医疗项目及 2026 年瑞英联合名单中的部分 AI 企业。联合名单未按园区拆分。",
+    "source": "https://masschallenge.org/news/switzerland-uk-2026-cohort/",
+    "extra": "https://masschallenge.org/news/masschallenge-switzerland-2024-early-stage-accelerator-cohort/",
+    "programs": [
+      "MassChallenge Switzerland Early-Stage Accelerator",
+      "MassChallenge UK Early-Stage Accelerator",
+      "MassChallenge Switzerland & UK Early-Stage Accelerator",
+      "MassChallenge Early Stage Healthcare Program"
+    ]
+  },
+  {
+    "id": "Q10579154",
+    "result": "no-list",
+    "note": "马尔默生命科学园设有加速器，园区目录列出 AI 唾液检测公司 SaliTect，但无从确定其在 2024–2026 年哪一期入营。",
+    "source": "https://www.medeon.se/medeon-accelerator/about-medeon-accelerator/",
+    "extra": "https://www.medeon.se/community/companies/companies/salitect/",
+    "programs": []
+  },
+  {
+    "id": "Q6813807",
+    "result": "found",
+    "note": "2026 年首届 MEST AI 创业项目披露了七家团队，三家获得种子前投资。该届名单不代表学校以往项目。",
+    "source": "https://techlabari.com/omaya-care-rodium-ai-and-afriklang-each-secure-100000-in-mest-africas-first-ai-startup-program/",
+    "extra": "https://meltwater.org/mest-ai-startup-program/",
+    "programs": [
+      "MEST AI Startup Program"
+    ]
+  },
+  {
+    "id": "Q138332891",
+    "result": "no-list",
+    "note": "密歇根创新园提供实验室和创业办公空间。社区目录未给出可追溯到 2024–2026 年的 AI 企业入驻批次。",
+    "source": "https://www.mi-hq.com/community",
+    "extra": "https://www.mi-hq.com/about",
+    "programs": []
+  },
+  {
+    "id": "Q20539265",
+    "result": "unresolved",
+    "note": "可查到美国波特兰移动应用加速器 Mable 的历史条目，缺少 2024–2026 年主办方资料，不能确定其与其他本地项目的关系。",
+    "source": "https://realtech.media/investors/mobile-app-business-launchpad-experiment/",
+    "extra": "https://en.wikipedia.org/wiki/Mable_%28business%29",
+    "programs": []
+  },
+  {
+    "id": "Q1542190",
+    "result": "no-list",
+    "note": "曼海姆市将 Musikpark 作为音乐产业创业中心。2025 年有关算法和创意的论坛无入孵企业名单。",
+    "source": "https://www.mannheim.de/de/kultur-erleben/musik/clustermanagement-musikwirtschaft",
+    "extra": "https://www.mannheim.de/de/presse/creative-futures-forum",
+    "programs": []
+  },
+  {
+    "id": "Q47458010",
+    "result": "found",
+    "note": "伊斯兰堡中心第六期从 2026 年 11 月开始，SamjhaoAI 公开确认入选。其他城市中心及早期班次尚未核全。",
+    "source": "https://apply.samjhaoai.com/",
+    "extra": "https://www.nicislamabad.com/nic-overview",
+    "programs": [
+      "National Incubation Center Islamabad"
+    ]
+  },
+  {
+    "id": "Q135261850",
+    "result": "no-list",
+    "note": "纽约新美术馆的文化孵化器公布了 2026–2027 年第十三届创作者和项目名单，未确认可独立收录的 AI 创业企业。",
+    "source": "https://www.newmuseum.org/press-release/new-inc-the-new-museums-cultural-incubator-announces-thirteenth-member-cohort-for-2026-27/",
+    "extra": "https://newmuseum.org/new-inc/how-we-work/",
+    "programs": []
+  },
+  {
+    "id": "Q48727340",
+    "result": "found",
+    "note": "2025 年 Newlab 确认 Mythos AI 为多式联运挑战项目首家参与企业。其他征集公告不能单独证明入选。",
+    "source": "https://www.newlab.com/post/mythos-ai-newlab-launch-in-shore-autonomous-boat-pilot-as-a-step-to-decarbonize-maritime-shipping",
+    "extra": "https://www.newlab.com/post/open-call-building-safer-smarter-streets",
+    "programs": [
+      "Newlab Multimodal Logistics Challenge"
+    ]
+  },
+  {
+    "id": "Q56293747",
+    "result": "no-list",
+    "note": "意大利南蒂罗尔科技园公布了孵化申请规则及 2025 年报，未核齐 AI 企业、项目批次和入选年份。",
+    "source": "https://noi.bz.it/it/per-start-up/call-for-start-ups",
+    "extra": "https://noi.bz.it/media/site/2cc3f01d76-1780992660/noi_jb2025_it_digital.pdf#page=17",
+    "programs": []
+  },
+  {
+    "id": "Q141610964",
+    "result": "found",
+    "note": "该计划滚动接收初创企业。按各公司 2024–2026 年发布的加入公告记录年份，未设统一班次，非全部会员。",
+    "source": "https://www.kanawai.ai/newsroom/kanawai-ai-joins-nvidia-inception/",
+    "extra": "https://www.nvidia.com/en-us/startups/",
+    "programs": [
+      "NVIDIA Inception"
+    ]
+  },
+  {
+    "id": "Q62414538",
+    "result": "inactive",
+    "note": "挪威登记处显示 Oslo International Hub AS 于 2026 年进入强制清算。该状态仅对应登记号 913500547 的法人。",
+    "source": "https://virksomhet.brreg.no/nb/oppslag/enheter/913500547",
+    "extra": "https://www.proff.no/nyheter/oslo-international-hub-as/oslo/eiendomshandel-og-utleie/IF3VHJ710MV",
+    "programs": []
+  },
+  {
+    "id": "Q110606036",
+    "result": "found",
+    "note": "园区与 Bpifrance 的数字预防项目在 2023 年底公布获选者并明确 2024 年初启动。仅收录能另证 AI 业务的企业。",
+    "source": "https://parisantecampus.fr/actualites/accelerateur-de-prevention-numerique-parisante-campus-bpifrance/",
+    "extra": "https://www.inheartmedical.com/news/inheart-receives-fda-clearance-for-advanced-ai-driven-software-module",
+    "programs": [
+      "PariSanté Campus – Bpifrance Accélérateur de prévention numérique"
+    ]
+  },
+  {
+    "id": "Q22930582",
+    "result": "no-list",
+    "note": "突尼斯迦太基企业孵化器于 2025 年 6 月承办 SmallBizz Boost 创业工作坊，未公布符合条件的 AI 入孵名单。",
+    "source": "https://espacemanager.com/smallbizz-boost-du-23-au-26-juin-2025-a-la-pepiniere-dentreprises-de-carthage/",
+    "extra": "https://www.webmanagercenter.com/2025/06/17/547764/jci-carthage-lance-smallbizz-boost-4-jours-dateliers-pour-entrepreneurs-debutants/",
+    "programs": []
+  },
+  {
+    "id": "Q142636410",
+    "result": "found",
+    "note": "官方校友页按春秋两季列出药企数字创新项目毕业团队。已核实 2024–2026 年第六至第十一期中的部分 AI 企业。",
+    "source": "https://www.pharmstars.com/alumni-companies",
+    "extra": null,
+    "programs": [
+      "PharmStars"
+    ]
+  },
+  {
+    "id": "Q43080071",
+    "result": "found",
+    "note": "核实 2026 年纽约 AI Nexus 首期和西雅图第四期的部分入选公司，尚未覆盖其他城市、赛道及年份。",
+    "source": "https://www.plugandplaytechcenter.com/press/nyc-ai-nexus-batch-1",
+    "extra": "https://www.plugandplaytechcenter.com/press/seattle-announces-batch-4-startups",
+    "programs": [
+      "Plug and Play Seattle",
+      "Plug and Play NYC AI Nexus"
+    ]
+  },
+  {
+    "id": "Q12066242",
+    "result": "no-list",
+    "note": "2025 年报道确认 Portland Incubator Experiment 组织当地创业者交流。活动报道未提供 2024–2026 年 AI 入营名单。",
+    "source": "https://www.bizjournals.com/portland/inno/stories/news/2025/02/04/portland-rick-turoczy-pie-silicon-florist.html",
+    "extra": null,
+    "programs": []
+  },
+  {
+    "id": "Q58423005",
+    "result": "no-list",
+    "note": "捷克政府创业目录介绍了布拉格市的创业办公和投资人对接服务，未核到 2024–2026 年的 AI 入孵批次。",
+    "source": "https://czechstartups.gov.cz/infrastructure/prague-startup-centre/",
+    "extra": null,
+    "programs": []
+  },
+  {
+    "id": "Q86459781",
+    "result": "other",
+    "note": "德国机构组织跨部门社会创新协作。2024 年报的项目参与方不足以认定为 2024–2026 年 AI 初创企业学员。",
+    "source": "https://projecttogether.org/wp-content/uploads/PT-Jahresbericht-2024-FIN.pdf#page=29",
+    "extra": "https://projecttogether.org/",
+    "programs": []
+  },
+  {
+    "id": "Q108315209",
+    "result": "found",
+    "note": "2025 年第十三期入选公告点名 AI 蛋白研发公司 Finally Foods。早期百家企业回顾未作为新入营依据。",
+    "source": "https://proveg.org/press-release/ai-powered-protein-production-and-precision-fermented-dairy-from-fungi-feature-in-latest-proveg-startup-programme/",
+    "extra": "https://provegincubator.com/wp-content/uploads/2024/04/ProVeg-Incubator-100-Startups-and-the-Future-of-Food.pdf#page=27",
+    "programs": [
+      "ProVeg Incubator"
+    ]
+  },
+  {
+    "id": "Q141538135",
+    "result": "other",
+    "note": "俄总统学院相关资料指向全俄社会倡议加速器 RAISE，未核实 2024–2026 年参与项目中有可识别的 AI 创业公司。",
+    "source": "https://gspm.ranepa.ru/novosti/ekspert-vshgu-prezidentskoj-akademii-pobedila-v-konkurse-stranu-menyayut-lyudi/",
+    "extra": "https://inna-gazieva.ru/wp-content/uploads/2025/11/%D0%A1%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA-%D1%81%D1%82%D0%B0%D1%82%D0%B5%D0%B9_RAISE6.pdf#page=42",
+    "programs": []
+  },
+  {
+    "id": "Q141875819",
+    "result": "no-list",
+    "note": "印度安得拉邦的 RTIH 提供创业辅导及产业对接，已查到 Catalyst 项目介绍，仍缺可核实的 2024–2026 年 AI 入选记录。",
+    "source": "https://rtih.co.in/incubation",
+    "extra": "https://rtih.co.in/programs/catalyst",
+    "programs": []
+  },
+  {
+    "id": "Q10633742",
+    "result": "no-list",
+    "note": "瑞典 Everyone’s Business 与宜家社会创业计划公布了社会创业者名单，未核实 2024–2026 年收录对象的 AI 产品证据。",
+    "source": "https://reachforchange.org/articles/everyones-business-cohortII/",
+    "extra": "https://sweden.reachforchange.org/articles/everyones_business-finalists2025/",
+    "programs": []
+  },
+  {
+    "id": "Q142447863",
+    "result": "no-list",
+    "note": "波兰 Rebels Valley 介绍过 Warsaw Booster 及企业加速服务，未核到其在 2024–2026 年录取的 AI 公司名单。",
+    "source": "https://rebelsvalley.com/en/projects/warsaw-booster/",
+    "extra": "https://rebelsvalley.com/pl/inkubacja-i-akceleracja/",
+    "programs": []
+  },
+  {
+    "id": "Q10660130",
+    "result": "found",
+    "note": "瑞典科学园 2026 年 10 月公布 CO-AX 新增的六家医疗健康团队，已核实其中部分 AI 软件与设备企业。",
+    "source": "https://www.sahlgrenskasciencepark.se/news-article/five-new-startups-join-the-co-ax-accelerator",
+    "extra": "https://clareoai.com/",
+    "programs": [
+      "Sahlgrenska Science Park CO-AX Accelerator"
+    ]
+  },
+  {
+    "id": "Q28406268",
+    "result": "found",
+    "note": "英国布里斯托尔分部公布 2024 年 Quest 和 2025 年 Propel 成员。Weaving Change 的 AI 研发证据来自 2025 年，尚未覆盖其他分部。",
+    "source": "https://setsquared-bristol.co.uk/news/sustainable-student-startup-winners-join-setsquared-bristol/",
+    "extra": "https://setsquared-bristol.co.uk/news/deeptech-graduate-startups-win-membership-to-setsquared-bristol/",
+    "programs": [
+      "SETsquared Bristol Quest",
+      "SETsquared Bristol Propel"
+    ]
+  },
+  {
+    "id": "Q24236343",
+    "result": "other",
+    "note": "肯尼亚 Silicon Savannah 是区域科技生态的称呼，相关报道涉及 Konza 科技城，未能对应到独立的孵化班次。",
+    "source": "https://www.kenyanews.go.ke/konza-technopolis-records-major-progress-as-silicon-savannah-takes-shape/",
+    "extra": "https://www.businessdailyafrica.com/bd/corporate/technology/kenya-eyes-startups-fdi-boom-with-new-technopolis-law-11003430",
+    "programs": []
+  },
+  {
+    "id": "Q136386170",
+    "result": "other",
+    "note": "Sira Labs 为非洲机构提供数字化和 AI 转型服务，创业就业相关材料未列明 2024–2026 年受孵 AI 公司。",
+    "source": "https://www.sira-labs.com/",
+    "extra": "https://www.lehubdabidjan.com/entrepreneuriat-et-employabilite",
+    "programs": []
+  },
+  {
+    "id": "Q142408064",
+    "result": "found",
+    "note": "2026 年 12 月报道与 Thrivia 官网均确认其受印度理工学院孟买分校 SINE 孵化。年份指在孵记录，首次入驻日期未披露。",
+    "source": "https://travel.economictimes.indiatimes.com/amp/news/travel-agents/domestic-tourism/iit-bombay-incubated-thrivia-targets-indias-small-travel-operators-with-ai-booking-platform/136516040",
+    "extra": "https://www.thrivia.io/about",
+    "programs": [
+      "SINE IIT Bombay"
+    ]
+  },
+  {
+    "id": "Q120280761",
+    "result": "found",
+    "note": "俄罗斯企业披露其生产工艺 AI 项目完成 2026 年 6–10 月第二十三期。当地媒体另有该加速器关停报道，仅保留历史参与记录。",
+    "source": "https://www.xn--90adfcjeabwtheb4cb3cwl.xn--p1ai/awards",
+    "extra": "https://www.expertsouth.ru/news/v-rostove-zakrylsya-startapakselerator-yuzhnyy-itpark/",
+    "programs": [
+      "South IT-park"
+    ]
+  },
+  {
+    "id": "Q123480062",
+    "result": "no-list",
+    "note": "雪城大学 2024 年公布的是南区创新中心设施更新经费，未提供 2024–2026 年 AI 学员名单。",
+    "source": "https://whitman.syracuse.edu/about/newsroom/whitman-news/news-detail/2024/07/23/south-side-innovation-center-received-1m-for-modernizing-facilities",
+    "extra": null,
+    "programs": []
+  },
+  {
+    "id": "Q141800216",
+    "result": "found",
+    "note": "多伦多大学密西沙加校区分别于 2024、2025 年公告实验室孵化团队，核到材料研发与基因设计公司。2026 年待补。",
+    "source": "https://spinup.utm.utoronto.ca/2024/04/15/spinup-welcomes-first-cohort-of-early-stage-startups-for-incubation/",
+    "extra": "https://spinup.utm.utoronto.ca/2025/05/06/spinup-welcomes-six-new-early-stage-startups-for-incubation/",
+    "programs": [
+      "University of Toronto SpinUp"
+    ]
+  },
+  {
+    "id": "Q7593599",
+    "result": "no-list",
+    "note": "英国剑桥中心 2026 年介绍了 Cambridge Kinetics 的成长经历，未确认其于 2024–2026 年首次入驻或参与特定班次。",
+    "source": "https://stjohns.co.uk/2026/09/23/building-an-ai-business-in-cambridge-from-one-desk-to-international-scaleup/",
+    "extra": null,
+    "programs": []
+  },
+  {
+    "id": "Q47500324",
+    "result": "found",
+    "note": "核实 2026 年美国奥斯汀 Innovation Corridor Defense Accelerator 首期的 Little Place Labs。未将 ASTRA 其他团队一律归为 AI 企业。",
+    "source": "https://starburst.aero/news/unveiling-the-inaugural-cohort-of-the-innovation-corridor-defense-accelerator/",
+    "extra": "https://starburst.aero/news/astra-accelerator-kicks-off-cohort-8astra-accelerator-kicks-off-cohort-8/",
+    "programs": [
+      "Starburst Innovation Corridor Defense Accelerator"
+    ]
+  },
+  {
+    "id": "Q142305784",
+    "result": "no-list",
+    "note": "法国东比利牛斯省的创业网络接受企业申请并提供专家指导。未查到 2024–2026 年带日期的 AI 学员名单。",
+    "source": "https://start-hubprogram.com/",
+    "extra": null,
+    "programs": []
+  },
+  {
+    "id": "Q115958501",
+    "result": "no-list",
+    "note": "北美合作社加速器公布 2026 年秋季媒体项目及共享所有权创业辅导说明，未核实 AI 企业入选记录。",
+    "source": "https://www.start.coop/accelerator/",
+    "extra": "https://www.start.coop/build",
+    "programs": []
+  },
+  {
+    "id": "Q77963526",
+    "result": "found",
+    "note": "德国 STARTPLATZ 公布 KI Accelerator 三期团队。首期于 2025 年 10 月启动，第二、三期起于 2026 年。",
+    "source": "https://www.startplatz.de/accelerator/",
+    "extra": "https://www.startplatz.de/ki-trifft-gruendergeist-der-startplatz-ki-accelerator-nrw-feiert-kick-off-fuer-batch-1/",
+    "programs": [
+      "STARTPLATZ KI Accelerator"
+    ]
+  }
+]

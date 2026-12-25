@@ -1,0 +1,359 @@
+[
+  {
+    "website": "https://www.goodfire.com",
+    "funding": 200000000,
+    "round": "Series C",
+    "announced": "2026-12-15",
+    "fundingUrl": "https://www.goodfire.com/blog/our-series-c"
+  },
+  {
+    "website": "https://modelml.com/",
+    "funding": 250000000,
+    "round": "Series B",
+    "announced": "2026-11-17",
+    "fundingUrl": "https://modelml.com/articles/model-ml-raises-250-million-at-1.5-billion-valuation-18-months-after-launching-from-stealth"
+  },
+  {
+    "website": "https://simplismart.ai",
+    "funding": 14000000,
+    "round": "Series B",
+    "announced": "2026-10-27",
+    "fundingUrl": "https://simplismart.ai/blog/nvidia-backs-our-14m-series-b"
+  },
+  {
+    "website": "https://pluto.security",
+    "funding": 34000000,
+    "round": "Series A",
+    "announced": "2026-10-13",
+    "fundingUrl": "https://techcrunch.com/2026/10/13/pluto-security-raises-42m-as-ai-gives-enterprise-security-teams-a-new-headache/"
+  },
+  {
+    "website": "https://phinity.ai",
+    "funding": 5200000,
+    "round": "Seed",
+    "announced": "2026-10-08",
+    "fundingUrl": "https://www.phinity.ai/blog/introducing-phinity"
+  },
+  {
+    "website": "https://buildcheck.ai",
+    "funding": 12000000,
+    "round": "Series A",
+    "announced": "2026-09-09",
+    "fundingUrl": "https://buildcheck.ai/insights-case-studies/buildcheck-announces-series-a-funding"
+  },
+  {
+    "website": "https://www.flowvoice.ai",
+    "funding": 280000000,
+    "round": "Series B",
+    "announced": "2026-08-17",
+    "fundingUrl": "https://wisprflow.ai/post/series-b"
+  },
+  {
+    "website": "https://www.greyparrot.ai/",
+    "funding": 27000000,
+    "round": "Series B",
+    "announced": "2026-07-28",
+    "fundingUrl": "https://www.greyparrot.ai/resources/blog/series-b-funding"
+  },
+  {
+    "website": "https://hush.security",
+    "funding": 30000000,
+    "round": "Series A",
+    "announced": "2026-07-28",
+    "fundingUrl": "https://www.prnewswire.com/news-releases/hush-security-raises-30m-to-close-the-ai-agent-governance-gap-with-akamai-joining-as-strategic-investor-302836307.html"
+  },
+  {
+    "website": "https://emergent.sh/",
+    "funding": 130000000,
+    "round": "Series C",
+    "announced": "2026-07-16",
+    "fundingUrl": "https://emergent.sh/news/emergent-now-a-unicorn-at-1-5-billion-valuation"
+  },
+  {
+    "website": "https://www.chaidiscovery.com",
+    "funding": 400000000,
+    "round": "Series C",
+    "announced": "2026-07-14",
+    "fundingUrl": "https://www.chaidiscovery.com/news/series-c"
+  },
+  {
+    "website": "https://www.andera.ai",
+    "funding": 37000000,
+    "round": "Series A",
+    "announced": "2026-06-17",
+    "fundingUrl": "https://www.axios.com/pro/fintech-deals/2026/06/17/andera-37m-ai-audit-lightspeed"
+  },
+  {
+    "website": "https://www.physicsx.ai",
+    "funding": 300000000,
+    "round": "Series C",
+    "announced": "2026-06-08",
+    "fundingUrl": "https://www.physicsx.ai/resources/physicsx-announces-300m-series-c-to-accelerate-physics-ai-for-industrial-engineering"
+  },
+  {
+    "website": "https://wordsmith.ai/",
+    "funding": 70000000,
+    "round": "Series B",
+    "announced": "2026-06-03",
+    "fundingUrl": "https://www.wordsmith.ai/blog/wordsmith-ai-raises-70-million-series-b"
+  },
+  {
+    "website": "https://www.corgi.insure/",
+    "funding": 106000000,
+    "round": "Series B1",
+    "announced": "2026-05-28",
+    "fundingUrl": "https://www.corgi.insure/press-releases/series-b1"
+  },
+  {
+    "website": "https://exaforce.com",
+    "funding": 125000000,
+    "round": "Series B",
+    "announced": "2026-05-12",
+    "fundingUrl": "https://www.exaforce.com/press-release/exaforce-raises-125m-series-b-to-combat-ai-powered-attacks-with-real-time-security-reasoning"
+  },
+  {
+    "website": "https://sygaldry.com/",
+    "funding": 105000000,
+    "round": "Series A",
+    "announced": "2026-04-14",
+    "fundingUrl": "https://www.globenewswire.com/news-release/2026/04/14/3273436/0/en/Sygaldry-raises-139M-to-build-quantum-computers-for-AI.html"
+  },
+  {
+    "website": "https://rork.com",
+    "funding": 15000000,
+    "round": "Seed",
+    "announced": "2026-04-09",
+    "fundingUrl": "https://www.prnewswire.com/news-releases/rork-raises-15m-to-power-the-next-generation-of-app-store-entrepreneurs-302736638.html"
+  },
+  {
+    "website": "https://mastra.ai/",
+    "funding": 22000000,
+    "round": "Series A",
+    "announced": "2026-04-09",
+    "fundingUrl": "https://mastra.ai/blog/series-a"
+  },
+  {
+    "website": "https://granola.ai/",
+    "funding": 125000000,
+    "round": "Series C",
+    "announced": "2026-03-25",
+    "fundingUrl": "https://www.indexventures.com/perspectives/granola-investing-in-what-makes-us-human/"
+  },
+  {
+    "website": "https://www.agentmail.to/",
+    "funding": 6000000,
+    "round": "Seed",
+    "announced": "2026-03-10",
+    "fundingUrl": "https://www.agentmail.to/blog/agentmail-seed-launch"
+  },
+  {
+    "website": "https://www.tamarind.bio/",
+    "funding": 12000000,
+    "round": "Series A",
+    "announced": "2026-02-26",
+    "fundingUrl": "https://www.tamarind.bio/blog/series-a-13.6m-core-infrastructure-for-ai-drug-discovery-inference"
+  },
+  {
+    "website": "https://t-robotics.ai",
+    "funding": 32000000,
+    "round": "Series A",
+    "announced": "2026-02-10",
+    "fundingUrl": "https://www.axios.com/pro/all-deals/2026/02/10/trener-robotics-32m-ai-robot-skills"
+  },
+  {
+    "website": "https://flora.ai",
+    "funding": 42000000,
+    "round": "Series A",
+    "announced": "2026-01-27",
+    "fundingUrl": "https://flora.ai/blog/the-creative-environment-for-the-generative-era"
+  },
+  {
+    "website": "https://converge-bio.com",
+    "funding": 25000000,
+    "round": "Series A",
+    "announced": "2026-01-13",
+    "fundingUrl": "https://www.prnewswire.com/news-releases/converge-bio-raises-25m-to-bring-generative-ai-drug-discovery-to-every-biotech-and-pharmaceutical-company-302659690.html"
+  },
+  {
+    "website": "https://finny.com/",
+    "funding": 17000000,
+    "round": "Series A",
+    "announced": "2025-12-18",
+    "fundingUrl": "https://finny.com/blog/finny-raises-a-17m-series-a-to-help-great-advisors-help-more-people/"
+  },
+  {
+    "website": "https://www.ankar.ai",
+    "funding": 20000000,
+    "round": "Series A",
+    "announced": "2025-12-17",
+    "fundingUrl": "https://ankar.ai/blog/ankar-raises-20m-in-series-a-funding-led-by-atomico-to-transform-how-breakthrough-ideas-become-protected-innovation"
+  },
+  {
+    "website": "https://vambe.ai",
+    "funding": 14000000,
+    "round": "Series A",
+    "announced": "2025-12-03",
+    "fundingUrl": "https://www.vambe.ai/blog/el-proximo-capitulo"
+  },
+  {
+    "website": "https://simular.ai",
+    "funding": 21500000,
+    "round": "Series A",
+    "announced": "2025-12-02",
+    "fundingUrl": "https://www.simular.ai/articles/simular-raises-21-5m-to-build-autonomous-computer-agents"
+  },
+  {
+    "website": "https://crustdata.com/",
+    "funding": 6000000,
+    "round": "Seed",
+    "announced": "2025-10-22",
+    "fundingUrl": "https://www.crustdata.com/blog/crustdata-closes-6m-seed-round"
+  },
+  {
+    "website": "https://reducto.ai/",
+    "funding": 75000000,
+    "round": "Series B",
+    "announced": "2025-10-14",
+    "fundingUrl": "https://reducto.ai/blog/reducto-series-b-funding"
+  },
+  {
+    "website": "https://www.furtherai.com/",
+    "funding": 25000000,
+    "round": "Series A",
+    "announced": "2025-10-07",
+    "fundingUrl": "https://www.furtherai.com/blog/furtherai-announces-25m-series-a-from-andreessen-horowitz-to-transform-insurance-workflows-with-ai-automating-busywork"
+  },
+  {
+    "website": "https://lupapets.com/",
+    "funding": 20000000,
+    "round": "Series A",
+    "announced": "2025-10-02",
+    "fundingUrl": "https://www.lupapets.com/us/blog/lupa-raises-20m-at-series-a-to-bring-innovative-tech-and-ai-to-the-veterinary-profession/"
+  },
+  {
+    "website": "https://www.nory.ai/",
+    "funding": 37000000,
+    "round": "Series B",
+    "announced": "2025-09-16",
+    "fundingUrl": "https://www.nory.ai/blog/nory-series-b-funding-to-revolutionise-restaurant-operations"
+  },
+  {
+    "website": "https://www.eloquentai.co",
+    "funding": 7400000,
+    "round": "Seed",
+    "announced": "2025-09-12",
+    "fundingUrl": "https://www.finextra.com/newsarticle/46583/eloquent-ai-raises-74m-to-automate-fs-customer-support"
+  },
+  {
+    "website": "https://offdeal.io/",
+    "funding": 12000000,
+    "round": "Series A",
+    "announced": "2025-07-29",
+    "fundingUrl": "https://offdeal.io/news/offdeal-series-a-funding-radical-ventures-2025"
+  },
+  {
+    "website": "https://www.keye.co/",
+    "funding": 5000000,
+    "round": "Seed",
+    "announced": "2025-07-29",
+    "fundingUrl": "https://www.keye.co/post/keye-we-built-the-diligence-platform-we-wish-we-had"
+  },
+  {
+    "website": "https://mywaypoint.ai",
+    "funding": 3100000,
+    "round": "Pre-seed",
+    "announced": "2025-06-26",
+    "fundingUrl": "https://www.accessnewswire.com/newsroom/en/publishing-and-media/waypoint-ai-raises-3.1m-pre-seed-round-deploys-first-ai-customer-support-engin-1043189"
+  },
+  {
+    "website": "https://www.definely.com/",
+    "funding": 30000000,
+    "round": "Series B",
+    "announced": "2025-06-09",
+    "fundingUrl": "https://www.definely.com/blogs/ai-powered-legal-tech-scale-up-definely-raises-30m-series-b"
+  },
+  {
+    "website": "https://www.hedra.com",
+    "funding": 32000000,
+    "round": "Series A",
+    "announced": "2025-05-15",
+    "fundingUrl": "https://www.globenewswire.com/news-release/2025/05/15/3082196/0/en/Hedra-raises-32M-to-build-the-leading-generative-media-platform-for-digital-characters.html"
+  },
+  {
+    "website": "https://codeant.ai/",
+    "funding": 2000000,
+    "round": "Seed",
+    "announced": "2025-05-07",
+    "fundingUrl": "https://www.globenewswire.com/news-release/2025/05/07/3076204/0/en/While-AI-makes-writing-code-easier-than-ever-CodeAnt-AI-secures-2M-to-make-it-easy-to-review.html"
+  },
+  {
+    "website": "https://relevanceai.com",
+    "funding": 24000000,
+    "round": "Series B",
+    "announced": "2025-05-06",
+    "fundingUrl": "https://relevanceai.com/blog/the-ai-workforce-revolution-24m-series-b-to-accelerate-our-mission"
+  },
+  {
+    "website": "https://browser-use.com/",
+    "funding": 17000000,
+    "round": "Seed",
+    "announced": "2025-03-22",
+    "fundingUrl": "https://browser-use.com/posts/seed-round"
+  },
+  {
+    "website": "https://llamaindex.ai",
+    "funding": 19000000,
+    "round": "Series A",
+    "announced": "2025-03-04",
+    "fundingUrl": "https://www.llamaindex.ai/blog/announcing-our-series-a-and-llamacloud-general-availability"
+  },
+  {
+    "website": "https://spotdraft.com",
+    "funding": 54000000,
+    "round": "Series B",
+    "announced": "2025-02-12",
+    "fundingUrl": "https://www.spotdraft.com/blog/spotdraft-secures-54-million-to-lead-ai-contract-lifecycle-management"
+  },
+  {
+    "website": "https://hamming.ai",
+    "funding": 3800000,
+    "round": "Seed",
+    "announced": "2024-12-18",
+    "fundingUrl": "https://hamming.ai/blog/hamming-ai-seed-funding-to-make-voice-agents-more-reliable"
+  },
+  {
+    "website": "https://www.gladia.io",
+    "funding": 16000000,
+    "round": "Series A",
+    "announced": "2024-10-15",
+    "fundingUrl": "https://www.gladia.io/blog/road-to-real-time-audio-ai-series-a"
+  },
+  {
+    "website": "https://www.noetik.ai",
+    "funding": 40000000,
+    "round": "Series A",
+    "announced": "2024-08-29",
+    "fundingUrl": "https://www.businesswire.com/news/home/20240829428359/en/Noetik-Secures-$40-Million-Series-A-Financing-to-Advance-Precision-Cancer-Therapies"
+  },
+  {
+    "website": "https://www.retellai.com/",
+    "funding": 4600000,
+    "round": "Seed",
+    "announced": "2024-08-27",
+    "fundingUrl": "https://www.retellai.com/blog/seed-announcement"
+  },
+  {
+    "website": "https://trykintsugi.com",
+    "funding": 6000000,
+    "round": "Series A",
+    "announced": "2024-05-29",
+    "fundingUrl": "https://trykintsugi.com/blog/kintsugi-announces-series-a-funding-round"
+  },
+  {
+    "website": "https://www.marqo.ai",
+    "funding": 12500000,
+    "round": "Series A",
+    "announced": "2024-02-13",
+    "fundingUrl": "https://www.globenewswire.com/en/news-release/2024/02/13/2828211/0/en/Marqo-Raises-12-5M-to-Make-AI-powered-Vector-Search-Seamless.html"
+  }
+]

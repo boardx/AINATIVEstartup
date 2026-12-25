@@ -1,0 +1,586 @@
+[
+  {
+    "website": "https://cursor.com",
+    "kind": "valuation",
+    "value": 29300000000,
+    "date": "2025-11-13",
+    "source": "https://cursor.com/blog/series-d",
+    "detail": "D 轮投后估值"
+  },
+  {
+    "website": "https://replit.com",
+    "kind": "valuation",
+    "value": 9000000000,
+    "date": "2026-03-11",
+    "source": "https://replit.com/blog/replit-raises-400-million-dollars",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://lovable.dev",
+    "kind": "valuation",
+    "value": 13300000000,
+    "date": "2026-08-12",
+    "source": "https://lovable.dev/blog/series-c",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://www.harvey.ai",
+    "kind": "valuation",
+    "value": 15500000000,
+    "date": "2026-09-09",
+    "source": "https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://legora.com",
+    "kind": "valuation",
+    "value": 8800000000,
+    "date": "2026-10-21",
+    "source": "https://legora.com/blog/series-e",
+    "detail": "E 轮投后估值"
+  },
+  {
+    "website": "https://decagon.ai",
+    "kind": "valuation",
+    "value": 4500000000,
+    "date": "2026-01-27",
+    "source": "https://decagon.ai/blog/series-d-announcement",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://sierra.ai",
+    "kind": "valuation",
+    "value": 10000000000,
+    "date": "2025-09-04",
+    "source": "https://sierra.ai/blog/theres-an-agent-for-that-and-it-runs-on-sierra",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://www.abridge.com",
+    "kind": "valuation",
+    "value": 5300000000,
+    "date": "2025-06-24",
+    "source": "https://www.abridge.com/blog/series-e-media-recap",
+    "detail": "公司转载的媒体估值"
+  },
+  {
+    "website": "https://elevenlabs.io",
+    "kind": "valuation",
+    "value": 11000000000,
+    "date": "2026-02-04",
+    "source": "https://elevenlabs.io/blog/series-d",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://deepgram.com",
+    "kind": "valuation",
+    "value": 1300000000,
+    "date": "2026-01-13",
+    "source": "https://deepgram.com/blog/press-release-deepgram-raises-series-c",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://fireworks.ai",
+    "kind": "valuation",
+    "value": 17500000000,
+    "date": "2026-07-15",
+    "source": "https://fireworks.ai/blog/fireworks-series-d-funding",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://www.glean.com",
+    "kind": "valuation",
+    "value": 7200000000,
+    "date": "2025-06-10",
+    "source": "https://www.glean.com/blog/glean-series-f-announcement",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://www.synthesia.io",
+    "kind": "valuation",
+    "value": 4000000000,
+    "date": "2026-01-26",
+    "source": "https://www.synthesia.io/post/series-e-200-million-4-billion-valuation-future-work",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://www.speak.com",
+    "kind": "valuation",
+    "value": 1000000000,
+    "date": "2024-12-10",
+    "source": "https://www.speak.com/blog/series-c",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://www.langchain.com",
+    "kind": "valuation",
+    "value": 1250000000,
+    "date": "2025-10-20",
+    "source": "https://www.langchain.com/blog/series-b",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://n8n.io",
+    "kind": "valuation",
+    "value": 2500000000,
+    "date": "2025-10-09",
+    "source": "https://blog.n8n.io/series-c/",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://writer.com",
+    "kind": "valuation",
+    "value": 1900000000,
+    "date": "2024-11-12",
+    "source": "https://writer.com/blog/series-c-funding-writer-press-release/",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://elicit.com",
+    "kind": "valuation",
+    "value": 100000000,
+    "date": "2025-02-26",
+    "source": "https://elicit.com/blog/series-a",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://www.mintlify.com/",
+    "kind": "valuation",
+    "value": 500000000,
+    "date": "2026-04-14",
+    "source": "https://www.mintlify.com/blog/series-b",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://hippocraticai.com/",
+    "kind": "valuation",
+    "value": 3500000000,
+    "date": "2025-11-03",
+    "source": "https://hippocraticai.com/hippocratic-ai-announces-series-c-funding-126-million/",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://modelml.com/",
+    "kind": "valuation",
+    "value": 1500000000,
+    "date": "2026-11-17",
+    "source": "https://modelml.com/articles/model-ml-raises-250-million-at-1.5-billion-valuation-18-months-after-launching-from-stealth",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://www.flowvoice.ai",
+    "kind": "valuation",
+    "value": 2000000000,
+    "date": "2026-08-17",
+    "source": "https://wisprflow.ai/post/series-b",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://emergent.sh/",
+    "kind": "valuation",
+    "value": 1500000000,
+    "date": "2026-07-16",
+    "source": "https://emergent.sh/news/emergent-now-a-unicorn-at-1-5-billion-valuation",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://www.chaidiscovery.com",
+    "kind": "valuation",
+    "value": 3800000000,
+    "date": "2026-07-14",
+    "source": "https://www.chaidiscovery.com/news/series-c",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://www.physicsx.ai",
+    "kind": "valuation",
+    "value": 2400000000,
+    "date": "2026-06-08",
+    "source": "https://www.physicsx.ai/resources/physicsx-announces-300m-series-c-to-accelerate-physics-ai-for-industrial-engineering",
+    "detail": "C 轮披露的近似估值"
+  },
+  {
+    "website": "https://www.corgi.insure/",
+    "kind": "valuation",
+    "value": 2600000000,
+    "date": "2026-05-28",
+    "source": "https://www.corgi.insure/press-releases/series-b1",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://trykintsugi.com",
+    "kind": "valuation",
+    "value": 40000000,
+    "date": "2024-05-29",
+    "source": "https://trykintsugi.com/blog/kintsugi-announces-series-a-funding-round",
+    "detail": "当轮公告披露估值"
+  },
+  {
+    "website": "https://legora.com",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Max Junestrand",
+    "date": "2026-10-21",
+    "source": "https://legora.com/blog/series-e",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.ambiencehealthcare.com",
+    "kind": "team",
+    "value": "CEO Michael Ng",
+    "date": "2025-07-29",
+    "source": "https://www.ambiencehealthcare.com/blog/ambience-healthcare-announces-243-million-series-c-to-scale-its-ai-platform-for-health-systems",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://nabla.com",
+    "kind": "team",
+    "value": "联合创始人 Alex Lebrun（CEO）、Delphine Groll（COO）和 Martin Raison（CTO）",
+    "date": "2025-06-17",
+    "source": "https://nabla.com/press-release/nabla-raises-70m-series-c-to-deliver-agentic-ai-to-the-heart-of-clinical-workflows-bringing-total-funding-to-120m",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://elevenlabs.io",
+    "kind": "team",
+    "value": "联合创始人 Piotr Dabkowski",
+    "date": "2026-02-04",
+    "source": "https://elevenlabs.io/blog/series-d",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://campfire.ai",
+    "kind": "team",
+    "value": "创始人兼 CEO John Glasgow",
+    "date": "2025-10-15",
+    "source": "https://campfire.ai/blog/campfire-65-million-series-b-co-led-by-accel-and-ribbit",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.speak.com",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Connor Zwick",
+    "date": "2024-12-10",
+    "source": "https://www.speak.com/blog/series-c",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.magicschool.ai",
+    "kind": "team",
+    "value": "创始人兼 CEO Adeel Khan",
+    "date": "2025-02-11",
+    "source": "https://www.magicschool.ai/blog-posts/series-b-fundraise-for-teacher-ai",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://writer.com",
+    "kind": "team",
+    "value": "联合创始人兼 CEO May Habib",
+    "date": "2024-11-12",
+    "source": "https://writer.com/blog/series-c-funding-writer-press-release/",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://elicit.com",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Andreas Stuhlmüller",
+    "date": "2025-02-26",
+    "source": "https://elicit.com/blog/series-a",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.crimson.law/",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Mark Feldner",
+    "date": "2026-05-28",
+    "source": "https://www.crimson.law/news/seed-round-us-expansion",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://revnu.com/",
+    "kind": "team",
+    "value": "联合创始人 George Jefferson（CEO）和 Art Freebrey",
+    "date": "2026-10-01",
+    "source": "https://revnu.com/blog/we-raised-3m-to-build-the-future-of-growth",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.legalontech.com/",
+    "kind": "team",
+    "value": "全球 CEO Daniel Lewis",
+    "date": "2025-07-24",
+    "source": "https://www.legalontech.com/press-releases/legalon-closes-50-million-series-e-led-by-goldman-sachs",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.luminance.com/",
+    "kind": "team",
+    "value": "CEO Eleanor Lightbody",
+    "date": "2025-02-18",
+    "source": "https://www.luminance.com/press-releases/luminance-raises-75-million-in-series-c-funding-round-led-by-point72-private-investments",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.mintlify.com/",
+    "kind": "team",
+    "value": "联合创始人 Han Wang",
+    "date": "2026-04-14",
+    "source": "https://www.mintlify.com/blog/series-b",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.bland.ai/",
+    "kind": "team",
+    "value": "CEO Isaiah Granet",
+    "date": "2025-02-03",
+    "source": "https://www.bland.ai/blog/bland-raises-a-40m-series-b",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.tennr.com/",
+    "kind": "team",
+    "value": "联合创始人 Trey Holterman（CEO）、Tyler Johnson 和 Diego Baugh",
+    "date": "2025-06-18",
+    "source": "https://www.tennr.com/resources/tennr-raises-101m-series-c",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://hippocraticai.com/",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Munjal Shah",
+    "date": "2025-11-03",
+    "source": "https://hippocraticai.com/hippocratic-ai-announces-series-c-funding-126-million/",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://modelml.com/",
+    "kind": "team",
+    "value": "联合创始人 Chaz Englander（CEO）与 Arnie Englander",
+    "date": "2026-11-17",
+    "source": "https://modelml.com/articles/model-ml-raises-250-million-at-1.5-billion-valuation-18-months-after-launching-from-stealth",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://simplismart.ai",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Amritanshu Jain",
+    "date": "2026-10-27",
+    "source": "https://simplismart.ai/blog/nvidia-backs-our-14m-series-b",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://pluto.security",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Shahar Bahat",
+    "date": "2026-10-13",
+    "source": "https://techcrunch.com/2026/10/13/pluto-security-raises-42m-as-ai-gives-enterprise-security-teams-a-new-headache/",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://buildcheck.ai",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Alexander Michalatos",
+    "date": "2026-09-09",
+    "source": "https://buildcheck.ai/insights-case-studies/buildcheck-announces-series-a-funding",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.andera.ai",
+    "kind": "team",
+    "value": "CEO Aryo Patel",
+    "date": "2026-06-17",
+    "source": "https://www.axios.com/pro/fintech-deals/2026/06/17/andera-37m-ai-audit-lightspeed",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.physicsx.ai",
+    "kind": "team",
+    "value": "创始团队包括 Jacomo Corbo（CEO）与 Robin Tuluie（董事长）",
+    "date": "2026-06-08",
+    "source": "https://www.physicsx.ai/resources/physicsx-announces-300m-series-c-to-accelerate-physics-ai-for-industrial-engineering",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://wordsmith.ai/",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Ross McNairn",
+    "date": "2026-06-03",
+    "source": "https://www.wordsmith.ai/blog/wordsmith-ai-raises-70-million-series-b",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.corgi.insure/",
+    "kind": "team",
+    "value": "创始人兼 CEO Nico Laqua",
+    "date": "2026-05-28",
+    "source": "https://www.corgi.insure/press-releases/series-b1",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://sygaldry.com/",
+    "kind": "team",
+    "value": "联合创始人 Chad Rigetti（CEO）与 Michael Keiser",
+    "date": "2026-04-14",
+    "source": "https://www.globenewswire.com/news-release/2026/04/14/3273436/0/en/Sygaldry-raises-139M-to-build-quantum-computers-for-AI.html",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://granola.ai/",
+    "kind": "team",
+    "value": "联合创始人 Chris Pedregal 与 Sam Stephenson",
+    "date": "2026-03-25",
+    "source": "https://www.indexventures.com/perspectives/granola-investing-in-what-makes-us-human/",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.tamarind.bio/",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Deniz Kavi",
+    "date": "2026-02-26",
+    "source": "https://www.tamarind.bio/blog/series-a-13.6m-core-infrastructure-for-ai-drug-discovery-inference",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://t-robotics.ai",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Asad Timizi",
+    "date": "2026-02-10",
+    "source": "https://www.axios.com/pro/all-deals/2026/02/10/trener-robotics-32m-ai-robot-skills",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.ankar.ai",
+    "kind": "team",
+    "value": "联合创始人 Tamar Gomez 和 Wiem Gharbi",
+    "date": "2025-12-17",
+    "source": "https://ankar.ai/blog/ankar-raises-20m-in-series-a-funding-led-by-atomico-to-transform-how-breakthrough-ideas-become-protected-innovation",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://vambe.ai",
+    "kind": "team",
+    "value": "CEO Nicolás Camhi",
+    "date": "2025-12-03",
+    "source": "https://www.vambe.ai/blog/el-proximo-capitulo",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://simular.ai",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Ang Li",
+    "date": "2025-12-02",
+    "source": "https://www.simular.ai/articles/simular-raises-21-5m-to-build-autonomous-computer-agents",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.furtherai.com/",
+    "kind": "team",
+    "value": "联合创始人 Aman Gour（CEO）和 Sashank Gondala（CTO）",
+    "date": "2025-10-07",
+    "source": "https://www.furtherai.com/blog/furtherai-announces-25m-series-a-from-andreessen-horowitz-to-transform-insurance-workflows-with-ai-automating-busywork",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.nory.ai/",
+    "kind": "team",
+    "value": "创始人兼 CEO Conor Sheridan",
+    "date": "2025-09-16",
+    "source": "https://www.nory.ai/blog/nory-series-b-funding-to-revolutionise-restaurant-operations",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.eloquentai.co",
+    "kind": "team",
+    "value": "创始人 Tugce Bulut 与 Aldo Lipani",
+    "date": "2025-09-12",
+    "source": "https://www.finextra.com/newsarticle/46583/eloquent-ai-raises-74m-to-automate-fs-customer-support",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://mywaypoint.ai",
+    "kind": "team",
+    "value": "CEO Steve Boogar",
+    "date": "2025-06-26",
+    "source": "https://www.accessnewswire.com/newsroom/en/publishing-and-media/waypoint-ai-raises-3.1m-pre-seed-round-deploys-first-ai-customer-support-engin-1043189",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.definely.com/",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Nnamdi Emelifeonwu",
+    "date": "2025-06-09",
+    "source": "https://www.definely.com/blogs/ai-powered-legal-tech-scale-up-definely-raises-30m-series-b",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.hedra.com",
+    "kind": "team",
+    "value": "创始人兼 CEO Michael Lingelbach",
+    "date": "2025-05-15",
+    "source": "https://www.globenewswire.com/news-release/2025/05/15/3082196/0/en/Hedra-raises-32M-to-build-the-leading-generative-media-platform-for-digital-characters.html",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://codeant.ai/",
+    "kind": "team",
+    "value": "联合创始人 Amartya Jha（CEO）和 Chinmay Bharti",
+    "date": "2025-05-07",
+    "source": "https://www.globenewswire.com/news-release/2025/05/07/3076204/0/en/While-AI-makes-writing-code-easier-than-ever-CodeAnt-AI-secures-2M-to-make-it-easy-to-review.html",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://relevanceai.com",
+    "kind": "team",
+    "value": "创始人 Daniel Vassilev",
+    "date": "2025-05-06",
+    "source": "https://relevanceai.com/blog/the-ai-workforce-revolution-24m-series-b-to-accelerate-our-mission",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://browser-use.com/",
+    "kind": "team",
+    "value": "联合创始人兼 CTO Gregor Zunic",
+    "date": "2025-03-22",
+    "source": "https://browser-use.com/posts/seed-round",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://spotdraft.com",
+    "kind": "team",
+    "value": "CEO Shashank Bijapur",
+    "date": "2025-02-12",
+    "source": "https://www.spotdraft.com/blog/spotdraft-secures-54-million-to-lead-ai-contract-lifecycle-management",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://hamming.ai",
+    "kind": "team",
+    "value": "创始人兼 CEO Sumanyu Sharma",
+    "date": "2024-12-18",
+    "source": "https://hamming.ai/blog/hamming-ai-seed-funding-to-make-voice-agents-more-reliable",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.retellai.com/",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Bing Wu",
+    "date": "2024-08-27",
+    "source": "https://www.retellai.com/blog/seed-announcement",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://trykintsugi.com",
+    "kind": "team",
+    "value": "创始团队包括 Pujun Bhatnagar 和 Jeff Gibson",
+    "date": "2024-05-29",
+    "source": "https://trykintsugi.com/blog/kintsugi-announces-series-a-funding-round",
+    "detail": "融资披露时的创始团队或管理层"
+  },
+  {
+    "website": "https://www.marqo.ai",
+    "kind": "team",
+    "value": "联合创始人 Tom Hamer（CEO）与 Jesse Clark（CTO）",
+    "date": "2024-02-13",
+    "source": "https://www.globenewswire.com/en/news-release/2024/02/13/2828211/0/en/Marqo-Raises-12-5M-to-Make-AI-powered-Vector-Search-Seamless.html",
+    "detail": "融资披露时的创始团队或管理层"
+  }
+]

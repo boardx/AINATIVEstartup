@@ -1,0 +1,578 @@
+[
+  {
+    "website": "https://artificialanalysis.ai",
+    "kind": "event",
+    "value": "推出 Optima，用户可用自己的文档、智能体执行记录或编程环境创建模型评测。",
+    "date": "2026-08-13",
+    "source": "https://artificialanalysis.ai/articles/optima",
+    "detail": null
+  },
+  {
+    "website": "https://bedrockrobotics.com",
+    "kind": "funding",
+    "value": 270000000,
+    "date": "2026-02-04",
+    "source": "https://www.prnewswire.com/news-releases/bedrock-robotics-raises-270-million-in-series-b-funding-to-accelerate-the-future-of-autonomous-construction-302679014.html",
+    "detail": "B 轮，CapitalG 与 Valor Atreides AI Fund 共同领投。"
+  },
+  {
+    "website": "https://bedrockrobotics.com",
+    "kind": "team",
+    "value": "Boris Sofman 为联合创始人兼首席执行官。",
+    "date": "2026-02-04",
+    "source": "https://www.prnewswire.com/news-releases/bedrock-robotics-raises-270-million-in-series-b-funding-to-accelerate-the-future-of-autonomous-construction-302679014.html",
+    "detail": null
+  },
+  {
+    "website": "https://bedrockrobotics.com",
+    "kind": "valuation",
+    "value": 1750000000,
+    "date": "2026-02-04",
+    "source": "https://www.prnewswire.com/news-releases/bedrock-robotics-raises-270-million-in-series-b-funding-to-accelerate-the-future-of-autonomous-construction-302679014.html",
+    "detail": "B 轮公告披露的公司估值，未注明投前或投后。"
+  },
+  {
+    "website": "https://bolna.ai/",
+    "kind": "event",
+    "value": "发布 Claude 和 ChatGPT 插件，支持在对话中构建语音智能体、查看通话记录并调整配置。",
+    "date": "2026-12-21",
+    "source": "https://www.bolna.ai/blog/bolna-in-claude-and-chatgpt",
+    "detail": null
+  },
+  {
+    "website": "https://exaforce.com",
+    "kind": "team",
+    "value": "Ankur Singla 任首席执行官。",
+    "date": "2026-05-12",
+    "source": "https://www.exaforce.com/press-release/exaforce-raises-125m-series-b-to-combat-ai-powered-attacks-with-real-time-security-reasoning",
+    "detail": null
+  },
+  {
+    "website": "https://guidelabs.ai/",
+    "kind": "event",
+    "value": "发布 Steerling-8B 语言模型，用于追踪生成内容与输入、概念及训练数据的关系。",
+    "date": "2026-02-23",
+    "source": "https://guidelabs.ai/post/steerling-8b-base-model-release/",
+    "detail": null
+  },
+  {
+    "website": "https://guidelabs.ai/",
+    "kind": "event",
+    "value": "开放 Clarity 平台研究预览版，受邀用户可以查看和调整影响模型输出的概念。",
+    "date": "2026-06-03",
+    "source": "https://www.guidelabs.ai/post/meet-clarity/",
+    "detail": null
+  },
+  {
+    "website": "https://jentic.com",
+    "kind": "event",
+    "value": "上线 Claude 连接器，支持通过 Jentic 调用第三方 API。",
+    "date": "2026-03-24",
+    "source": "https://jentic.com/blog/claude-mcp-connector",
+    "detail": null
+  },
+  {
+    "website": "https://jentic.com",
+    "kind": "event",
+    "value": "发布开源自托管版 Jentic Mini，供开发团队管理通用智能体的接口调用权限。",
+    "date": "2026-03-25",
+    "source": "https://jentic.com/blog/launching-jentic-mini",
+    "detail": null
+  },
+  {
+    "website": "https://jentic.com",
+    "kind": "event",
+    "value": "发布命令行评分工具，从六个维度检查 API 是否适合 AI 智能体使用。",
+    "date": "2026-06-02",
+    "source": "https://jentic.com/blog/api-scoring-tools",
+    "detail": null
+  },
+  {
+    "website": "https://jentic.com",
+    "kind": "team",
+    "value": "Sean Blanchfield 任首席执行官。",
+    "date": "2026-06-02",
+    "source": "https://jentic.com/blog/api-scoring-tools",
+    "detail": null
+  },
+  {
+    "website": "https://legit.health",
+    "kind": "event",
+    "value": "西班牙阿拉贡卫生部门在四家基层医疗中心和两家医院皮肤科试点该公司的 AI 辅助诊断软件。",
+    "date": "2026-07-23",
+    "source": "https://legit.health/press/salud-aragon-pilots-legit-health-ai-dermatology?persistLocale=true",
+    "detail": null
+  },
+  {
+    "website": "https://magnes.ch",
+    "kind": "event",
+    "value": "在第七届世界帕金森病大会展示与昆士兰科技大学合作的智能鞋步态研究。",
+    "date": "2026-05-27",
+    "source": "https://magnes.ch/2026/05/27/qut-clinical-findings-7th-world-parkinson-congress-2026/",
+    "detail": null
+  },
+  {
+    "website": "https://neubird.ai",
+    "kind": "funding",
+    "value": 19300000,
+    "date": "2026-04-06",
+    "source": "https://neubird.ai/blog/production-has-outgrown-human-understanding",
+    "detail": "新一轮融资，Xora Innovation 领投，轮次未披露。"
+  },
+  {
+    "website": "https://neubird.ai",
+    "kind": "event",
+    "value": "发布 Incident Command，AI 智能体可加入线上故障会议调查问题，并将需要人工判断的事项交给工程师。",
+    "date": "2026-11-30",
+    "source": "https://neubird.ai/press/neubird-launches-incident-command",
+    "detail": null
+  },
+  {
+    "website": "https://neubird.ai",
+    "kind": "team",
+    "value": "Gou Rao 为联合创始人兼首席执行官。",
+    "date": "2026-11-30",
+    "source": "https://neubird.ai/press/neubird-launches-incident-command",
+    "detail": null
+  },
+  {
+    "website": "https://odyssey.systems",
+    "kind": "event",
+    "value": "发布 Odyssey-2 Max 世界模型，可根据用户操作实时模拟场景变化。",
+    "date": "2026-04-21",
+    "source": "https://odyssey.systems/introducing-odyssey-2-max",
+    "detail": null
+  },
+  {
+    "website": "https://odyssey.systems",
+    "kind": "event",
+    "value": "开放 Agora-2 多智能体世界模型研究预览版，支持人和智能体在同一模拟环境里互动。",
+    "date": "2026-09-21",
+    "source": "https://odyssey.systems/introducing-agora-2",
+    "detail": null
+  },
+  {
+    "website": "https://odyssey.systems",
+    "kind": "event",
+    "value": "公布 Atlas 空间记忆研究，模型同步生成第一人称画面和俯视地图，以记录已经探索的区域。",
+    "date": "2026-12-22",
+    "source": "https://odyssey.systems/introducing-atlas",
+    "detail": null
+  },
+  {
+    "website": "https://reevo.ai",
+    "kind": "funding",
+    "value": 70000000,
+    "date": "2025-11-05",
+    "source": "https://www.fenwick.com/insights/experience/fenwick-represents-reevo-in-80m-funding",
+    "detail": "A 轮，Khosla Ventures 和 Kleiner Perkins 领投。按两轮合并公告日记录，金额不含种子轮。"
+  },
+  {
+    "website": "https://reevo.ai",
+    "kind": "team",
+    "value": "David Zhu 为联合创始人兼首席执行官。",
+    "date": "2025-11-05",
+    "source": "https://reevo.ai/blog/redefining-how-companies-go-to-market",
+    "detail": null
+  },
+  {
+    "website": "https://syntheticgestalt.com",
+    "kind": "team",
+    "value": "島田幸輝担任代表董事兼首席执行官。",
+    "date": "2026-11-10",
+    "source": "https://syntheticgestalt.com/ja/news/202611-zaohuggingface-ja",
+    "detail": null
+  },
+  {
+    "website": "https://trialassure.com",
+    "kind": "event",
+    "value": "公司宣布获得美国专利 12,810,061，涉及使用生成式 AI 依据临床资料起草试验文档的技术。",
+    "date": "2026-12-01",
+    "source": "https://trialassure.com/blog/trialassure-secures-u-s-patent-for-generative-ai-technology-in-production-of-clinical-documentation/",
+    "detail": null
+  },
+  {
+    "website": "https://trialassure.com",
+    "kind": "team",
+    "value": "Prasad M. Koppolu 任首席运营官。",
+    "date": "2026-12-01",
+    "source": "https://trialassure.com/blog/trialassure-secures-u-s-patent-for-generative-ai-technology-in-production-of-clinical-documentation/",
+    "detail": null
+  },
+  {
+    "website": "https://triomics.com",
+    "kind": "funding",
+    "value": 22000000,
+    "date": "2026-05-27",
+    "source": "https://triomics.com/resource-posts/trusted-by-leading-cancer-centers-to-solve-oncologys-information-overload-triomics-raises-22-million-to-accelerate-adoption",
+    "detail": "B 轮，Battery Ventures 领投。"
+  },
+  {
+    "website": "https://triomics.com",
+    "kind": "team",
+    "value": "联合创始人 Sarim Khan 任首席执行官，Hrituraj Singh 任首席技术官。",
+    "date": "2026-05-27",
+    "source": "https://triomics.com/resource-posts/trusted-by-leading-cancer-centers-to-solve-oncologys-information-overload-triomics-raises-22-million-to-accelerate-adoption",
+    "detail": null
+  },
+  {
+    "website": "https://www.antiverse.io/",
+    "kind": "team",
+    "value": "Murat Tunaboylu 为联合创始人兼首席执行官。",
+    "date": "2026-03-03",
+    "source": "https://developmentbank.wales/news-and-events/investors-back-antiverse-accelerate-ai-driven-drug-discovery-93-million-round",
+    "detail": null
+  },
+  {
+    "website": "https://www.auki.ai",
+    "kind": "event",
+    "value": "与 Budbreak 公布合作研究计划，探索将机器人感知和数据采集用于葡萄园。",
+    "date": "2026-03-20",
+    "source": "https://www.auki.com/cn/community/news/auki-and-budbreak-partner-to-explore-deployment-of-robots-in-vineyards",
+    "detail": null
+  },
+  {
+    "website": "https://www.auki.ai",
+    "kind": "event",
+    "value": "与 CTRL+R 宣布合作，探索通过超市内的机器人远程检查货架陈列。",
+    "date": "2026-04-30",
+    "source": "https://www.auki.com/community/news/auki-and-ctrl-r-partner-to-explore-co-embodiment-of-robots-in-supermarkets",
+    "detail": null
+  },
+  {
+    "website": "https://www.basetwo.ai",
+    "kind": "funding",
+    "value": 11500000,
+    "date": "2025-01-23",
+    "source": "https://www.basetwo.ai/announcements/basetwo-raises-11-5m-series-a-to-transform-chemical-manufacturing-with-physics-ai-platform",
+    "detail": "A 轮，AVP 领投。"
+  },
+  {
+    "website": "https://www.basetwo.ai",
+    "kind": "team",
+    "value": "Thouheed Abdul Gaffoor 为联合创始人兼首席执行官。",
+    "date": "2025-01-23",
+    "source": "https://www.basetwo.ai/announcements/basetwo-raises-11-5m-series-a-to-transform-chemical-manufacturing-with-physics-ai-platform",
+    "detail": null
+  },
+  {
+    "website": "https://www.firsthand.ai",
+    "kind": "event",
+    "value": "与 IGN Entertainment 达成合作，将旗下品牌智能体与 IGN 的 IMAGINE 受众分析平台对接。",
+    "date": "2026-09-17",
+    "source": "https://www.firsthand.ai/news/ign-imagine-firsthand-brand-agents",
+    "detail": null
+  },
+  {
+    "website": "https://www.firsthand.ai",
+    "kind": "event",
+    "value": "发布 Adaptive Sites，利用访客意图和品牌已审核的素材实时调整网站展示内容。",
+    "date": "2026-12-03",
+    "source": "https://www.firsthand.ai/news/firsthand-adaptive-sites",
+    "detail": null
+  },
+  {
+    "website": "https://www.firsthand.ai",
+    "kind": "team",
+    "value": "Michael Rubenstein 为联合创始人兼联席首席执行官。",
+    "date": "2026-12-03",
+    "source": "https://www.firsthand.ai/news/firsthand-adaptive-sites",
+    "detail": null
+  },
+  {
+    "website": "https://www.geordie.ai",
+    "kind": "funding",
+    "value": 30000000,
+    "date": "2026-05-28",
+    "source": "https://www.geordie.ai/resources/geordie-ai-raises-30m-series-a-as-enterprises-race-to-govern-autonomous-ai-agents/",
+    "detail": "A 轮，Balderton Capital 领投。"
+  },
+  {
+    "website": "https://www.geordie.ai",
+    "kind": "team",
+    "value": "Henry Comfort 为联合创始人兼首席执行官。",
+    "date": "2026-05-28",
+    "source": "https://www.geordie.ai/resources/geordie-ai-raises-30m-series-a-as-enterprises-race-to-govern-autonomous-ai-agents/",
+    "detail": null
+  },
+  {
+    "website": "https://www.hyperbots.com",
+    "kind": "funding",
+    "value": 2000000,
+    "date": "2024-08-06",
+    "source": "https://www.hyperbots.com/news-room/hyperbots-raises-2m-seed-funding-to-scale-agentic-ai-in-finance-operations",
+    "detail": "种子轮，Kalaari Capital 领投。"
+  },
+  {
+    "website": "https://www.hyperbots.com",
+    "kind": "funding",
+    "value": 6500000,
+    "date": "2025-05-13",
+    "source": "https://www.hyperbots.com/news-room/hyperbots-raises-6.5m-series-a-to-accelerate-ai-powered-finance-automation",
+    "detail": "A 轮，Arkam Ventures 和 Athera Venture Partners 共同领投。"
+  },
+  {
+    "website": "https://www.hyperbots.com",
+    "kind": "team",
+    "value": "Rajeev Pathak 为联合创始人兼首席执行官。",
+    "date": "2025-05-13",
+    "source": "https://www.hyperbots.com/news-room/hyperbots-raises-6.5m-series-a-to-accelerate-ai-powered-finance-automation",
+    "detail": null
+  },
+  {
+    "website": "https://www.hyperbots.com",
+    "kind": "event",
+    "value": "发布面向开发者的 HyperAPI，可从多语言财务文件提取数据并拆分合并文档。",
+    "date": "2026-01-16",
+    "source": "https://www.hyperbots.com/news-room/hyperbots-launches-hyperapi---enterprise-grade-ai-apis-for-finance-document-processing",
+    "detail": null
+  },
+  {
+    "website": "https://www.hyperbots.com",
+    "kind": "team",
+    "value": "联合创始人 Niyati Chhaya 任 AI 副总裁。",
+    "date": "2026-01-16",
+    "source": "https://www.hyperbots.com/news-room/hyperbots-launches-hyperapi---enterprise-grade-ai-apis-for-finance-document-processing",
+    "detail": null
+  },
+  {
+    "website": "https://www.hyperbots.com",
+    "kind": "event",
+    "value": "公司披露，过去一个季度有六家使用 Oracle NetSuite 的客户上线了其财务自动化工具。",
+    "date": "2026-02-23",
+    "source": "https://www.hyperbots.com/news-room/hyperbots-goes-live-with-half-a-dozen-new-customers-on-netsuite",
+    "detail": null
+  },
+  {
+    "website": "https://www.hyperbots.com",
+    "kind": "team",
+    "value": "联合创始人 Ram Jayaraman 负责工程团队。",
+    "date": "2026-02-23",
+    "source": "https://www.hyperbots.com/news-room/hyperbots-goes-live-with-half-a-dozen-new-customers-on-netsuite",
+    "detail": null
+  },
+  {
+    "website": "https://www.inheartmedical.com",
+    "kind": "funding",
+    "value": 11000000,
+    "date": "2024-05-06",
+    "source": "https://www.inheartmedical.com/news/inheart-raises-11m",
+    "detail": "新一轮融资，Vesalius Biocapital IV 和 Elaia Partners 领投。"
+  },
+  {
+    "website": "https://www.inheartmedical.com",
+    "kind": "team",
+    "value": "Todor Jeliaskov 任董事长兼首席执行官。",
+    "date": "2024-05-06",
+    "source": "https://www.inheartmedical.com/news/inheart-raises-11m",
+    "detail": null
+  },
+  {
+    "website": "https://www.inheartmedical.com",
+    "kind": "event",
+    "value": "与 Circle Cardiovascular Imaging 签署全球分销协议，通过其销售网络推广心脏数字孪生软件。",
+    "date": "2024-05-16",
+    "source": "https://www.inheartmedical.com/news/circle-cardiovascular-imaging-partners-with-inheart",
+    "detail": null
+  },
+  {
+    "website": "https://www.latentlabs.com",
+    "kind": "event",
+    "value": "推出 Latent-X3 抗体设计模型，面向药物研发企业。",
+    "date": "2026-12-10",
+    "source": "https://www.latentlabs.com/press-release/latent-labs-launches-latent-x3-a-frontier-ai-model-for-the-challenges-that-stall-drug-programs/",
+    "detail": null
+  },
+  {
+    "website": "https://www.latentlabs.com",
+    "kind": "team",
+    "value": "Simon Kohl 为创始人兼首席执行官。",
+    "date": "2026-12-10",
+    "source": "https://www.latentlabs.com/press-release/latent-labs-launches-latent-x3-a-frontier-ai-model-for-the-challenges-that-stall-drug-programs/",
+    "detail": null
+  },
+  {
+    "website": "https://www.littleplace.com",
+    "kind": "event",
+    "value": "与 NOVI Space 签订协议，计划在地面和卫星平台演示 ORBITFY 边缘分析软件。",
+    "date": "2026-02-17",
+    "source": "https://www.littleplace.com/post/little-place-labs-and-novi-announce-in-orbit-demonstration-agreement-for-in-orbit-edge-insights",
+    "detail": null
+  },
+  {
+    "website": "https://www.littleplace.com",
+    "kind": "team",
+    "value": "Bosco Lai 任首席执行官。",
+    "date": "2026-02-17",
+    "source": "https://www.littleplace.com/post/little-place-labs-and-novi-announce-in-orbit-demonstration-agreement-for-in-orbit-edge-insights",
+    "detail": null
+  },
+  {
+    "website": "https://www.littleplace.com",
+    "kind": "event",
+    "value": "与 Take Me 2 Space 签署协议，计划在 OrbitLab 地面测试平台演示 ORBITFY 软件。",
+    "date": "2026-02-25",
+    "source": "https://www.littleplace.com/post/little-place-labs-and-takeme2space-demonstrate-orbitfy-on-ground-infrastructure-as-a-step-toward-nea",
+    "detail": null
+  },
+  {
+    "website": "https://www.manifold.bio",
+    "kind": "event",
+    "value": "公司与英伟达公布蛋白质设计模型的联合验证研究。",
+    "date": "2026-03-16",
+    "source": "https://www.manifold.bio/news/manifold-bio-demonstrates-million-scale-experimental-validation-of-ai-driven-protein-binder-design-with-nvidia",
+    "detail": null
+  },
+  {
+    "website": "https://www.manifold.bio",
+    "kind": "team",
+    "value": "Pierce Ogden 为联合创始人兼首席技术官。",
+    "date": "2026-03-16",
+    "source": "https://www.manifold.bio/news/manifold-bio-demonstrates-million-scale-experimental-validation-of-ai-driven-protein-binder-design-with-nvidia",
+    "detail": null
+  },
+  {
+    "website": "https://www.mapxus.com",
+    "kind": "event",
+    "value": "与川崎重工和 Kotozna 在日本神户商业设施试点多语言 AI 向导，提供室内路线指引。",
+    "date": "2026-02-12",
+    "source": "https://www.mapxus.com/zh-tw/news/mapxus-driven-by-kawasaki-tm-solution-powers-new-ai-concierge-at-kobe-harborland-umie",
+    "detail": null
+  },
+  {
+    "website": "https://www.mapxus.com",
+    "kind": "event",
+    "value": "香港数码港在服务终端和部分电梯大堂上线 Mapxus Anywhere 扫码室内导航服务。",
+    "date": "2026-04-21",
+    "source": "https://www.mapxus.com/zh-tw/news/cyberport-brings-qr-code-indoor-navigation-to-its-kiosks-and-lifts-with-mapxus-anywhere",
+    "detail": null
+  },
+  {
+    "website": "https://www.mapxus.com",
+    "kind": "event",
+    "value": "公布羽田创新城的联合试点进展，将室内导航功能接入 CHARGESPOT 共享充电设备。",
+    "date": "2026-09-15",
+    "source": "https://www.mapxus.com/news/mapxus-driven-by-kawasaki-tm-integrated-into-chargespot-pilot-at-haneda-innovation-city",
+    "detail": null
+  },
+  {
+    "website": "https://www.realitydefender.com",
+    "kind": "event",
+    "value": "公司宣布获选为微软 Teams 合成媒体检测合作方，参与在线会议实时深度伪造检测。",
+    "date": "2026-11-20",
+    "source": "https://www.realitydefender.com/insights/realmeeting-microsoft-teams-deepfake-detection",
+    "detail": null
+  },
+  {
+    "website": "https://www.simbian.ai",
+    "kind": "event",
+    "value": "公司披露，过去一年其 AI 安全运营平台处理了超过一百万起安全事件。",
+    "date": "2026-02-11",
+    "source": "https://simbian.ai/press-releases/simbian-announces-record-breaking-growth-fueled-by-superintelligence-for-security-operations",
+    "detail": null
+  },
+  {
+    "website": "https://www.simbian.ai",
+    "kind": "team",
+    "value": "Ambuj Kumar 为联合创始人兼首席执行官。",
+    "date": "2026-02-11",
+    "source": "https://simbian.ai/press-releases/simbian-announces-record-breaking-growth-fueled-by-superintelligence-for-security-operations",
+    "detail": null
+  },
+  {
+    "website": "https://www.speakbuddy.com",
+    "kind": "event",
+    "value": "新建英语学习课程开始提供常用短语练习模式。",
+    "date": "2026-03-09",
+    "source": "https://www.speakbuddy.com/archives/20260318",
+    "detail": null
+  },
+  {
+    "website": "https://www.speakbuddy.com",
+    "kind": "team",
+    "value": "立石剛史担任代表董事兼首席执行官。",
+    "date": "2026-03-09",
+    "source": "https://www.speakbuddy.com/archives/20260318",
+    "detail": null
+  },
+  {
+    "website": "https://www.speakbuddy.com",
+    "kind": "event",
+    "value": "开始分批推出新版英语学习应用首页，用户可直接进入当日口语练习。",
+    "date": "2026-12-14",
+    "source": "https://www.speakbuddy.com/archives/20261214",
+    "detail": null
+  },
+  {
+    "website": "https://www.stanhopeai.com",
+    "kind": "funding",
+    "value": 8000000,
+    "date": "2026-02-12",
+    "source": "https://www.stanhopeai.com/press-releases/stanhope-ai-raises-8m-as-real-world-ai-model-gains-momentum-beyond-llms",
+    "detail": "种子轮，Frontline Ventures 领投。"
+  },
+  {
+    "website": "https://www.stanhopeai.com",
+    "kind": "team",
+    "value": "Rosalyn Moran 为联合创始人兼首席执行官，Karl Friston 为联合创始人。",
+    "date": "2026-02-12",
+    "source": "https://www.stanhopeai.com/press-releases/stanhope-ai-raises-8m-as-real-world-ai-model-gains-momentum-beyond-llms",
+    "detail": null
+  },
+  {
+    "website": "https://www.testsprite.com",
+    "kind": "event",
+    "value": "发布 TestSprite 4.0，测试智能体可根据产品需求生成测试，并在代码变更时检查预期行为。",
+    "date": "2026-11-20",
+    "source": "https://www.testsprite.com/blog/introducing-testsprite-4-0",
+    "detail": null
+  },
+  {
+    "website": "https://www.threadai.com",
+    "kind": "event",
+    "value": "与美国陆军 DEVCOM 军备中心签订合作研发协议，计划在 Lemma 平台开发技术资料检索和分析应用。",
+    "date": "2026-10-08",
+    "source": "https://www.threadai.com/resources/crada-devcom-armaments-center",
+    "detail": null
+  },
+  {
+    "website": "https://www.threadai.com",
+    "kind": "team",
+    "value": "Angela McNeal 为联合创始人兼首席执行官。",
+    "date": "2026-10-08",
+    "source": "https://www.threadai.com/resources/crada-devcom-armaments-center",
+    "detail": null
+  },
+  {
+    "website": "https://www.unravelcarbon.com",
+    "kind": "event",
+    "value": "与 Adventure Consultancy Solutions 宣布合作，面向澳大利亚和菲律宾企业提供碳管理服务。",
+    "date": "2026-02-02",
+    "source": "https://www.unravelcarbon.com/blog/unravel-carbon-and-acs-announce-strategic-partnership-to-accelerate-climate-action-across-asia-pacific",
+    "detail": null
+  },
+  {
+    "website": "https://zenlytic.com",
+    "kind": "funding",
+    "value": 9000000,
+    "date": "2024-09-26",
+    "source": "https://zenlytic.com/blog/zenlytic-secures-9-million-in-series-a-funding-led-by-m13-to-scale-ai-data-analyst",
+    "detail": "A 轮，M13 领投。"
+  },
+  {
+    "website": "https://zenlytic.com",
+    "kind": "team",
+    "value": "联合创始人 Ryan Janssen 任首席执行官。",
+    "date": "2024-09-26",
+    "source": "https://zenlytic.com/blog/zenlytic-secures-9-million-in-series-a-funding-led-by-m13-to-scale-ai-data-analyst",
+    "detail": null
+  },
+  {
+    "website": "https://zenlytic.com",
+    "kind": "event",
+    "value": "发布自学习功能，用户可在对话中让数据分析助手 Zoë 创建或修改数据模型。",
+    "date": "2026-05-13",
+    "source": "https://zenlytic.com/blog/announcing-self-learning",
+    "detail": null
+  }
+]

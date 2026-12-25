@@ -1,0 +1,152 @@
+[
+  {
+    "website": "https://dodopayments.com",
+    "date": "2026-12-13",
+    "text": "推出快捷结账功能，商家可以把 Apple Pay 和 Google Pay 放在收银页面顶部，并导出销售与结算对账表。",
+    "url": "https://docs.dodopayments.com/changelog/v1.127.38"
+  },
+  {
+    "website": "https://llamaindex.ai",
+    "date": "2026-12-10",
+    "text": "为 LiteParse 发布可在 CPU 上运行的文字识别组件 OCRia-nano-1.5，更新了多语言文本检测和识别模型。",
+    "url": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1-5"
+  },
+  {
+    "website": "https://www.audioshake.ai",
+    "date": "2026-12-09",
+    "text": "与 Telos Alliance 宣布将 Dialogue RT 接入 MXL 音频处理工具，供直播团队实时分离人声和环境声。",
+    "url": "https://www.audioshake.ai/press-releases/telos-alliance-and-audioshake-bring-ai-powered-real-time-source-separation-to-mxl-workflows"
+  },
+  {
+    "website": "https://www.chaidiscovery.com",
+    "date": "2026-12-08",
+    "text": "与吉利德科学达成合作，为其药物研发团队提供 AI 辅助分子设计工具。",
+    "url": "https://www.chaidiscovery.com/news/gilead-partnership"
+  },
+  {
+    "website": "https://multiversecomputing.com",
+    "date": "2026-12-04",
+    "text": "推出机器人视觉语言动作模型 Ash，提供两个版本，支持在机器人本地离线运行。",
+    "url": "https://multiversecomputing.com/news/ash-first-optimized-model-physical-ai-robotics"
+  },
+  {
+    "website": "https://www.clika.io",
+    "date": "2026-12-04",
+    "text": "在研华林口园区常设展示实时影像分析系统，演示在边缘设备上识别公共场所潜在风险。",
+    "url": "https://clika.io/blog/clikas-ai-threat-detection-demo-goes-live-at-advantechs-linkou-campus"
+  },
+  {
+    "website": "https://www.gladia.io",
+    "date": "2026-12-03",
+    "text": "推出 Gladia Connect，从语音转写服务扩展到语音 AI 平台，提供新的实时处理引擎和企业定制服务。",
+    "url": "https://www.gladia.io/blog/introducing-gladia-connect-real-time"
+  },
+  {
+    "website": "https://cartesia.ai",
+    "date": "2026-12-01",
+    "text": "宣布加入 NVIDIA Nemotron 联盟，参与开放模型开发者之间的技术合作。",
+    "url": "https://www.cartesia.ai/blog/nvidia-nemotron-coalition-announce"
+  },
+  {
+    "website": "https://www.camb.ai",
+    "date": "2026-11-30",
+    "text": "与欧洲手球联合会达成合作，为 2026 年欧洲女子手球锦标赛制作多语言赛事集锦。",
+    "url": "https://www.camb.ai/news/ehf-euro-2026"
+  },
+  {
+    "website": "https://www.archetypeai.io",
+    "date": "2026-11-18",
+    "text": "为工业运营团队推出四个 Newton 智能体，分别识别设备状态、解读异常、分析原因和预测故障。",
+    "url": "https://www.archetypeai.io/blog/from-physical-intelligence-to-automated-operations"
+  },
+  {
+    "website": "https://magie.com.br",
+    "date": "2026-11-12",
+    "text": "宣布与 Interbank 合作进入秘鲁市场，客户可在 WhatsApp 对话中使用 Plin 支付并缴纳账单。",
+    "url": "https://magie.com.br/newsroom"
+  },
+  {
+    "website": "https://opentyphoon.ai",
+    "date": "2026-11-10",
+    "text": "发布 Typhoon OCR V2，支持泰语和英语文档识别，能按阅读顺序还原表格、公式和正文的位置。",
+    "url": "https://www.opentyphoon.ai/blog/en/typhoon-ocr-v2"
+  },
+  {
+    "website": "https://syntheticgestalt.com",
+    "date": "2026-11-10",
+    "text": "在 Hugging Face 发布分子基础模型 ZAO，供研究人员获取和试用。",
+    "url": "https://syntheticgestalt.com/news/202611-zaohuggingface-en"
+  },
+  {
+    "website": "https://www.physicsx.ai",
+    "date": "2026-10-27",
+    "text": "与 Fortescue 扩大多年合作，将工业 AI 的应用范围从研发延伸到采矿和金属生产运营。",
+    "url": "https://www.physicsx.ai/newsroom/physicsx-and-fortescue-expand-partnership-to-accelerate-industrial-innovation-with-ai"
+  },
+  {
+    "website": "https://www.inceptionlabs.ai",
+    "date": "2026-10-19",
+    "text": "推出基于扩散架构的大语言模型 Mercury 3，面向对生成速度要求较高的应用。",
+    "url": "https://www.inceptionlabs.ai/blog/introducing-mercury-3"
+  },
+  {
+    "website": "https://smallest.ai",
+    "date": "2026-10-05",
+    "text": "发布 Lightning V3 语音合成模型系列，支持自动识别语言、句中切换语言和语调控制。",
+    "url": "https://smallest.ai/blog/lightning-fast-text-to-speech"
+  },
+  {
+    "website": "https://www.brightband.com",
+    "date": "2026-09-29",
+    "text": "介绍 Brightband-SUBS 气象模型，聚焦提前三到四周的天气预测。",
+    "url": "https://www.brightband.com/company/news/introducing-brightband-subs"
+  },
+  {
+    "website": "https://relevanceai.com",
+    "date": "2026-09-29",
+    "text": "推出 Invent 2.0，通过访谈和业务文档梳理工作流程，帮助企业组建分工协作的智能体团队。",
+    "url": "https://relevanceai.com/press/invent-2-0"
+  },
+  {
+    "website": "https://vambo.ai",
+    "date": "2026-09-18",
+    "text": "发表 MORENA 模型技术报告，介绍针对 12 种非洲语言训练的 15 亿参数语言模型。",
+    "url": "https://vambo.ai/papers/MORENA.pdf#page=1"
+  },
+  {
+    "website": "https://www.rlwrld.ai",
+    "date": "2026-08-14",
+    "text": "发文披露与三家韩国机器人及仿真企业签署谅解备忘录，共同推进人形机器人灵巧操作评测 DexBench。",
+    "url": "https://www.rlwrld.ai/en/news/94"
+  },
+  {
+    "website": "https://www.defang.io",
+    "date": "2026-07-14",
+    "text": "推出 Defang Forge 工程服务，为企业设计、开发和部署 AI 原生软件。",
+    "url": "https://defang.io/blog/post/introducing-defang-forge/"
+  },
+  {
+    "website": "https://marqo.ai",
+    "date": "2026-05-06",
+    "text": "推出对话式购物助手 Sibbi，可依据商家的实时库存推荐商品、匹配图片并协助结账。",
+    "url": "https://www.marqo.ai/blog/introducing-sibbi-conversational-commerce"
+  },
+  {
+    "website": "https://www.mitigasolutions.com",
+    "date": "2026-03-30",
+    "text": "与 Howden Re 扩展合作，将火山灾害模型用于西班牙加那利群岛的风险评估。",
+    "url": "https://www.mitigasolutions.com/press/howden-re-and-mitiga-solutions-partner-to-provide-comprehensive-volcanic-risk-modelling-for-spain"
+  },
+  {
+    "website": "https://www.laronix.com",
+    "date": "2026-03-16",
+    "text": "与大巴尔的摩医学中心宣布启动研究，评估 MIRA Voice 对重症监护病房失声患者的适用性。",
+    "url": "https://www.laronix.com/press-releases/laronix-launches-voice-restoration-study-for-icu-patients-at-greater-baltimore-medical-center"
+  },
+  {
+    "website": "https://typecast.ai",
+    "date": "2026-01-21",
+    "text": "为文字转语音接口发布 SSFM 3.0 模型，支持根据对话情境调整语音表现。",
+    "url": "https://typecast.ai/learn/text-to-voice-ai-api-ssfm-3-0/"
+  }
+]
