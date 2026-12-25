@@ -1,0 +1,24 @@
+node_modules/
+.local/
+.wrangler/
+.dev.vars*
+.env*
+.DS_Store
+*.log
+playwright-report/
+test-results/
+wrangler.local.jsonc
+wrangler.checkout.local.jsonc
+
+# Generated snapshots, reports and distribution archives
+/exports/
+/output/
+/*.zip
+
+# Local planning, budget assumptions and operational records
+/planning/
+/docs/business.md
+/docs/2027.csv
+/scripts/model.mjs
+/docs/cloud-operations.md
+/docs/evidence/
