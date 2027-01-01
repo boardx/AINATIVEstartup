@@ -1,3 +1,4 @@
+import {additionalSources} from './release-sources.ts'
 import { discover } from './discovery.ts'
 import { refresh } from './store.ts'
 
@@ -5,14 +6,18 @@ type Source = { domain:string, repo:string, pypi?:string }
 type Release = { version:string, title:string, url:string, date:string }
 type Result = { seen:number, added:number, feed:string }
 const day=86400, hour=3600, wikidata='wikidata'
-const sources:Source[]=[
+export const releaseSources:Source[]=[
   {domain:'browser-use.com',repo:'browser-use/browser-use',pypi:'browser-use'},
   {domain:'langchain.com',repo:'langchain-ai/langchain',pypi:'langchain'},
   {domain:'mem0.ai',repo:'mem0ai/mem0',pypi:'mem0ai'},
   {domain:'llamaindex.ai',repo:'run-llama/llama_index',pypi:'llama-index'},
-  {domain:'n8n.io',repo:'n8n-io/n8n'}
+  {domain:'n8n.io',repo:'n8n-io/n8n'},
+  ...additionalSources
 ]
 
+const sources=releaseSources
+export const monitored=[wikidata,...sources.map(s=>s.domain)]
+const enabled=JSON.stringify(monitored)
 // Only the reviewed repository mapping above can determine a request destination.
 // Never fetch a URL given in a release, follow redirects, or save authors and bodies.
 async function fetchText(url:string,accept:string) {
@@ -155,10 +160,10 @@ export async function syncSources(env:Env,now:number) {
   const db=env.DB
   const totals={attempted:0,succeeded:0,failed:0,added:0,seen:0}
   if(!Number.isSafeInteger(now)||now<0)throw Error('Expected epoch seconds')
-  const status=await db.prepare('SELECT count(*) AS n FROM source_status').first<{n:number}>()
+  const status=await db.prepare('SELECT count(*) AS n FROM source_status WHERE source IN (SELECT value FROM json_each(?))').bind(enabled).first<{n:number}>()
   if((status?.n??0)<sources.length+1)await initialize(db,now)
-  const queue=(await db.prepare('SELECT source FROM source_status WHERE next_run<=? AND lease_until<=?')
-    .bind(now,now).all<{source:string}>()).results
+  const queue=(await db.prepare('SELECT source FROM source_status WHERE next_run<=? AND lease_until<=? AND source IN (SELECT value FROM json_each(?)) ORDER BY next_run,source')
+    .bind(now,now,enabled).all<{source:string}>()).results
   // The largest job issues a bounded set of network requests. Run feeds sequentially
   // to avoid holding several release documents or open connections in the isolate.
   for(const {source} of queue){
@@ -206,6 +211,6 @@ export async function sourceHealth(db:D1Database) {
     count(CASE WHEN failures=0 AND last_ok>=unixepoch()-172800 THEN 1 END) AS healthy,
     count(CASE WHEN failures>0 THEN 1 END) AS failed,
     (SELECT count(*) FROM source_news) AS items,max(last_ok) AS lastSuccess,min(next_run) AS nextRun
-    FROM source_status`).first<{sources:number,healthy:number,failed:number,items:number,lastSuccess:number|null,nextRun:number|null}>()
+    FROM source_status WHERE source IN (SELECT value FROM json_each(?))`).bind(enabled).first<{sources:number,healthy:number,failed:number,items:number,lastSuccess:number|null,nextRun:number|null}>()
   return state??{sources:0,healthy:0,failed:0,items:0,lastSuccess:null,nextRun:null}
 }

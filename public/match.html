@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>批量核对公司名单 · Global Startup</title>
+  <meta name="description" content="粘贴公司名称或官网域名，逐行查看候选、同名冲突、公开来源和缺失项。Compare up to 50 companies and export an evidence checklist.">
+  <link rel="canonical" href="https://global-startup.org/venturescope/match">
+  <link rel="alternate" type="text/markdown" title="Global Startup LLMs Index" href="/venturescope/llms.txt">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://global-startup.org/venturescope/match">
+  <meta property="og:title" content="批量核对公司名单 · Batch Company Matcher | Global Startup">
+  <meta property="og:description" content="Compare up to 50 company names or domains against verified public IDs, disambiguate homonyms and export CSV evidence checklists.">
+  <meta property="og:image" content="https://global-startup.org/venturescope/og/benchmarks.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/venturescope/logo.svg">
+  <link rel="stylesheet" href="/venturescope/match.css">
+  <script type="module" src="/venturescope/match.js"></script>
+</head>
+<body>
+<header><nav>
+  <a class="brand" href="/"><img alt="" width="32" height="32" src="/venturescope/logo.svg">Global Startup</a>
+  <button id="language" type="button" lang="en">English</button>
+</nav></header>
+<main>
+  <div class="intro">
+    <a href="/#companies" data-text="directory">← 全球公司库</a>
+    <h1 data-text="title">批量核对公司名单</h1>
+    <p data-text="lead">核对同名和缺失记录，选出 2–4 家公司并排查看证据，导出核对表。</p>
+  </div>
+  <div class="workspace">
+    <form id="match-form" class="card" autocomplete="off">
+      <div class="row">
+        <label for="items" data-text="list">你的名单</label>
+        <button type="button" id="open-list" data-text="openList">打开名单文件</button>
+        <input type="file" id="list-file" accept=".json,application/json" hidden>
+      </div>
+      <p id="hint" data-text="hint">每行一个公司名称或官网域名，最多 50 条。</p>
+      <div id="list-note" class="small" role="status" aria-atomic="true"></div>
+      <div class="samples"><button id="example" type="button" data-text="example">填入示例</button><button id="code-example" type="button" data-text="codeExample">代码审查示例</button></div>
+      <textarea id="items" rows="6" spellcheck="false" placeholder="Stripe&#10;Variant&#10;furtherai.com" aria-describedby="hint list-note privacy message" autocapitalize="off" autocomplete="off"></textarea>
+      <div class="row"><span id="counter">0 / 50</span><button id="reset" type="button" data-text="clear">清空</button></div>
+      <p class="small" id="privacy" data-text="privacy">点击核对后，名单才会发送至本站的 Cloudflare D1 数据库查询。核对仅按日统计各类结果数量，不保存输入名单。请勿填写个人信息或商业机密。</p>
+      <button class="primary" type="submit" id="run" disabled><span data-text="run">核对名单</span><span aria-hidden="true">→</span></button>
+      <p id="message" role="alert"></p>
+      <noscript>请启用 JavaScript。 Please enable JavaScript.</noscript>
+    </form>
+    <section id="intro" class="card">
+      <h2 data-text="how">如何判读结果</h2>
+      <div class="explainer"><span class="indicator matched" aria-hidden="true">✓</span><div><h3 data-text="matched">唯一匹配</h3><p data-text="one">只找到一家。打开来源，复核官网、机构批次和核对日期。</p></div></div>
+      <div class="explainer"><span class="indicator ambiguous" aria-hidden="true">?</span><div><h3 data-text="ambiguous">多家候选</h3><p data-text="many">同名公司分别列出。对比官网域名后再确认身份。</p></div></div>
+      <div class="explainer"><span class="indicator missing" aria-hidden="true">–</span><div><h3 data-text="missing">未匹配</h3><p data-text="none">可换用官网域名或完整名称重试。未匹配不代表公司不存在。</p></div></div>
+      <p class="note" data-text="csv">CSV 按输入顺序导出，同名、重复和未匹配的行都会保留。</p>
+    </section>
+    <section id="results" class="card" aria-labelledby="result-title" hidden>
+      <div class="row">
+        <h2 id="result-title" tabindex="-1" data-text="result">核对结果</h2>
+        <div class="row">
+          <button id="save-list" type="button" data-text="saveList" aria-describedby="save-hint">保存名单文件</button>
+          <button id="download" type="button" data-text="download">导出全部 CSV</button>
+        </div>
+      </div>
+      <p class="small" id="version"></p>
+      <p class="small" id="save-hint" data-text="saveHint">名单文件包含全部输入和公开核对记录，不含手选结果。妥善保管 JSON 文件，下次在任一设备打开即可重新核对。</p>
+      <p id="save-message" role="alert"></p>
+      <div id="file-comparison" class="small"></div>
+      <div id="filters" role="group"></div>
+      <p class="small" data-text="limits">同名时最多展示 5 家。AI 线索仅供查证，不能据此认定为 AI 原生企业。</p>
+      <p data-text="pickHint">展开结果，核对官网和公开 ID 后手动选择 2–4 家。选中 3 家可预览简报。修改或重新核对名单会清除选择。</p>
+      <div class="row selection-bar">
+        <strong id="shortlist-count" role="status"></strong>
+        <button type="button" id="shortlist-view" data-text="view">查看对照 ↓</button>
+      </div>
+      <div id="rows"></div>
+      <p class="small" data-text="csv">CSV 按输入顺序导出，同名、重复和未匹配的行都会保留。</p>
+    </section>
+  </div>
+  <section id="shortlist" class="card" aria-labelledby="shortlist-title" hidden>
+    <div class="row">
+      <h2 id="shortlist-title" tabindex="-1" data-text="comparison">公司证据对照</h2>
+      <div class="row">
+        <button id="shortlist-clear" type="button" data-text="clearPicks">清空选择</button>
+        <button id="shortlist-download" type="button" data-text="downloadPicks">导出所选 CSV</button>
+      </div>
+    </div>
+    <p id="shortlist-tip"></p>
+    <div id="shortlist-single"></div>
+    <div id="comparison-review" hidden>
+      <div class="review-step">
+        <div><strong data-text="checkFirst">先核实</strong> <span id="review-task"></span></div>
+        <button type="button" id="review-locate" aria-controls="shortlist-table" data-text="locate">定位到表格 ↓</button>
+      </div>
+      <div class="review-options">
+        <div role="group" aria-labelledby="shortlist-title">
+          <button type="button" id="review-all" aria-controls="shortlist-table" aria-pressed="true" data-text="allFields">全部字段</button>
+          <button type="button" id="review-gaps" aria-controls="shortlist-table" aria-pressed="false" data-text="gapsOnly">待补项与来源</button>
+        </div>
+        <span id="review-count" role="status"></span>
+      </div>
+    </div>
+    <div id="shortlist-scroll" tabindex="0" role="region" aria-labelledby="shortlist-title">
+      <table id="shortlist-table" aria-labelledby="shortlist-title" aria-describedby="shortlist-tip"></table>
+    </div>
+    <button type="button" id="shortlist-back" data-text="back">↑ 返回核对结果</button>
+    <div id="shortlist-preview" hidden>
+      <p data-text="beforePreview">示例仅演示核对流程。预览不会保存简报或收费，报价前须核实三家的来源与业务是否符合研究问题。</p>
+      <label for="shortlist-consent"><input type="checkbox" id="shortlist-consent" autocomplete="off"><span data-text="consent">我同意点击下方按钮后，将这三家公司的公开 ID、名称和目录版本号临时写入本站当前标签页会话。进入预览后立即取走，5 分钟后失效，不传递原始名单。</span></label>
+      <button class="primary" id="shortlist-brief" type="button" disabled data-text="previewPicks">用这三家预览简报 →</button>
+      <p id="shortlist-error" role="alert"></p>
+    </div>
+  </section>
+  <div class="next"><div><h2 data-text="next">单独研究一个问题</h2><p data-text="follow">也可以直接输入业务问题，免费预览。此入口不会带入名单或所选公司。</p></div>
+    <a id="brief" href="/#briefs" data-text="brief">预览决策简报 →</a>
+  </div>
+  <footer><a href="/venturescope/catalog-notice.txt" data-text="sources">数据来源与许可</a><span>Global Startup</span></footer>
+</main>
+</body></html>

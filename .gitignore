@@ -25,3 +25,7 @@ wrangler.checkout.local.jsonc
 /scripts/model.mjs
 /docs/cloud-operations.md
 /docs/evidence/
+
+# Temporary path-scoped search-engine ownership files
+/public/research/*.txt
+/tmp/

@@ -1,0 +1,117 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {readFileSync} from 'node:fs'
+import {steps,probes} from '../../public/gtm/buyer.js'
+
+function pair(id) {
+  const {a,b}=probes.find(p=>p.id===id)
+  const {apply}=steps.find(p=>p.id===id)
+  for (const input of [{}, {hours:null,hourlyRate:null,price:null,variableCost:null}]) {
+    const r=apply(input)
+    assert.equal(r.status,'todo')
+    assert.doesNotMatch(JSON.stringify(r),/NaN|Infinity|undefined/)
+  }
+  return [apply(a),apply(b),apply]
+}
+
+test('91 计算用户产品每单贡献，不重复扣除研究工具月费',()=>{
+  const [a,b,run]=pair(91)
+  assert.equal(a.metric,'-10 美元/单')
+  assert.equal(a.status,'risk')
+  assert.equal(b.metric,'120 美元/单')
+  assert.match(b.detail,/假设.*合同价和履约记录/)
+  assert.match(b.action,/另列 Global Startup Team 每月 199 美元/)
+  assert.equal(run({price:60,variableCost:null}).metric,'每单贡献待核')
+  assert.equal(run({price:60,variableCost:0}).metric,'60 美元/单')
+})
+test('92 仅以节时价值测月度估算回报，零小时与缺失数值严格分开',()=>{
+  const [a,b,run]=pair(92)
+  assert.equal(a.metric,'-59 美元/月')
+  assert.match(a.detail,/-29.6%/)
+  assert.equal(b.metric,'+301 美元/月')
+  assert.match(b.detail,/151.3%/)
+  assert.match(b.action,/核验、返工和重试[\s\S]*财务认可的时薪重算工时估值/)
+  assert.equal(run({hours:0,hourlyRate:80}).metric,'-199 美元/月')
+  for (const hours of [-1,1.2,'8',Number.MAX_SAFE_INTEGER,NaN,null])
+    assert.equal(run({hours,hourlyRate:80}).metric,'工时价值待核')
+})
+test('93 保本分钟向上取整，时薪为零不可除，已节省的工时抵减缺口',()=>{
+  const [a,b,run]=pair(93)
+  assert.equal(a.metric,'无法靠节时覆盖')
+  assert.equal(b.metric,'160 分钟/月')
+  assert.match(b.action,/还差 40 分钟/)
+  const result=run({hourlyRate:65,hours:2})
+  assert.match(result.action,/还差 64 分钟/)
+  assert.match(result.detail,/184 分钟.*230 分钟.*154 分钟/)
+  assert.equal(run({hourlyRate:199,hours:1}).metric,'60 分钟/月')
+  assert.equal(run({hourlyRate:20000}).metric,'1 分钟/月')
+})
+test('94 订单门槛按增量贡献向上取整，已有订单和目标不能抵扣',()=>{
+  const [a,b,run]=pair(94)
+  assert.equal(a.metric,'无保本单量')
+  assert.equal(b.metric,'至少 4 单/月')
+  assert.match(b.detail,/合计贡献 200 美元/)
+  assert.match(b.action,/没有获客效果或因果证据/)
+  assert.equal(run({price:200,variableCost:1,target:20,paid:500}).metric,'至少 1 单/月')
+  assert.equal(run({price:200,variableCost:199}).metric,'至少 199 单/月')
+})
+test('95 一半与四分之三兑现的情景分别测量，恰好保本不算盈利',()=>{
+  const [a,b,run]=pair(95)
+  assert.match(a.detail,/50% 时 -74 美元，75% 时 -11.5 美元，100% 时 51 美元/)
+  assert.equal(a.status,'risk')
+  assert.match(b.detail,/50% 时 51 美元/)
+  assert.match(b.action,/实测的较低节时/)
+  assert.equal(run({hours:2,hourlyRate:199}).metric,'减半后无盈余')
+})
+test('96 首月接入余量不包含已扣的订阅费，人力预算向下取整',()=>{
+  const [a,b,run]=pair(96)
+  assert.equal(a.metric,'无额外余量')
+  assert.equal(b.metric,'301 美元 余量')
+  assert.match(b.detail,/361 分钟/)
+  assert.match(b.action,/首月余量减外购费.*实际时薪/)
+  assert.match(a.action,/0 分钟/)
+  assert.equal(run({hours:1,hourlyRate:199}).metric,'无额外余量')
+})
+test('97 缺少目标或验收材料就推荐免费核对，完整交付范围可对照验收需求',()=>{
+  const [a,b,run]=pair(97)
+  assert.equal(a.metric,'先用免费预览')
+  assert.match(a.detail,/目标客群、现行做法、验收证据/)
+  assert.match(b.detail,/两周实验、调整条件与复核表/)
+  assert.match(b.action,/每周人工检索.*可复查来源/)
+  assert.doesNotMatch(run({...probes.at(-1).b,proof:'实付机构数量'}).action,/实付机构数量/)
+})
+test('98 自定内部复核窗口跨年正常，拒绝无效日期和擅自延长窗口',()=>{
+  const [a,b,run]=pair(98)
+  assert.equal(a.metric,'待定复核日')
+  assert.equal(b.metric,'2027-01-13 复核')
+  assert.match(b.detail,/2027-01-06.*来源可复核率/)
+  assert.match(b.action,/没有引用时留空/)
+  assert.match(b.action,/不会自动提醒/)
+  assert.equal(run({today:'2028-02-29',windowDays:7}).metric,'2028-03-07 复核')
+  assert.equal(run({today:'2026-12-30',windowDays:90}).metric,'待定复核日')
+})
+test('99 采购摘要对齐已发布月费与单账户用量，禁把未知估值写成实收',()=>{
+  const [a,b]=pair(99)
+  const config=readFileSync(new URL('../../src/plans.ts',import.meta.url),'utf8')
+  const [,price]=config.match(/prices\s*=\s*\{\s*team\s*:\s*(\d+)/)
+  const [,attempts]=config.match(/allowances\s*=\s*\{\s*team\s*:\s*(\d+)/)
+  assert.match(a.detail,/节时估值 · 待核/)
+  assert.ok(b.action.includes('每月 '+Number(price)/100+' 美元，单账户每日最多 '+attempts+' 次深度分析尝试，含重试'))
+  assert.match(b.action,/自动续费，可取消/)
+  assert.match(b.action,/净省.*实际时薪.*确认取消条款/)
+  assert.match(b.detail,/月度节时估值 · 500 美元/)
+})
+test('100 卖点不足明确建议不购买，压力测试通过仅能进入条件评估',()=>{
+  const [a,b,run]=pair(100)
+  assert.equal(a.metric,'暂不购买')
+  assert.match(a.detail,/仅兑现一半/)
+  assert.match(run({hours:2,hourlyRate:65}).detail,/还差 69 美元/)
+  assert.match(a.action,/免登录预览.*24 次深度分析尝试，含重试/)
+  assert.equal(b.metric,'可进入付费评估')
+  assert.match(b.detail,/51 美元的时间价值.*尚无实测收益或真实购买意愿证明/)
+  assert.match(b.action,/一次性需求继续免费预览/)
+  const full=probes.at(-1).b
+  for (const field of ['proof','audience','alternative','pain','hours','hourlyRate'])
+    assert.equal(run({...full,[field]:null}).metric,'暂不购买')
+  assert.equal(run({...full,hourlyRate:199,hours:2}).metric,'暂不购买')
+})

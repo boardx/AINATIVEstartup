@@ -1,8 +1,9 @@
 import { scanAllDemand } from './demand.ts'
+import { reviewTeam } from './staff.ts'
 import { cleanupAccounts } from './accounts.ts'
 import { pump, research } from './briefs.ts'
 import { cases } from './acquisition.ts'
-import { sourceHealth, syncSources } from './refresh.ts'
+import { monitored, sourceHealth, syncSources } from './refresh.ts'
 
 // Leave a synthetic, unbilled catalog check unfinished once per UTC day. Only
 // a later scheduled invocation can reclaim it. This never touches customer jobs.
@@ -70,6 +71,8 @@ export async function operate(env:Env,controller:ScheduledController){
   // A discovery provider outage cannot hold up paid deliveries or the core health check.
   if(controller.cron.includes('*') || controller.cron==='test-demand'){
     try{await scanAllDemand(db,now)}catch{console.warn({event:'demand_scan_failed'})}
+    // Independent, retryable daily review. No access to outbound or payment APIs.
+    try{await reviewTeam(db)}catch{console.warn({event:'staff_review_failed'})}
   }
 }
 
@@ -88,7 +91,7 @@ export async function health(db:D1Database){
   const last=Math.max(...runs.results.map(r=>r.finished||0),0)
   const completeDays=runs.results.filter(r=>r.day<today && r.successful===288).length
   const fresh=last>0 && last>Date.now()/1000-900
-  const ok=fresh && feeds.sources>0 && feeds.healthy===feeds.sources
+  const ok=fresh && feeds.sources===monitored.length && feeds.healthy===feeds.sources
   return {ok,fresh,intervalMinutes:5,lastFinished:last||null,completeDays,feeds,recoveryDrill:probe,days:runs.results}
 }
 

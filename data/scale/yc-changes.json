@@ -1,0 +1,62 @@
+{
+  "29253": {
+    "summary": "通过实际运营自主组织，研究和验证 AI 系统的安全控制方法。",
+    "website": "https://andonlabs.com/",
+    "source": "https://www.ycombinator.com/companies/andon-labs"
+  },
+  "29287": {
+    "summary": "帮助金融机构整合分散的数据，供研究分析和决策使用。",
+    "website": "https://www.paradigmai.com/",
+    "source": "https://www.ycombinator.com/companies/paradigm"
+  },
+  "29336": {
+    "summary": "为消费品企业整合零售渠道数据，用 AI 帮助销售团队寻找增长机会。",
+    "website": "https://cpgscout.ai/",
+    "source": "https://www.ycombinator.com/companies/cpgscout"
+  },
+  "29347": {
+    "summary": "研究如何自动扩展智能体后训练所需的评测和训练环境。",
+    "website": "https://vibrantlabs.com/",
+    "source": "https://www.ycombinator.com/companies/vibrant-labs"
+  },
+  "29355": {
+    "summary": "开发由 AI 智能体自主运营企业的技术。",
+    "website": "https://nanocorp.so/",
+    "source": "https://www.ycombinator.com/companies/nanocorp"
+  },
+  "30183": {
+    "summary": "提供用于开发 Chrome 浏览器扩展的工具。",
+    "website": "https://tweeks.io/",
+    "source": "https://www.ycombinator.com/companies/tweeksio"
+  },
+  "30522": {
+    "summary": "为自主运营的企业提供技术基础设施。",
+    "website": "https://usenaive.ai/",
+    "source": "https://www.ycombinator.com/companies/naive"
+  },
+  "30837": {
+    "summary": "为噪声和多人交谈场景提供语音转写、说话人分离及身份识别模型。",
+    "website": "https://aircaps.ai/",
+    "source": "https://www.ycombinator.com/companies/aircaps-ai"
+  },
+  "30957": {
+    "summary": "用 AI 统一处理 Slack、Teams 和邮件中的支持工单，并将已解决的问题整理成知识库。",
+    "website": "https://useclad.ai/",
+    "source": "https://www.ycombinator.com/companies/clad-labs"
+  },
+  "30999": {
+    "summary": "面向企业提供持续攻防测试，识别安全风险。",
+    "website": "https://antigen.sh/",
+    "source": "https://www.ycombinator.com/companies/antigen"
+  },
+  "31091": {
+    "summary": "开发家用烹饪机器人，帮助家庭准备餐食。",
+    "website": "https://mirabelle.com/yc",
+    "source": "https://www.ycombinator.com/companies/mirabelle"
+  },
+  "32202": {
+    "summary": "提供专用模型，供开发团队替换通用前沿模型 API。",
+    "website": "https://duetmachines.com/",
+    "source": "https://www.ycombinator.com/companies/duet-machines"
+  }
+}

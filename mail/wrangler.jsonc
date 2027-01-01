@@ -1,0 +1,34 @@
+{
+  "name": "global-startup-mail",
+  "main": "service.ts",
+  "compatibility_date": "2026-12-24",
+  "workers_dev": false,
+  "services": [
+    {"binding":"CATALOG","service":"venturescope-ai"}
+  ],
+  "ai": {"binding":"AI"},
+  "preview_urls": false,
+  "send_email": [
+    {"name":"TRANSACTIONAL","allowed_sender_addresses":["support@global-startup.org"]},
+    {
+      "name": "PROBE_REPLY",
+      "allowed_sender_addresses": ["hello@global-startup.org","support@global-startup.org"],
+      "allowed_destination_addresses": ["mailcheck@global-startup.org"]
+    }
+  ],
+  "observability": {
+    "enabled": false
+  },
+  "d1_databases": [
+    {
+      "binding": "MAIL",
+      "database_name": "global-startup-mail",
+      "database_id": "3bef830a-8962-4986-bdb2-27c5589429b9"
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "36 3 * * *"
+    ]
+  }
+}

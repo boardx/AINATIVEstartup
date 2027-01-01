@@ -2,6 +2,7 @@ import Stripe from 'stripe'
 import { checkLinks, linkEvent, startLink, type Links } from './links.ts'
 import { events } from './billing-contract.mjs'
 import { currentUser } from './accounts.ts'
+import { pickLocale, resolveLocale, type Locale } from './locale.ts'
 
 declare global { interface Env { STRIPE_CONFIG?: string, STRIPE_WEBHOOK_CONFIG?:string, STRIPE_RUNTIME_KEY?:string } }
 type Plan='team'|'studio'
@@ -9,14 +10,15 @@ export type Config={mode:'live'|'test',account:string,key:string,webhook:string,
 type Order={id:string,account_id:string,plan:Plan,price:string,customer:string,origin:string,tag:string,consent_at:number,
   session:string|null,subscription:string|null,status:string,paid_until:number|null,cancel_at_end:number,revision:number}
 type Delivery={id:string,type:string}
-export const prices={team:19900,studio:149000}
-export const allowances={team:24,studio:240}
+import {prices,allowances} from './plans.ts'
+export {prices,allowances}
 const host='https://global-startup.org'
 const now=()=>Math.floor(Date.now()/1000)
 const response=(data:unknown,status=200)=>Response.json(data,{status,headers:{'Cache-Control':'no-store',
   'Cross-Origin-Resource-Policy':'same-origin','X-Content-Type-Options':'nosniff'}})
 const fail=(error:string,status=400)=>response({error},status)
-const retry=()=>fail('订阅状态正在更新，请稍后在账户页刷新。',409)
+const failLocale=(locale:Locale,zh:string,en:string,status=400)=>fail(pickLocale(locale,zh,en),status)
+const retry=(locale:Locale='zh')=>failLocale(locale,'订阅状态正在更新，请稍后在账户页刷新。','Subscription status is updating. Refresh your account shortly.',409)
 const ref=(x:string|{id:string}|null|undefined)=>typeof x==='string'?x:x?.id
 function check(valid:unknown):asserts valid { if(!valid)throw Error('Inconsistent Stripe state') }
 export const billingEnabled=(env:Env)=>!!(env.STRIPE_CONFIG || (env.STRIPE_WEBHOOK_CONFIG && (env.STRIPE_RUNTIME_KEY||JSON.parse(env.STRIPE_WEBHOOK_CONFIG).links)))
@@ -67,20 +69,24 @@ async function state(env:Env,c:Config|null,user:Awaited<ReturnType<typeof curren
 }
 
 // No client-provided subscription, price, or customer identifiers are trusted.
-export async function authorizeAnalysis(req:Request,env:Env,deep:boolean) {
+export async function authorizeAnalysis(req:Request,env:Env,deep:boolean,action:'attempt'|'clarify'='attempt') {
   if(!deep || !billingEnabled(env))return null
+  const locale=resolveLocale(req,'zh')
   const c=setup(env,new URL(req.url))
   const user=await currentUser(req,env)
-  if(!user || !c)return fail('请先登录，再使用 AI 深度分析。',401)
+  if(!user || !c)return failLocale(locale,'请先登录，再使用 AI 深度分析。','Please sign in before running deep AI analysis.',401)
   const o=await order(env.DB,c,user.id)
-  if(!o||!eligible(o,c))return fail('AI 深度分析需要有效订阅，可切换为免费的规则分析。',402)
-  if(!env.AI)return fail('深度分析暂时不可用，请稍后重试或使用规则分析。',503)
+  if(!o||!eligible(o,c))return failLocale(locale,'AI 深度分析需要有效订阅，可切换为免费的规则分析。','Deep AI analysis requires an active subscription. You can switch to free rule-based analysis.',402)
+  // A clarification still requires the same account and valid subscription,
+  // but needs neither an inference binding nor a daily usage reservation.
+  if(action==='clarify')return null
+  if(!env.AI)return failLocale(locale,'深度分析暂时不可用，请稍后重试或使用规则分析。','Deep analysis is temporarily unavailable. Retry later or use rule-based analysis.',503)
   // Check the entitlement and consume a daily slot in the same SQL statement.
   const slot=await env.DB.prepare(`INSERT INTO agent_usage(scope,account_id)
     SELECT scope,account_id FROM billing_orders WHERE id=? AND status='active' AND paid_until>unixepoch() AND revision=?
     ON CONFLICT(scope,account_id,day) DO UPDATE SET attempts=attempts+1 WHERE attempts<? RETURNING attempts`)
     .bind(o.id,o.revision,allowances[o.plan]).first()
-  return slot?null:fail('当日深度分析额度已用完或订阅有变动，请刷新账户或使用规则分析。',429)
+  return slot?null:failLocale(locale,'当日深度分析额度已用完或订阅有变动，请刷新账户或使用规则分析。','Daily deep analysis allowance is exhausted or subscription changed. Refresh your account or use rule-based analysis.',429)
 }
 
 function hosted(url:string|null,domain:string) {
@@ -91,7 +97,7 @@ function label(){
   const letters=Array.from(crypto.getRandomValues(new Uint8Array(8)),n=>String.fromCharCode(97+n%26)).join('')
   return 'hosted_web_0003_'+letters
 }
-async function checkout(db:D1Database,c:Config,stripe:Stripe,id:string,plan:Plan,origin:string) {
+async function checkout(db:D1Database,c:Config,stripe:Stripe,id:string,plan:Plan,origin:string,locale:Locale='zh') {
   await db.prepare('INSERT OR IGNORE INTO billing_customers(scope,account_id) VALUES (?,?)').bind(c.scope,id).run()
   const owner=await db.prepare('SELECT customer FROM billing_customers WHERE scope=? AND account_id=?').bind(c.scope,id).first<{customer:string|null}>()
   check(owner)
@@ -105,9 +111,9 @@ async function checkout(db:D1Database,c:Config,stripe:Stripe,id:string,plan:Plan
     await db.prepare(`INSERT OR IGNORE INTO billing_orders(id,scope,account_id,plan,price,origin,tag)
       VALUES(?,?,?,?,?,?,?)`).bind(crypto.randomUUID(),c.scope,id,plan,c[plan],origin,label()).run()
     const o=await order(db,c,id)
-    if(!o || o.status!=='pending' || o.origin!==origin)return retry()
+    if(!o || o.status!=='pending' || o.origin!==origin)return retry(locale)
     // The durable order precedes the network call. Persist every parameter that can vary on a retry.
-    if(!o.session && now()-o.consent_at>=86400)return fail('此前的付款请求需要核对，请联系支持。',409)
+    if(!o.session && now()-o.consent_at>=86400)return failLocale(locale,'此前的付款请求需要核对，请联系支持。','A previous payment request needs verification. Please contact support.',409)
     let session=o.session?await stripe.checkout.sessions.retrieve(o.session):await stripe.checkout.sessions.create({
       mode:'subscription',customer:o.customer,client_reference_id:o.id,
       line_items:[{price:o.price,quantity:1}],integration_identifier:o.tag,
@@ -118,7 +124,7 @@ async function checkout(db:D1Database,c:Config,stripe:Stripe,id:string,plan:Plan
     if(!o.session) {
       const stored=await db.prepare(`UPDATE billing_orders SET session=? WHERE id=? AND (session IS NULL OR session=?)
         AND status='pending' RETURNING id`).bind(session.id,o.id,session.id).first()
-      if(!stored)return retry()
+      if(!stored)return retry(locale)
     }
     if(session.status==='open' && (o.plan!==plan || c[plan]!==o.price)) {
       session=await stripe.checkout.sessions.expire(session.id,{}, {idempotencyKey:'gs-expire-'+o.id})
@@ -128,10 +134,10 @@ async function checkout(db:D1Database,c:Config,stripe:Stripe,id:string,plan:Plan
         WHERE id=? AND status='pending' AND session=?`).bind(o.id,session.id).run()
       continue
     }
-    if(session.status!=='open')return retry()
+    if(session.status!=='open')return retry(locale)
     return hosted(session.url,'checkout.stripe.com')
   }
-  return retry()
+  return retry(locale)
 }
 
 function verifySession(c:Config,o:Order,s:Stripe.Checkout.Session) {
@@ -140,35 +146,36 @@ function verifySession(c:Config,o:Order,s:Stripe.Checkout.Session) {
 }
 export async function billingRoute(req:Request,env:Env,path:string,body:Record<string,unknown>) {
   const url=new URL(req.url)
+  const locale=resolveLocale(req,'zh',body.locale)
   const c=setup(env,url)
   const user=await currentUser(req,env)
   if(path==='/api/account' && req.method==='GET')return state(env,c,user)
-  if(req.method!=='POST')return fail('不支持这种操作。',405)
-  if(req.headers.get('Origin')!==url.origin)return fail('请在本站操作。',403)
-  if(!user)return fail('请先登录。',401)
-  if(!c)return fail('暂未开放付款。',503)
+  if(req.method!=='POST')return failLocale(locale,'不支持这种操作。','Method not allowed.',405)
+  if(req.headers.get('Origin')!==url.origin)return failLocale(locale,'请在本站操作。','Please submit from this site.',403)
+  if(!user)return failLocale(locale,'请先登录。','Please sign in first.',401)
+  if(!c)return failLocale(locale,'暂未开放付款。','Billing is not currently enabled.',503)
   if(path==='/api/billing/checkout') {
-    if(body.consent!==true || (body.plan!=='team' && body.plan!=='studio'))return fail('请选择套餐，并确认按月自动续订。')
+    if(body.consent!==true || (body.plan!=='team' && body.plan!=='studio'))return failLocale(locale,'请选择套餐，并确认按月自动续订。','Select a plan and confirm monthly automatic renewal.')
     if(c.links) {
       const link=await startLink(env.DB,c,user.id,body.plan,url.origin)
-      return link?hosted(link,'buy.stripe.com'):retry()
+      return link?hosted(link,'buy.stripe.com'):retry(locale)
     }
     const stripe=client(c)
     if(env.STRIPE_WEBHOOK_CONFIG && !env.STRIPE_CONFIG) {
       const merchant=await stripe.accounts.retrieveCurrent()
       check(merchant.id===c.account && merchant.charges_enabled && merchant.payouts_enabled)
     }
-    return checkout(env.DB,c,stripe,user.id,body.plan,url.origin)
+    return checkout(env.DB,c,stripe,user.id,body.plan,url.origin,locale)
   }
   if(path==='/api/billing/portal') {
     const o=await order(env.DB,c,user.id)
     if(c.links && o?.subscription)return hosted(c.links.portal,'billing.stripe.com')
-    if(!o?.customer||!o.subscription)return fail('没有可管理的订阅。',404)
+    if(!o?.customer||!o.subscription)return failLocale(locale,'没有可管理的订阅。','No active subscription to manage.',404)
     const stripe=client(c)
     const portal=await stripe.billingPortal.sessions.create({customer:o.customer,configuration:c.portal,return_url:url.origin+'/#plans/return'})
     return hosted(portal.url,'billing.stripe.com')
   }
-  return fail('找不到该接口。',404)
+  return failLocale(locale,'找不到该接口。','Endpoint not found.',404)
 }
 
 type Update={status:string,subscription?:string,until?:number,end?:boolean}
@@ -293,7 +300,7 @@ export async function webhook(req:Request,env:Env) {
   } catch {return fail('无法验证签名。')}
   if(event.livemode!==(c.mode==='live') || (event.account && event.account!==c.account))return fail('收款环境不匹配。')
   if(c.links) {
-    if(events.includes(event.type))await linkEvent(env.DB,c,event)
+    if(events.includes(event.type))await linkEvent(env.DB,c,event,!!env.RECEIPTS)
   } else if(!c.key) {
     // During initial provisioning there are no orders. Never acknowledge a
     // delivery for an existing integration while its runtime key is missing.

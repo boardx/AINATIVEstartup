@@ -5,7 +5,11 @@ const base=process.argv[2]||'http://127.0.0.1:8794'
 const take=process.argv.includes('--pictures')
 const browser=await chromium.launch({channel:'chrome',headless:true})
 const errors=[]
-const page=await browser.newPage({locale:'zh-CN',viewport:{width:1440,height:960}})
+const page=await browser.newPage({locale:'zh-CN',viewport:{width:1440,height:960},serviceWorkers:'block',extraHTTPHeaders:{'X-GS-Verification':'public-check'}})
+if(base==='https://global-startup.org')await page.route('**/*',route=>{
+  const req=route.request()
+  return new URL(req.url()).origin===base&&req.method()==='GET'?route.continue():route.abort()
+})
 page.setDefaultTimeout(10000)
 page.on('pageerror',e=>errors.push(e.message))
 page.on('response',r=>{if(r.status()>=400&&r.url().startsWith(base+'/venturescope/'))errors.push(r.status()+' '+r.url())})

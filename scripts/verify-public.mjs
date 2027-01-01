@@ -1,5 +1,5 @@
 // Production checks stop before account creation, checkout or signed webhooks.
-// A QA visit and preview per topic are counted in aggregate traffic only.
+// Synthetic visits are omitted from acquisition metrics. No authorization depends on this header.
 import assert from 'node:assert/strict'
 import { chromium } from 'playwright'
 import { cases,caseEvidence } from '../src/acquisition.ts'
@@ -7,7 +7,7 @@ import { writeFileSync, mkdirSync } from 'node:fs'
 const base='https://global-startup.org', api=base+'/venturescope/api/'
 const result={checked:new Date().toISOString(),host:base,kind:'Public QA, no customer or purchase',cases:[]}
 async function get(url){
-  const r=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(30000)})
+  const r=await fetch(url,{headers:{'X-GS-Verification':'public-check'},redirect:'error',signal:AbortSignal.timeout(30000)})
   assert(r.ok,url+' returned '+r.status)
   return r
 }
@@ -22,7 +22,7 @@ assert(feed.includes('<rss ') && feed.includes('</rss>'))
 result.releases=(feed.match(/<item>/g)||[]).length
 const browser=await chromium.launch({channel:'chrome',headless:true})
 try{
-  const page=await browser.newPage({locale:'zh-CN',serviceWorkers:'block'})
+  const page=await browser.newPage({locale:'zh-CN',serviceWorkers:'block',extraHTTPHeaders:{'X-GS-Verification':'public-check'}})
   page.setDefaultTimeout(20000)
   const errors=[]
   page.on('pageerror',e=>errors.push(e.message))

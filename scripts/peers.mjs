@@ -144,6 +144,11 @@ export function peerIndex(records,memberships,events){
     if(c.origin==='curated'&&!ended.has(host)&&(!groups[host]||groups[host].some(m=>m.aiBasis==='product'))){
       for(const t of sharedTasks(c.sector,c.summary))if(!tooBroad.has(t))topics.add(t)
       for(const [t,re] of Object.entries(tasks))if(re.test(c.summary))topics.add(t)
+      // Distribution rights and language of instruction do not imply creation
+      // or language tutoring. A dental receptionist does not perform treatment.
+      if(/音乐版权|作品登记|未领取的版税/.test(c.summary)&&!/作曲|音乐生成|生成音乐/.test(c.summary))topics.delete('音乐制作')
+      if(/多语言学习/.test(c.summary)&&!/口语|外语|英语|学语言/.test(c.summary))topics.delete('语言学习')
+      if(/牙科诊所/.test(c.summary)&&topics.has('患者沟通')&&topics.has('电话或前台接待')&&!/治疗|诊断|影像/.test(c.summary))topics.delete('牙科诊疗')
     }
     for(const t of topics){
       if(!byTask.has(t))byTask.set(t,[])

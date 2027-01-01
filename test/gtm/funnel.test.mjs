@@ -1,0 +1,102 @@
+import {test} from 'node:test'
+import assert from 'node:assert/strict'
+import {steps,probes} from '../../public/gtm/funnel.js'
+
+function pair(id){
+  const f=steps.find(step=>step.id===id).apply
+  const p=probes.find(item=>item.id===id)
+  return [f(p.a),f(p.b),f]
+}
+const main={trials:100,activated:70,paid:7}
+test('61 同批数量须合法，缺失和零家分开处理',()=>{
+  const [a,b,f]=pair(61)
+  assert.equal(a.status,'risk')
+  assert.match(b.detail,/7%/)
+  assert.match(b.action,/批次编号、试用结束日、首次任务定义和付款截止日/)
+  assert.equal(f({trials:10,activated:null,paid:3}).metric,'待补 1 项')
+  assert.equal(f({trials:0,activated:0,paid:0}).metric,'暂无分母')
+  assert.equal(f({...main,paid:-1}).metric,'检查数量')
+  assert.equal(f({...main,activated:null,paid:101}).metric,'批次冲突')
+})
+test('62 首次任务按试用基数核算，全部激活时不再建议改引导',()=>{
+  const [a,b]=pair(62)
+  assert.equal(a.metric,'100% 激活')
+  assert.match(a.action,/保持引导/)
+  assert.equal(b.metric,'15% 激活')
+  assert.match(b.detail,/85 家没有完成/)
+  assert.match(b.detail,/具体退出步骤未知/)
+  assert.match(b.action,/准备输入、执行、看到结果/)
+})
+test('63 购买率以首次完成为分母，未完成时不展示零购买率',()=>{
+  const [a,b,f]=pair(63)
+  assert.equal(a.metric,'暂无完成者')
+  assert.equal(b.metric,'10% 完成后实付')
+  assert.match(b.detail,/63 家完成任务后没有付款/)
+  assert.match(b.action,/审批受阻.*未知.*合计应为 63 家/)
+  assert.equal(f({...main,paid:70}).status,'ok')
+})
+test('64 同为 7% 实付，按两处绝对流失选择不同先后顺序',()=>{
+  const [a,b,f]=pair(64)
+  assert.equal(a.metric,'先看首次任务')
+  assert.equal(b.metric,'先看购买路径')
+  assert.match(b.action,/假设每单贡献和改动成本相同.*63\/30 倍/)
+  assert.doesNotMatch(f({...main,activated:100}).action,/\/0/)
+  assert.equal(f({trials:13,activated:10,paid:7}).metric,'两段同量')
+  assert.equal(f({trials:7,activated:7,paid:7}).metric,'本批无流失')
+})
+test('65 分开独立活动量，跨期报价和缺失不推算转化率',()=>{
+  const [a,b,f]=pair(65)
+  assert.equal(a.metric,'待核报价')
+  assert.equal(b.metric,'核对来源')
+  assert.doesNotMatch(b.detail,/%/)
+  assert.match(f({qualified:0}).detail,/请求 未知，合格咨询 0，/)
+  assert.match(f({visits:404,qualified:9,quotes:6,windowDays:7}).detail,/拟查 7 天.*来源表、起止日和去重口径/)
+})
+test('66 一家试用全部购买仍有宽区间，大样本可收窄且不承诺因果',()=>{
+  const [a,b,f]=pair(66)
+  assert.equal(a.status,'risk')
+  assert.match(a.detail,/20.7% 至 100%/)
+  assert.equal(b.status,'info')
+  assert.match(b.detail,/8.3% 至 12%/)
+  assert.match(f({...main,paid:0}).detail,/0% 至 3.7%/)
+  assert.match(f(main).action,/n=100，r=7\/100，z=1.96/)
+  assert.match(f(main).detail,/3.4% 至 13.7%/)
+})
+test('67 付款家数增而占比降给出反向提示，上期无分母时不比较',()=>{
+  const [a,b,f]=pair(67)
+  assert.equal(a.metric,'缺上期')
+  assert.match(b.detail,/周环比.*下降 9.7 个百分点/)
+  assert.match(b.detail,/5\/30.*7\/100/)
+  assert.equal(b.metric,'实付 +2 家')
+  assert.equal(b.status,'risk')
+  assert.equal(f({...main,windowDays:7,previous:{trials:0,activated:0,paid:0}}).metric,'暂无分母')
+})
+test('68 等量总实付可以掩盖两个环节的相反变化',()=>{
+  const [a,b,f]=pair(68)
+  assert.equal(a.metric,'两段相互抵消')
+  assert.match(a.detail,/上升 15.6 个百分点.*下降 15.6 个百分点/)
+  assert.match(a.action,/15\/100、7\/15.*70\/100、7\/70.+另一项两期均值/)
+  assert.equal(b.metric,'购买变化较大')
+  assert.match(b.detail,/持平.*上升 3 个百分点/)
+  assert.equal(f({...main,windowDays:30,previous:{...main,activated:0,paid:0}}).metric,'缺阶段分母')
+})
+test('69 按试用、激活两道容量约束测算目标',()=>{
+  const [a,b,f]=pair(69)
+  assert.equal(a.metric,'基数不足')
+  assert.match(a.detail,/少 20 家/)
+  assert.match(b.detail,/20% 的完成者付款/)
+  assert.match(f({...main,target:10}).action,/7\/100.*143 家/)
+  assert.match(f({...main,target:10,paid:0}).action,/无法.*外推/)
+  assert.equal(f({...main,target:71}).metric,'需更多完成者')
+  assert.equal(f({...main,target:7}).status,'ok')
+})
+test('70 给不同断点各自的单项实验和暂停条件',()=>{
+  const [a,b,f]=pair(70)
+  assert.match(a.detail,/14 天/)
+  assert.match(a.action,/可编辑样例.+全部结束试用.+首次完成率下降时暂停/)
+  assert.match(b.action,/采购摘要.+交付异常时暂停/)
+  assert.match(a.detail,/先约定最小有意义的提升/)
+  assert.match(b.detail,/7\/100 升到 10\/100.*双侧 5%、检出力 80%.*1356 家/)
+  assert.match(f({...main,target:99}).detail,/近似不稳/)
+  assert.equal(f({trials:7,activated:7,paid:7}).metric,'复用实验')
+})

@@ -1,4 +1,5 @@
 import type { Company, Sector } from './types.ts'
+import {audienceIdea,audienceTask,audiencePeer,comparison} from './audience.ts'
 
 type Theme = readonly [label: string, pattern: RegExp]
 type Domain = {
@@ -9,6 +10,7 @@ type Domain = {
   requireTask?: boolean
 }
 
+const discovery:Theme=[audienceTask,audiencePeer]
 const domains: Record<Sector, Domain> = {
   support: {
     label: '客户服务', general: /客服|售后|在线答疑|客户(?:服务|支持|咨询|体验)|工单|\b(?:customer (?:support|service|care|experience)|help ?desk|support agents?|support tickets?)\b/i,
@@ -70,7 +72,7 @@ const domains: Record<Sector, Domain> = {
       ['公司与投融资情报', /可比公司|公司(?:数据|信息|情报|研究|追踪)|企业(?:数据[库集]|情报|名录)|(?:创业公司|初创公司|创业项目|创业企业|初创企业|初创团队|投资机构|startup)(?:的|\s)*(?:库|数据库|追踪|跟踪|发现|筛选|搜索)|(?:追踪|跟踪|发现|筛选|搜索|搜集|收集).{0,10}(?:创业公司|初创公司|创业项目|创业企业|初创企业|创新企业)|创投|投融资|融资(?:情况|信息|数据|追踪|动态)|追踪融资|跟踪融资|竞品(?:监控|数据|情报|追踪)|\b(?:(?:startups?|compan(?:y|ies)|funding|investment|competitive|venture) (?:data(?:base)?|intelligence|tracking|discovery|research)|track(?:ing)? (?:startups|funding)|deal sourcing|venture capital)\b/i],
       ['融资跟踪', /公司融资|融资(?:情况|信息|数据|追踪|动态)|(?:追踪|跟踪)融资|\b(?:funding (?:tracking|data)|track(?:ing)? funding)\b/i],
       ['融资与投资人匹配', /融资材料|匹配投资人|匹配投资机构|寻找投资人|投资人匹配|投资机构匹配|\binvestor matching\b/i],
-      ['竞品监测', /调研公司|跟踪竞品|筛选竞品|竞品(?:动态|监控|追踪|情报)|(?:给|帮助|为).{0,8}(?:创业者|创始人|创业团队).{0,8}分析竞品|\b(?:identify|track|discover) competitors\b|\bstartup competitor analysis\b|\bcompetit(?:or tracking|ive intelligence)\b/i],
+      ['竞品监测', /调研公司|跟踪竞品|筛选竞品|竞品(?:动态|监控|监测|追踪|情报)|(?:给|帮助?|为).{0,8}(?:创业者|创始人|创业团队).{0,8}分析竞品|\b(?:identify|track|discover) competitors\b|\bstartup competitor analysis\b|\bcompetit(?:or tracking|or monitoring|ive intelligence)\b/i],
       ['企业知识检索', /知识库|企业(?:内部)?(?:搜索|信息检索|知识)|内部(?:资料|搜索)|组织知识|\b(?:enterprise (?:ai )?search|knowledge (?:base|management)|rag)\b/i],
       ['网页搜索', /网络信息|网页搜索|联网搜索|互联网搜索|\b(?:web search|search engine)\b/i],
       ['学术检索', /论文|学术|科研|\b(?:academic search|scientific literature|literature review|research papers?)\b/i],
@@ -157,6 +159,7 @@ function subjectFor(query: string, companies: Company[], focus?: string) {
 }
 
 function activeThemes(domain: Domain, text: string) {
+  if(domain===domains.research&&audienceIdea(text))return [discovery]
   // Documentation consumed by coding assistants is not necessarily an assistant itself.
   const topics = domain.themes.filter(([, re]) => re.test(text))
   return topics.some(([topic]) => topic === '开发文档')
@@ -165,11 +168,13 @@ function activeThemes(domain: Domain, text: string) {
 }
 
 function classify(text: string, target?: Company) {
+  if(!target&&audienceIdea(text))return {sector:'research' as const,domain:domains.research,tasks:[discovery]}
   let sector: Sector = target?.sector ?? 'other'
   let best = 0
   if (sector === 'other') {
     for (const [key, d] of Object.entries(domains)) {
-      const broad = d.general?.test(text)
+      // A founder's route to market does not define the workflow being built.
+      const broad = d.general?.test(key==='sales'?text.replace(/(?:销售|营销)渠道|\b(?:sales|marketing) channels?\b/gi,''):text)
       const labels = activeThemes(d, text).map(([label]) => label)
       let score = (broad ? 3 : 0) + labels.length * 2
       // A vertical modifier (e.g. ecommerce) alone is not evidence of a support workflow.
@@ -229,9 +234,16 @@ export function advise(query: string, companies: Company[], focus?: string): Ana
       if (hasCursor && /^Anysphere(,|$)/i.test(company.name)) continue
       if (target?.name.startsWith('Anysphere') && company.slug === 'cursor') continue
       const same = company.sector === sector
-      const candidate = company.origin === 'wikidata' || company.slug.startsWith('wd-')
+      const candidate = company.origin === 'directory' || company.origin === 'wikidata' || company.slug.startsWith('wd-')
       // Semantic topics appended by discovery can be too broad (e.g. industry labels).
-      const activity = candidate ? company.summary.split(' · ')[0] : company.summary
+      const activity = candidate && company.origin !== 'directory' ? company.summary.split(' · ')[0] : company.summary
+      if(tasks[0]===discovery){
+        if(same&&company.origin==='curated'&&!company.inactiveListing&&!company.currentListing&&discovery[1].test(activity)){
+          const score=/潜在买家|受访者/.test(activity)?8:/视频访谈/.test(activity)?7:/使用记录/.test(activity)?6:5
+          ranked.push({company,kind:'adjacent',score,reason:comparison(activity)})
+        }
+        continue
+      }
       if (!same && !tasks.length) continue
       if(sector==='support' && tasks.some(([key])=>key==='电商服务') && /电动车|充电网络|航班|酒店|医疗|诊所/.test(activity) && !/电商/.test(activity))continue
       const broad = domain.general?.test(activity) ?? false
@@ -261,7 +273,7 @@ export function advise(query: string, companies: Company[], focus?: string): Ana
             : '同属' + domain.label + '，资料未明确覆盖' + tasks[0][0] + '。'
       ranked.push({
         company,
-        kind: direct ? 'direct' : 'adjacent',
+        kind: direct && company.origin !== 'directory' ? 'direct' : 'adjacent',
         reason: candidate ? reason + ' 开放数据线索，待核实。' : reason,
         score: Number(same) * 5 + Number(direct) * 3 + shared.length * 5 + Number(broad) - Number(candidate) * 5 + contextual.length * 5,
       })
@@ -284,7 +296,7 @@ export function advise(query: string, companies: Company[], focus?: string): Ana
   for (const { company, reason, kind } of ranked.sort((a, b) =>
     Number(b.kind === 'direct') - Number(a.kind === 'direct') ||
     b.score - a.score || a.company.slug.localeCompare(b.company.slug))) {
-    if (kind === 'adjacent' && ++adjacentCount > 3) continue
+    if (kind === 'adjacent' && ++adjacentCount > (tasks[0]===discovery?6:3)) continue
     matches.push({ company, reason, kind })
     if (matches.length === 6) break
   }
@@ -382,6 +394,7 @@ const companyIntelligence: Playbook = [
 ]
 
 const taskPlans: Record<string, Playbook> = {
+  [audienceTask]:['先帮助团队从两个候选人群中选出优先访谈的一组。','从授权材料提取触发事件、替代成本和反例，区分模拟预测与真实行为。','记录创始人原排序，独立推荐访谈对象，比较实际启动试点的比例。','若推荐没有改善访谈结果，先缩小行业和决策场景。'],
   公司与投融资情报: companyIntelligence,
   竞品监测: companyIntelligence,
   代码审查: [
@@ -426,7 +439,7 @@ function plan(sector: Sector, tasks: Theme[], matches: Match[]): Strategy {
   const template = tasks.map(([label]) => taskPlans[label]).find(Boolean) ?? playbooks[sector]
   const [position, workflow, experiment, pivot] = template
   const peer = matches.find(({ kind, company }) =>
-    kind === 'direct' && company.origin !== 'wikidata' && !company.slug.startsWith('wd-'))
+    kind === 'direct' && company.origin !== 'wikidata' && company.origin !== 'directory' && !company.slug.startsWith('wd-'))
   const intro = peer ? '可先与 ' + peer.company.name + ' 做同任务对照。'
     : matches.length ? '先核实候选产品能否完成同一任务。'
     : sector !== 'other' ? '库内缺少可靠对照，建议先验证需求。' : ''

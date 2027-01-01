@@ -3,7 +3,7 @@ import {readFileSync,readdirSync,writeFileSync,mkdirSync,renameSync} from 'node:
 import assert from 'node:assert/strict'
 mkdirSync('exports',{recursive:true})
 // Rebuild solely from the public editorial files. Never copy operational D1 data.
-const tmp='.local/snapshot-'+process.pid+'.sqlite'
+const tmp='.local/snapshot-'+crypto.randomUUID()+'.sqlite'
 const db=new DatabaseSync(tmp)
 for(const migration of readdirSync('migrations').filter(s=>s.endsWith('.sql')).sort())
   db.exec(readFileSync('migrations/'+migration,'utf8'))
@@ -12,7 +12,15 @@ db.exec('BEGIN;'+seed+'COMMIT;')
 db.exec('BEGIN;'+seed+'COMMIT;')
 assert.deepEqual(db.prepare('PRAGMA foreign_key_check').all(),[])
 assert.equal(db.prepare('PRAGMA integrity_check').get().integrity_check,'ok')
-for(const t of ['demand_history','demand_signals','demand_checks','recovery_probes','agent_briefs','source_news','source_status','operating_runs','acquisition_daily','interests','daily','syncs','link_sessions','link_subscriptions','link_invoices',
+// Migration 0020 seeds one disabled switch even in an empty, offline database.
+// Never export notification controls, addresses, provider state or sync leases.
+assert.deepEqual(db.prepare('SELECT * FROM receipt_controls').all().map(r=>({...r})),[{singleton:1,enabled:0}])
+for(const t of ['receipt_outbox','receipt_contacts','enrich_primary','enrich_blocks','enrich_history','enrich_state']){
+  assert.equal(db.prepare('SELECT COUNT(*) AS n FROM '+t).get().n,0,t)
+  db.exec('DROP TABLE '+t)
+}
+db.exec('DROP TABLE receipt_controls')
+for(const t of ['staff_reviews','directory_meta','directory_profiles','demand_history','demand_signals','demand_checks','recovery_probes','brief_rechecks','agent_briefs','source_news','source_status','operating_runs','acquisition_daily','interests','daily','syncs','link_sessions','link_subscriptions','link_invoices',
                 'link_refs','link_holds','link_payments','link_exceptions','billing_events','billing_orders','billing_customers',
                 'agent_usage','account_sessions','auth_challenges','account_passkeys','accounts']) {
   assert.equal(db.prepare('SELECT COUNT(*) AS n FROM '+t).get().n,0)
@@ -57,7 +65,7 @@ CASE aiBasis WHEN 'product' THEN '产品资料' ELSE '仅项目背景' END AS AI
 backer 部分投资背景,funding 单轮美元,round 轮次,announced 公告日期,fundingUrl 融资来源,m.checked 入选资料核对日期,
 news 经营动态,newsDate 动态日期,newsSource 动态来源, ${profileCols}
 FROM memberships m JOIN profiles c USING(domain)`
-for(const [name,where] of [['cohorts-2024-2026',''],['yc-a16z'," WHERE program='Y Combinator (YC)' OR program LIKE 'a16z %'"]])
+for(const [name,where] of [['cohorts-2024-2026',''],['yc-a16z-core'," WHERE program='Y Combinator (YC)' OR program LIKE 'a16z %'"]])
   exportCSV(name,cohortQuery+where+' ORDER BY year DESC,program,batch,name')
 exportCSV('companies',`SELECT name 公司,website 官网,sector 赛道,summary 业务,programs 入选经历,backer 部分投资背景,
 funding 单轮美元,round 轮次,announced 公告日期,fundingUrl 融资来源, news 经营动态,newsDate 动态日期,newsSource 动态来源,

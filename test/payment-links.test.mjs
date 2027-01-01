@@ -5,6 +5,8 @@ import { readFileSync } from 'node:fs'
 import { createHash, randomBytes, randomUUID } from 'node:crypto'
 import Stripe from 'stripe'
 import * as billing from '../src/billing.ts'
+import {flush} from '../src/receipts.ts'
+import {model} from '../src/model.ts'
 
 const host='https://global-startup.org'
 const api=host+'/venturescope/api/'
@@ -123,7 +125,7 @@ async function fixture(t,plan='team'){
       assert.equal((await state()).active,index===2,'after '+order.slice(0,index+1).join(', '))
     }
   }
-  return {db,state,analyze,send,emit,activate,checkout,end,links,invoice,item}
+  return {db,env,reference,state,analyze,send,emit,activate,checkout,end,links,invoice,item}
 }
 
 for(const sequence of [
@@ -315,4 +317,98 @@ test('async payment failure remains blocked when an earlier completion is replay
   await emit('invoice')
   assert.equal((await state()).active,false)
   assert.equal((await analyze()).status,402)
+})
+
+async function noticesFixture(t){
+  const f=await fixture(t)
+  const {db,env,reference}=f
+  db.exec(readFileSync(new URL('../migrations/0009_operations.sql',import.meta.url),'utf8'))
+  db.exec("ALTER TABLE agent_briefs ADD COLUMN locale TEXT NOT NULL DEFAULT 'zh'")
+  db.exec(readFileSync(new URL('../migrations/0020_receipts.sql',import.meta.url),'utf8'))
+  const sent=[]
+  env.RECEIPTS={notify:async r=>{sent.push(r);return 'accepted'}}
+  const deliver=()=>flush(env,billing.priceBook(env))
+  const active=()=>db.exec('UPDATE receipt_controls SET enabled=1')
+  const complete=(email='customer@company.example',patch={})=>f.emit('session',{patch:{customer_details:{email},...patch}})
+  const add=(same=true)=>db.prepare(`INSERT INTO agent_briefs(id,scope,account_id,order_id,question,role,buyer,days,volume,
+      source,qualified,plan,usd,status,delivered,report)
+    SELECT ?,scope,(SELECT id FROM accounts WHERE username=?),id,'Secret Research','lead','buyer',30,5,'test',1,'team',199,
+    'delivered',unixepoch(),? FROM billing_orders WHERE id=?`).run(randomUUID(),same?'owner':'another',
+      JSON.stringify({engine:model,strategy:{},matches:[1,2,3]}),reference)
+  return {...f,active,complete,deliver,sent,add}
+}
+
+test('notices require signed paid grant, a matching deliverable, and a separate enabled switch',async t=>{
+  const f=await noticesFixture(t)
+  await f.complete()
+  await f.emit('subscription')
+  await f.deliver()
+  await f.emit('invoice')
+  await f.deliver()
+  assert.equal(f.sent.length,0)
+  f.active()
+  await Promise.all([f.deliver(),f.deliver()])
+  assert.deepEqual(f.sent,[{kind:'payment',locale:'zh',plan:'team',to:'customer@company.example',mode:'live'}])
+  await f.emit('invoice')
+  await f.emit('settled',{patch:{customer_details:{email:'attacker@example.org'}}})
+  f.add(false)
+  await f.deliver()
+  assert.equal(f.sent.length,1)
+  f.add()
+  await Promise.all([f.deliver(),f.deliver()])
+  assert.deepEqual(f.sent[1],{...f.sent[0],kind:'report'})
+  assert.equal(f.sent.length,2)
+  await f.emit('refund')
+  f.add()
+  await f.deliver()
+  assert.equal(f.sent.length,2)
+})
+test('signed invoice before checkout is safe, renewal sends once and never repeats an old report',async t=>{
+  const f=await noticesFixture(t)
+  f.active()
+  await f.emit('invoice')
+  await f.emit('subscription')
+  await f.deliver()
+  assert.equal(f.sent.length,0)
+  await f.complete()
+  f.add()
+  await f.deliver()
+  await f.emit('subscription',{id:'newsub',delay:4,patch:{latest_invoice:'in_renew'}})
+  await f.emit('invoice',{id:'renew',delay:5,patch:{id:'in_renew'}})
+  await f.deliver()
+  await f.deliver()
+  assert.deepEqual(f.sent.map(x=>x.kind),['payment','report','payment'])
+})
+test('unrelated, unsigned, and missing destinations do not persist or route notifications',async t=>{
+  const f=await noticesFixture(t)
+  f.active()
+  await f.complete('test@example.com',{payment_link:'plink_no'})
+  await f.emit('session',{secret:'bad',patch:{customer_details:{email:'other@example.com'}}})
+  await f.complete('one@site.com,other@site.com')
+  await f.activate()
+  await f.deliver()
+  assert.equal(f.db.prepare('SELECT COUNT(*) AS n FROM receipt_contacts').get().n,0)
+  assert.equal(f.sent.length,0)
+})
+test('explicit rate limits retry, deleted reports cannot send, ambiguous sends never repeat',async t=>{
+  const f=await noticesFixture(t)
+  f.active()
+  await f.complete()
+  await f.emit('subscription')
+  await f.emit('invoice')
+  let n=0
+  f.env.RECEIPTS.notify=async()=>++n===1?'limited':'uncertain'
+  await f.deliver()
+  await f.deliver()
+  assert.equal(n,1)
+  f.db.exec('UPDATE receipt_outbox SET due=0')
+  await f.deliver()
+  await f.deliver()
+  assert.equal(n,2)
+  f.add()
+  f.env.RECEIPTS.notify=async()=>{n++;return 'limited'}
+  await f.deliver()
+  f.db.exec('DELETE FROM agent_briefs; UPDATE receipt_outbox SET due=0')
+  await f.deliver()
+  assert.equal(n,3)
 })

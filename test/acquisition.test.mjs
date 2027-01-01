@@ -28,9 +28,33 @@ test('research index and sitemap expose all public case pages and updates', asyn
   assert.match(map.headers.get('content-type'), /^application\/xml/)
   const xml = await map.text()
   const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1])
-  const links = [base, ...slugs.map(s => base + s), '/venturescope/updates']
-  for (const link of links) assert.ok(index.includes(`href="${link}"`))
+  const hubs = ['open-source-vs-paid-data/','ai-coding-tools/','legal-ai-tools/','customer-support-ai/','voice-clinical-ai/','ai-search-infra/']
+  const links = [base, ...slugs.map(s => base + s), '/venturescope/updates',base+'code-review-evaluation/',base+'startup-data-evaluation/',base+'founder-refunds/',base+'founder-code-review/',base+'launch/','/venturescope/pilot','/venturescope/match','/venturescope/buyer',base+'competitor-pricing/',base+'first-users/',base+'trial-to-paid/',base+'no-card-trial/',base+'no-card-trial/zh/',base+'yc-a16z-2027-benchmarks/',base+'ai-procurement-roi/',base+'vc-diligence-workflow/',...hubs.map(h=>base+h)]
+  for (const link of links) assert.ok(index.includes(`href="${link}"`), `index missing ${link}`)
   assert.deepEqual(urls, links.map(link => site + link))
+  for (const g of ['yc-a16z-2027-benchmarks/','ai-procurement-roi/','vc-diligence-workflow/',...hubs]) {
+    const zhHtml = await page(g)
+    assert.match(zhHtml, /download="Global-Startup-.*\.csv"/)
+    assert.match(zhHtml, /property="og:image" content="https:\/\/global-startup\.org\/venturescope\/og\/[a-z0-9-]+\.svg"/)
+    const enRes = acquisition('/research/' + g, true)
+    assert.equal(enRes.status, 200)
+    const enHtml = await enRes.text()
+    assert.ok(enHtml.includes('lang="en"'))
+    assert.doesNotMatch(enHtml, /<script|<iframe|<style|<form/i)
+  }
+  const enIndex = await acquisition('/research/', true).text()
+  assert.ok(enIndex.includes('lang="en"') && enIndex.includes('href="/venturescope/buyer"'))
+  for (const s of [...slugs, 'launch/']) {
+    const enCase = await acquisition('/research/' + s, true).text()
+    assert.ok(enCase.includes('lang="en"') && enCase.includes('/venturescope/buyer#'), s)
+    assert.doesNotMatch(enCase, /<script|<iframe|<style|<form/i)
+  }
+  const benchJson = await acquisition('/research/benchmarks.json').json()
+  assert.equal(benchJson.coverage.primaryEnrichedYcA16z, 1480)
+  assert.equal(benchJson.flagshipBenchmarks.length, 6)
+  const guide=await acquisition('/research/launch/').text()
+  for(const slug of slugs)assert(guide.includes('href="/#briefs/launch-'+slug+'"'))
+  for(const example of caseEvidence.coding)assert(guide.includes(example.source))
   const css = acquisition('/research/theme.css')
   assert.match(css.headers.get('content-type'), /^text\/css/)
   assert.match(await css.text(), /@media\(max-width:/)

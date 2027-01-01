@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI competitor pricing comparison calculator | Global Startup</title>
+<meta name="description" content="Compare three AI software plans at the same monthly volume. Check overage fees, cost per task and how the result changes as usage grows.">
+<link rel="canonical" href="https://global-startup.org/venturescope/research/competitor-pricing/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://global-startup.org/venturescope/research/competitor-pricing/">
+<meta property="og:title" content="AI competitor pricing comparison calculator | Global Startup">
+<meta property="og:description" content="Compare three AI software plans at the same monthly volume, including overage fees and cost per task.">
+<meta property="og:image" content="https://global-startup.org/venturescope/og/buyer.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/venturescope/buyer.css"><link rel="stylesheet" href="/venturescope/pricing-comparison.css">
+<link rel="icon" href="/venturescope/logo.svg"><script type="module" src="/venturescope/pricing-comparison.js"></script>
+</head><body>
+<header><div><a class="brand" href="/venturescope/buyer"><img src="/venturescope/logo.svg" alt="">Global Startup</a><a href="/venturescope/buyer#market/guide">Find research tools →</a></div></header>
+<main>
+<section class="hero"><div class="eyebrow">Free calculator · AI product research</div>
+<h1>Which plan costs less as usage grows?</h1>
+<p>Compare three AI software plans at the same monthly volume. Replace the fictional prices with US dollar quotes for the same task and billing period. Your inputs stay on this page.</p>
+<p class="jump"><a href="#example">See why the cheapest plan changes at 4,500 tasks ↓</a></p></section>
+<noscript><p>Enable JavaScript to edit plans, or follow the worked example below to compare quotes by hand.</p></noscript>
+<section class="card" id="volume"><label for="units">Tasks per month</label><input type="number" id="units" value="3000" min="1" max="10000000" required>
+<div id="summary" aria-live="polite"></div></section>
+<div id="plans"></div>
+<section class="card example" id="example" aria-labelledby="example-title">
+<div><div class="eyebrow">Worked example · Fictional prices</div>
+<h2 id="example-title">What happens when usage doubles?</h2>
+<p>At 3,000 tasks, Plan B costs $75 less than Plan C. At 6,000, Plan C saves $75. They tie at 4,500 tasks.</p>
+<p>Add the base fee to the number of tasks above the allowance multiplied by the overage rate. For Plan B at 6,000 tasks, $149 + (6,000 − 2,500) × $0.05 = $324.</p></div>
+<div><table>
+<caption>Monthly cost in USD · Original example</caption>
+<thead><tr><th scope="col">Tasks</th><th scope="col">Plan A</th><th scope="col">Plan B</th><th scope="col">Plan C</th></tr></thead>
+<tbody>
+<tr><th scope="row">3,000</th><td>$274</td><td><strong>$174</strong></td><td>$249</td></tr>
+<tr><th scope="row">4,500</th><td>$409</td><td><strong>$249</strong></td><td><strong>$249</strong></td></tr>
+<tr><th scope="row">6,000</th><td>$544</td><td>$324</td><td><strong>$249</strong></td></tr>
+</tbody></table>
+<small>Plan A includes 500 tasks for $49, then $0.09 each. Plan B includes 2,500 for $149, then $0.05 each. Plan C includes 10,000 for $249, then $0.02 each.</small>
+<small>This table stays fixed when you edit the calculator.</small></div>
+</section>
+<section class="split"><div class="card"><h2>Check your vendor quotes</h2><p>Open each vendor’s pricing page. Record its URL and the date you checked. Verify minimum seats, annual commitments and whether failed tasks count.</p><p>The calculation assumes a flat fee plus one overage rate. It excludes taxes, discounts and tiered rates.</p>
+<button id="print" class="quiet">Print or save as PDF</button></div>
+<div class="card"><h2>Still choosing which vendors to compare?</h2>
+<p>The free preview compares three competitor research tools and their sources. Describe your buyer and workflow to plan a shortlist. You check vendor prices yourself.</p>
+<a class="next" href="/venturescope/buyer#market/guide">Preview three research tools for free →</a>
+<small>The next quote is for Global Startup’s optional AI decision brief subscription. Team costs US$199 per month for one account with 24 analysis attempts per day, including retries. Resets at 00:00 UTC. Renews monthly until cancelled.</small></div></section>
+<p class="related"><a href="/venturescope/research/no-card-trial/">Running a free trial without a credit card? Check what leads to payment →</a></p>
+<footer><a href="mailto:hello@global-startup.org">hello@global-startup.org</a> · <a href="mailto:support@global-startup.org">support@global-startup.org</a></footer>
+</main></body></html>

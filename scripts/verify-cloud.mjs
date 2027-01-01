@@ -23,7 +23,7 @@ async function check(){
     .every(day=>full.some(d=>d.day===day))
   const fresh=ops.lastFinished && Math.abs(+observed/1000-ops.lastFinished)<900
   const recovered=ops.recoveryDrill?.matches>=3 && ops.recoveryDrill.recovered>=ops.recoveryDrill.started+180
-  const healthy=!!(ops.ok&&ops.fresh&&fresh&&ops.feeds.sources>=6&&ops.feeds.failed===0&&ops.feeds.healthy===ops.feeds.sources)
+  const healthy=!!(ops.ok&&ops.fresh&&fresh&&ops.feeds.sources>=9&&ops.feeds.failed===0&&ops.feeds.healthy===ops.feeds.sources)
   const updates=ops.feeds.items>0 && (ops.days.some(d=>d.additions>0)||ops.days.some(d=>d.syncs>0))
   const history={utc:observed.toISOString(),healthy,updates,recovered,complete,ops}
   mkdirSync('.local',{recursive:true})
@@ -38,9 +38,10 @@ async function check(){
   assert(rss.includes('https://github.com/')||rss.includes('https://pypi.org/'))
   const health=await (await get('api/health')).json()
   assert(health.ok && health.companies>1000 && health.modelBound)
+  assert(health.directory?.total>=21490 && health.directory.ycRecent>=2065 && health.directory.speedrun>=321)
   const account=await (await get('api/account')).json()
   assert(account.billing==='live'&&!account.user)
-  console.log({rss:items,catalog:health.companies,modelBound:health.modelBound,billing:account.billing})
+  console.log({rss:items,catalog:health.directory.total,core:health.companies,revision:health.directory.revision,modelBound:health.modelBound,billing:account.billing})
   return recovered && (!requireSeven||complete)
 }
 for(;;){

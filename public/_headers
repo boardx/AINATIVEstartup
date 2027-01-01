@@ -4,4 +4,4 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
-  Cache-Control: no-cache
+  Cache-Control: public, no-cache, no-transform

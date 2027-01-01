@@ -1,18 +1,18 @@
-import {caseEvidence} from './acquisition.ts'
+import {caseEvidence,caseEvidenceChecked} from './acquisition.ts'
 import type {Company} from './types.ts'
 import {advise} from './advisor.ts'
 
 // The shortlists are editorial. The model does not supply the citations.
-const reviewed:Record<string,[string,string]>={
-  Gorgias:['Shopify refunds run under separate limits for human agents and AI actions.','Ask whether the limit covers cumulative refunds across both channels.'],
-  'Minimal AI':['Its Shopify integration supports refund history, full and partial refunds, and configurable permissions.','Test what happens if a second request arrives during approval.'],
-  'Yuma AI':['The returns workflow can apply merchant policies, issue labels and refunds, and escalate exceptions.','Check the exact circumstances that trigger a handoff.'],
-  LegalOn:['Review can compare incoming contracts with an internal playbook and propose revised wording.','Test an absent clause as well as an edited one.'],
+export const reviewed:Record<string,[string,string]>={
+  Gorgias:['The Shopify AI partial refund cap applies per refund. The full order action returns the entire remaining balance.','Ask how to require approval when refunds from staff and AI together exceed the order threshold.'],
+  'Minimal AI':['With merchant permissions, the Shopify integration can read past refunds and transaction status and issue full or partial refunds.','Test what happens if a second request arrives during approval.'],
+  'Yuma AI':['The returns workflow checks product rules and deadlines, creates labels, initiates refunds or store credit and escalates exceptions.','Check the exact circumstances that trigger a handoff.'],
+  LegalOn:['Review can rank risks by severity and suggest edits based on preferred and fallback wording in a playbook.','Test an absent clause as well as an edited one.'],
   Luminance:['The negotiation workflow supports checklists, past negotiations and redlines in Word.','Ask how the team distinguishes a one-off concession from approved policy.'],
-  'General Legal':['Its team combines AI-assisted first review of service agreements with lawyer review and negotiation.','Measure outside legal fees and internal review hours separately.'],
-  'CodeAnt AI':['Repository-level review rules can be enforced through quality gates and rechecked after edits.','Verify exclusions with a pull request touching two directories.'],
-  CodeRabbit:['Review instructions can use path patterns to scope review requirements.','Test the same naming violation in a covered and an excluded folder.'],
-  Greptile:['Review settings can be scoped to repositories, paths and file types.','Check what happens when organizational and repository rules differ.'],
+  'General Legal':['A lawyer reviews the full master services agreement after an AI first pass and decides which suggested changes to keep.','Measure outside legal fees and internal review hours separately.'],
+  'CodeAnt AI':['Teams can select repositories and specify file patterns for custom review rules such as naming conventions.','Verify exclusions with a pull request touching two directories.'],
+  CodeRabbit:['Path instructions guide review comments on matching files. Separate path filters control which files are reviewed.','Test the same naming violation in a covered and an excluded folder.'],
+  Greptile:['Custom rules can match repositories and relative file paths. A leading exclamation mark excludes paths from a pattern.','Check how the reviewer handles a test file nested in a covered directory.'],
   Harmonic:['A startup discovery database for investors with tools for mapping markets and finding comparable companies.','Test whether a target buyer and workflow narrow the shortlist.'],
   Crunchbase:['Scout supports company discovery and research within the private-company database.','Check the date and source of each claimed company milestone.'],
   Dealroom:['Its startup data interface supports company and investor research and funding lookups.','Verify coverage in the regions and stages you need.'],
@@ -27,9 +27,9 @@ const topics:[string,RegExp,string[]][]=[
   ['research',/\b(start[- ]?ups?|deal sourcing|private (?:company|market)|venture capital|funding rounds?|scouting|investment screening)\b/i,['Harmonic','Crunchbase','Dealroom','Tracxn']],
   ['market',/\b(competitor\w*|competitive (?:research|intelligence|analysis)|similar companies|market (?:research|map\w*|intelligence)|landscape)\b/i,['Extruct AI','Trissino','Harmonic']]
 ]
-export function englishCandidates(question:string,pool:Company[]){
+export function englishCandidates(question:string,pool:Company[],task?:string,english=true){
   const result=advise(question,pool)
-  const topic=topics.find(([,match])=>match.test(question))
+  const topic=topics.find(([key,match])=>task===undefined?match.test(question):task===key)
   if(!topic)return {...result,matches:[]}
   const [key,,names]=topic
   const matches:typeof result.matches=[]
@@ -37,8 +37,11 @@ export function englishCandidates(question:string,pool:Company[]){
     const row=pool.find(c=>c.name===name&&c.origin==='curated')
     if(!row)continue
     const detail=caseEvidence[key]?.find(item=>item.name===name)
-    const [summary,reason]=reviewed[name]
-    const company={...row,summary,source:detail?.source??row.source,checked:detail?'2026-12-25':row.checked}
+    const [description,check]=reviewed[name]
+    const summary=english?description:detail?.summary??row.summary
+    const reason=english?check:detail?'对照同一份样本，核对哪些步骤仍需人工确认。':
+      key==='research'?'抽查同一批目标公司的覆盖率与每笔融资的原始出处。':'核对目标客户和交付流程是否相同，再判断是否构成替代。'
+    const company={...row,summary,source:detail?.source??row.source,checked:detail?caseEvidenceChecked:row.checked}
     if(!company.checked||!company.source.startsWith('https://'))continue
     matches.push({company,reason,kind:key==='market'?'adjacent':'direct'})
   }

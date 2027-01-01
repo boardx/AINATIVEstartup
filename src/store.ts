@@ -1,3 +1,4 @@
+import {historyBySlug} from './directory-history.ts'
 import type { Company } from './types.ts'
 
 export function domain(site: string) {
@@ -51,9 +52,18 @@ export async function refresh(db:D1Database, rows:Company[]) {
   return {seen:rows.length, added}
 }
 
-export async function catalog(db:D1Database): Promise<Company[]> {
-  const data = await db.prepare(`SELECT c.slug,c.name,c.website,c.summary,c.sector,c.source,c.backer,c.funding,
+async function readCatalog(db:D1Database,withDirectory:boolean) {
+  // Core IDs are stable across releases. Use the composite primary key, never
+  // a name, host or a staging revision. Keep the original editorial evidence.
+  const profile=withDirectory?`CASE WHEN d.status='Inactive' THEN json_object(
+    'status',d.status,'checked',d.checked,'source',(SELECT json_extract(l.value,'$.source')
+      FROM json_each(d.links) l WHERE CASE WHEN l.type='object' THEN json_extract(l.value,'$.kind')='yc'
+        AND json_extract(l.value,'$.source') GLOB 'https://www.ycombinator.com/companies/?*' END LIMIT 1)) END`:'NULL'
+  const join=withDirectory?`LEFT JOIN directory_profiles d ON d.id=c.slug AND d.slug=c.slug
+    AND d.version=(SELECT version FROM directory_meta WHERE id=1 AND version=json_extract(stats,'$.revision'))`:''
+  return db.prepare(`SELECT c.slug,c.name,c.website,c.summary,c.sector,c.source,c.backer,c.funding,
     c.round,c.announced,c.fundingUrl,c.origin,c.checked,
+    ${profile} AS inactiveJson,
     (SELECT json_group_array(json_object('date',e.date,'text',e.text,'url',e.url))
       FROM events e WHERE e.domain=c.domain) AS eventsJson,
     (SELECT json_group_array(json_object('kind',f.kind,'value',f.value,'date',NULLIF(f.as_of,''),
@@ -62,12 +72,25 @@ export async function catalog(db:D1Database): Promise<Company[]> {
     COALESCE((SELECT matches FROM suggested_peers p WHERE p.domain=c.domain),'[]') AS peersJson,
     (SELECT json_group_array(json_object('program',m.program,'region',m.region,'year',m.year,
       'batch',m.batch,'source',m.source,'proof',m.proof,'aiBasis',m.aiBasis))
-      FROM memberships m WHERE m.domain=c.domain) AS groupsJson FROM companies c
+      FROM memberships m WHERE m.domain=c.domain) AS groupsJson FROM companies c ${join}
     ORDER BY c.origin, c.announced DESC, c.name COLLATE NOCASE`)
-    .all<Company & {groupsJson:string,factsJson:string,peersJson:string,eventsJson:string}>()
-  return data.results.map(({groupsJson,factsJson,peersJson,eventsJson,...c})=>{
+    .all<Company & {groupsJson:string,factsJson:string,peersJson:string,eventsJson:string,inactiveJson:string|null}>()
+}
+
+export async function catalog(db:D1Database): Promise<Company[]> {
+  const data=await readCatalog(db,true).catch(error=>{
+    // The legacy public SQLite export predates the optional directory tables.
+    if(!/no such table: (?:main\.)?directory_(?:profiles|meta)\b/i.test(String(error)))throw error
+    return readCatalog(db,false)
+  })
+  const inactive=new Set(data.results.filter(c=>c.inactiveJson).map(c=>c.slug))
+  return data.results.map(({groupsJson,factsJson,peersJson,eventsJson,inactiveJson,...c})=>{
     const events:NonNullable<Company['events']>=JSON.parse(eventsJson)
+    const peers:NonNullable<Company['peers']>=inactiveJson?[]:JSON.parse(peersJson)
     events.sort((a,b)=>b.date.localeCompare(a.date))
-    return {...c,cohorts:JSON.parse(groupsJson),facts:JSON.parse(factsJson),peers:JSON.parse(peersJson),events,event:events[0]??null}
+    return {...c,...(Object.hasOwn(historyBySlug,c.slug)?{currentListing:historyBySlug[c.slug]}:{}),
+      ...(inactiveJson?{inactiveListing:JSON.parse(inactiveJson)}:{}),
+      cohorts:JSON.parse(groupsJson),facts:JSON.parse(factsJson),
+      peers:peers.filter(p=>!inactive.has(p.slug)),events,event:events[0]??null}
   })
 }

@@ -1,0 +1,83 @@
+[
+  {
+    "website": "https://parahelp.com/",
+    "kind": "funding",
+    "value": 18000000,
+    "date": "2025-09-11",
+    "source": "https://parahelp.com/blog/announcing-our-series-a-and-seed",
+    "detail": "A 轮，Alt Capital 领投",
+    "checked": "2026-12-28"
+  },
+  {
+    "website": "https://parahelp.com/",
+    "kind": "event",
+    "value": "公司同时披露由 Hidden Capital 领投的 320 万美元种子轮和由 Alt Capital 领投的 1,800 万美元 A 轮，两轮分别计价。",
+    "date": "2025-09-11",
+    "source": "https://parahelp.com/blog/announcing-our-series-a-and-seed",
+    "detail": null,
+    "checked": "2026-12-28"
+  },
+  {
+    "website": "https://parahelp.com/",
+    "kind": "event",
+    "value": "公司发布 Parahelp 3，支持按权限连接工具和自动更新客服智能体。公司称其智能体已为 Cursor、Replit、Lovable 和 Supabase 等客户累计解决数百万张工单。",
+    "date": "2026-06-18",
+    "source": "https://parahelp.com/blog/parahelp-3",
+    "detail": null,
+    "checked": "2026-12-28"
+  },
+  {
+    "website": "https://www.sourcebot.dev/",
+    "kind": "event",
+    "value": "公司宣布自 v6 起转到私有仓库开发，保留自托管发行版和历史版本访问，向不超过 5 人的团队免费开放原付费功能。",
+    "date": "2026-10-08",
+    "source": "https://www.sourcebot.dev/blog/sourcebot-is-now-closed-source",
+    "detail": null,
+    "checked": "2026-12-28"
+  },
+  {
+    "website": "https://www.fundamentalresearchlabs.ai",
+    "kind": "team",
+    "value": "首席增长官 Brett Caughran",
+    "date": "2026-11-04",
+    "source": "https://www.fundamentalresearchlabs.ai/news/brett-caughran",
+    "detail": null,
+    "checked": "2026-12-28"
+  },
+  {
+    "website": "https://www.fundamentalresearchlabs.ai",
+    "kind": "event",
+    "value": "宣布任命 Brett Caughran 为首席增长官，并与 Fundamental Edge 达成独家战略合作，拓展 Shortcut 在机构投资研究中的应用。",
+    "date": "2026-11-04",
+    "source": "https://www.fundamentalresearchlabs.ai/news/brett-caughran",
+    "detail": null,
+    "checked": "2026-12-28"
+  },
+  {
+    "website": "https://limy.ai",
+    "kind": "event",
+    "value": "公司宣布通过与 Gaprise 的合作进入日本市场，由该伙伴在当地负责销售和实施支持。",
+    "date": "2026-03-31",
+    "source": "https://limy.ai/blog/limy-launches-in-japan-through-gaprise-partnership",
+    "detail": null,
+    "checked": "2026-12-28"
+  },
+  {
+    "website": "https://www.unisound.io/",
+    "kind": "team",
+    "value": "联合创始人 Gregorio Torres 和 Andres Ginebra",
+    "date": "2025-03-04",
+    "source": "https://a16z.com/introducing-the-talent-x-opportunity-spring-2025-cohort/",
+    "detail": null,
+    "checked": "2026-12-28"
+  },
+  {
+    "website": "https://groundzero.space/",
+    "kind": "team",
+    "value": "联合创始人兼 CEO Sai Vallapureddy、联合创始人兼 CTO Kathiravan Thangavel",
+    "date": null,
+    "source": "https://icc.adelaide.edu.au/about/icc-startups-and-residents/groundzero-space/",
+    "detail": null,
+    "checked": "2026-12-28"
+  }
+]

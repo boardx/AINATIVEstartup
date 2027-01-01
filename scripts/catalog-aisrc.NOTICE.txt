@@ -1,0 +1,56 @@
+Global Startup — AI company data sources
+
+This catalogue combines independent sources. Selection, extraction, translation
+of category labels, normalization, privacy filtering and deduplication by Global
+Startup. No endorsement by the original publishers is implied. The following
+licenses apply to the respective source data, including the selected entries.
+
+1. Data: AI Market Watch, AI Startup Dataset
+   https://www.ai-market-watch.com/
+   https://github.com/runsmlee/ai-startup-dataset/tree/df1926c6f0dfeb17f822cad3e349b683ca83ccab
+   Snapshot dated 2026-07-13. Category, location, founding year and funding
+   bands are directory claims. A band is neither a financing round nor a
+   valuation. Only data from the open CSV is included.
+   Creative Commons Attribution 4.0 International
+   https://creativecommons.org/licenses/by/4.0/
+
+2. Jaxon Parrott, Presspool AI startup funding, Bramwell, Inc.
+   https://huggingface.co/datasets/bramwell-inc/presspool-ai-startup-funding/tree/45f59f55b0f383f88e949f70c4f5aac4ab53f3f5
+   https://presspool.ai/ai-startup-funding
+   Archive series https://doi.org/10.5281/zenodo.24209648
+   Snapshot 2026-12-23. Dates refer to announcements. Figures may represent
+   combined announcements. No split, exchange-rate conversion or valuation is
+   inferred. This catalogue does not reproduce third-party articles.
+   Creative Commons Attribution 4.0 International
+   https://creativecommons.org/licenses/by/4.0/
+
+3. HackerNoon, Where Startups Trend
+   https://huggingface.co/datasets/HackerNoon/where-startups-trend/tree/c4d39231116b3b9e2b136d44ac4d5ea33beb1945
+   Dataset dated 2024-09-30. Historical listings only. A listing date is not a
+   founding date. Neither current operations nor accelerator membership can be
+   inferred from this dataset. AI rows use explicit AI labels or text. An
+   independent technology section includes adjacent fields such as data
+   infrastructure, robotics, software tools, security and automation. A
+   related technology field alone is not treated as evidence of AI use.
+
+   MIT License
+   Copyright (c) 2024 HackerNoon
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+   THE SOFTWARE.
+

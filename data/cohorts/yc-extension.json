@@ -954,8 +954,8 @@
     "sector": "infra",
     "program": "yc",
     "year": 2025,
-    "batch": "S25",
-    "source": "https://www.entrepreneursatberkeley.com/about",
+    "batch": "F25",
+    "source": "https://www.ycombinator.com/companies/the-context-company",
     "proof": "https://www.thecontextcompany.com/",
     "checked": "2026-12-25"
   },
@@ -1505,9 +1505,9 @@
     "summary": "用 AI 排查生产环境告警，分析服务异常并给出修复建议。",
     "sector": "infra",
     "program": "yc",
-    "year": 2026,
-    "batch": "W26",
-    "source": "https://deeptrace.com/blog/introducing-deeptrace",
+    "year": 2025,
+    "batch": "F25",
+    "source": "https://www.ycombinator.com/companies/deeptrace",
     "proof": "https://www.deeptrace.com/",
     "checked": "2026-12-25"
   },

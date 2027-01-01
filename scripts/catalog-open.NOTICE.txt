@@ -1,0 +1,35 @@
+Global Startup · Sources for open.ndjson and kr.ndjson
+
+India AI Startups (2026). India AI Startups directory, data as of 23 December 2026.
+Data: India AI Startups (https://indiaaistartups.com/data), CC BY 4.0
+Copyright (c) 2026 India AI Startups. Licensed under CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+Only companies identified by the publisher as startups were retained. Product
+descriptions, company links, founding years and geographic labels have been
+normalized. This curated directory is not an Indian startup census.
+
+Source: WorknProof Open Startup Dataset (WorknProof Researched Startups Index).
+https://www.worknproof.online/data
+Snapshot generated 25 December 2026, licensed under CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+Global Startup retained recent or AI-related entries with at least two cited
+sources, normalized text and links, and removed generic and duplicate records.
+AI flags in this subset come from terms in the business descriptions.
+A founding year is not an accelerator cohort or a funding date.
+
+중소벤처기업부 (韩国中小风险企业部, Republic of Korea Ministry of SMEs and Startups).
+중소벤처기업부_벤처기업명단, 21 May 2026 release, April 2026 register.
+https://www.data.go.kr/data/15084581/fileData.do
+Used under Korea Open Government License, Type 1 (Source Indication).
+https://www.kogl.or.kr/info/licenseTypeEn.do
+Global Startup selected corporate technology ventures, translated regions
+and certification labels, normalized legal names, removed ambiguous matches
+and classified product keywords. No representative or address fields included.
+Date and year indicate when the venture certificate became effective.
+Initial certification does not establish company age. Re-certifications
+appear only for companies with AI signals in the main product field.
+This register cannot confirm current trading status, funding or participation
+in an accelerator. AI classification is an inference, not a government award.
+
+These sources do not endorse Global Startup. Original rights remain with
+their respective publishers. The links above identify the source releases.

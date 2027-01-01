@@ -1,7 +1,8 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "venturescope-ai",
-  "main": "src/index.ts",
+  "main": "src/site-entry.ts",
+  "rules": [{"type":"Text","globs":["**/*.sql"],"fallthrough":true}],
   "compatibility_date": "2026-12-24",
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
@@ -11,7 +12,7 @@
   ],
   "preview_urls": false,
   "upload_source_maps": true,
-  "observability": { "enabled": true, "head_sampling_rate": 0.1 },
+  "observability": { "enabled": true, "head_sampling_rate": 0.1, "traces": { "enabled": true, "head_sampling_rate": 0.1 } },
   "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*", "/venturescope/*"] },
   "d1_databases": [{
     "binding":"DB",
@@ -19,6 +20,7 @@
     "database_id":"937333f8-bbbd-45a8-83d5-231dc1c0b90a"
   }],
   "ai": { "binding": "AI" },
+  "services":[{"binding":"RECEIPTS","service":"global-startup-mail","entrypoint":"Receipts"}],
   "ratelimits": [
     { "name":"AUTH_LIMIT", "namespace_id":"583273", "simple":{"limit":30,"period":60} },
     { "name":"WRITE_LIMIT", "namespace_id":"583271", "simple":{"limit":8,"period":60} },

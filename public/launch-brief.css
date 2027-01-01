@@ -1,0 +1,31 @@
+.launch-brief{margin-top:18px;color:#23223a;font-size:14px;line-height:1.65;overflow-wrap:anywhere}
+details.launch-brief{border:1px solid #ded9f2;border-radius:12px;background:#fff}
+.launch-brief summary{min-height:46px;padding:11px 14px;cursor:pointer;color:#5036ac;font-weight:600}
+.launch-brief summary:focus-visible{outline:3px solid #7554d5;outline-offset:3px;border-radius:10px}
+.launch-brief table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:13px;text-align:left}
+.launch-brief caption{text-align:left;color:#58566d;padding:10px 0 8px}
+details.launch-brief caption{padding:0 14px 10px}
+.launch-brief col:first-child{width:32%}
+.launch-brief th,.launch-brief td{vertical-align:top;padding:11px 10px;text-align:left;border-bottom:1px solid #e7e4f1}
+.launch-brief thead{background:#f0edfb;color:#393553}
+.launch-brief th a{display:inline-block;max-width:100%;white-space:normal;text-decoration:underline;text-underline-offset:3px;color:#5335b1}
+.launch-brief small,.launch-brief td span{display:block;white-space:normal;color:#5e6076;font-weight:400}
+.launch-brief small{margin-top:5px;font-size:12px;font-variant-numeric:tabular-nums}
+.launch-brief td span{margin-bottom:5px}
+.bf details.launch-brief>p{padding:10px 14px;margin:0;font-size:13px}
+.launch-brief ol{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.launch-brief li{padding:15px;border-radius:10px;background:#f8f7fe}
+.launch-brief li strong{color:#50349f}
+.bf .launch-brief .launch-note{font-size:13px;border-top:1px solid #dfdbea;margin-top:10px;padding-top:10px}
+@media(max-width:660px){
+  .launch-brief ol{grid-template-columns:minmax(0,1fr)}
+  .launch-brief th,.launch-brief td{padding:10px 7px}
+  .launch-brief col:first-child{width:36%}
+}
+@media print{
+  .launch-brief li,.launch-brief tr{break-inside:avoid}
+  .launch-brief caption,.launch-brief h3,.launch-brief strong{break-after:avoid}
+  .launch-brief li{background:white;border:1px solid #ddd;margin-bottom:8px}
+  .launch-brief ol{display:block}
+  .launch-brief a[href]::after{content:" " attr(href);display:block;font-size:9pt;color:#40405b;font-weight:400}
+}

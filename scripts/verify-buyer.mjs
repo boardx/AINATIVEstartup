@@ -1,10 +1,10 @@
-// Two synthetic, free previews count as analytics only. No user, order, AI request or Stripe redirect.
+// Synthetic, free previews do not count as analytics. No user, order, AI request or Stripe redirect.
 import assert from 'node:assert/strict'
 import {chromium} from 'playwright'
 import {mkdirSync,writeFileSync} from 'node:fs'
 const base='https://global-startup.org/venturescope/'
 const browser=await chromium.launch({channel:'chrome',headless:true})
-const page=await browser.newPage({locale:'en-US'})
+const page=await browser.newPage({locale:'en-US',extraHTTPHeaders:{'X-GS-Verification':'public-check'}})
 const errors=[],results=[]
 page.on('pageerror',e=>errors.push(e.message))
 page.setDefaultTimeout(22000)

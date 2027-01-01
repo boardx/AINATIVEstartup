@@ -52,6 +52,12 @@ export async function save(page,api){
   assert.equal(row().usd,199)
   assert(!await page.isChecked('#checkout input'))
 }
+export function returned(checkout){
+  assert.equal(row().status,'waiting')
+  assert.equal(row().report,null)
+  assert.equal(calls(),0)
+  evidence.checkout=checkout
+}
 export function signedOut(){
   assert.equal(row().status,'waiting')
   assert.equal(calls(),0)
@@ -122,6 +128,7 @@ export function finish(){
   const file='.local/m3-en-'+mode+'.json'
   writeFileSync(file,JSON.stringify({...evidence,finished:new Date().toISOString(),passed:true,
     checks:['guest quote','signup','consented order','return URL cannot grant','invoice required','signed payment',
+      'checkout form consent and click','intercepted Stripe navigation','pending return without repeat payment',
       'browser closed during delivery','fresh passkey login','model text and citations','signed renewal',
       'duplicate invoice','portal link','cancellation','late invoice denied','paid agent denied']},null,2)+'\n')
   console.log('M3 '+mode+' passed. '+evidence.citations.length+' D1 companies and editorial citations verified. '+file)

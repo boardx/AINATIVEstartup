@@ -1,5 +1,40 @@
 # Global Startup
 
+## 创业战略调研
+
+2026 年 12 月 26 日上线验证计划。[开源智能体](https://global-startup.org/#home/open-agent)、[电商售后](https://global-startup.org/venturescope/research/founder-refunds/)和[代码审查](https://global-startup.org/venturescope/research/founder-code-review/)提供可修改的问题。生成报告后选择「制定验证计划」，先写基线、目标和风险线，再记录实测值，导出访谈问题、复盘备忘和日历。在「研究记录」中可以用原问题免费重新核对目录变化。试验记录只留在当前浏览器。深度分析需额外确认提交，登录、付款返回或恢复草稿本身均不会调用模型。
+
+[输入创业想法](https://global-startup.org/)或[打开可编辑案例](https://global-startup.org/#home/founder)。写明谁遇到什么问题、现有客户、可用数据、渠道和回款期限。案例不会自动提交。报告展示客户条件、建议先试的路径、另外两种选择、技术依据、竞品核对步骤与 90 天验收计划。可以切换决策偏好、试算每件交付的贡献、导出全文或打印为 PDF。报告记录仅在当前浏览器保留，试算输入不写入历史或文本导出，打印前可手动清空。
+
+公开版读取 D1 后用规则推演。订阅后的深度模式可在同一次 Workers AI 调用中补充条件建议。公司、融资、引文和默认顺序由数据与规则提供。无法验证的模型补充会被舍弃。行业样本取符合条件的精研企业，全部和部分匹配按业务标签分开计算。技术材料由编辑整理，原文日期、未来 12–24 个月的情景及试验条件分别列出。未覆盖的赛道不能推定为空白市场。[报告方法与复验](docs/founder.md)。
+
+
+2026 年 12 月 26 日更新身份关联。新版 [YC 和 a16z 公司表](exports/yc-a16z.csv) 中有 7,999 条档案。投资披露与 Speedrun 仅名称相同的 9 条候选关系单独标明，不用作投资证据。YC 和 a16z 可以同时指向同一主体。机构同名时请以档案 ID、官网和来源交叉核对。来源状态为 Inactive 的 4 家深度样本可查看历史资料，已退出当前推荐。
+
+本地执行 `node scripts/audit-identity.mjs` 复核机构 ID、链接与同名冲突。执行 `node scripts/verify-identities.mjs` 可验收本机 8794 端口的公开匹配与推荐状态。新版目录在 `python3 scripts/directory.py` 后须重新生成两张核查表。保留上版快照，使用 `python3 scripts/directory-delta.py 上一版.sqlite` 生成增量 SQL。脚本只在隔离副本中验证每个字段、幂等重放与回滚。目录切换前还要核对目标库中的版本和统计。
+
+2026 年 12 月 26 日新增[两周试用复核](https://global-startup.org/venturescope/pilot)及[英文版](https://global-startup.org/venturescope/pilot?lang=en)。输入预设门槛和现有流程、三家候选的两周记录，或读取已填写的简报 CSV。每周单独判断，样本不可比不推进，出现严重错误先停止扩大试用。计算只在浏览器中进行。已交付简报的账户可另行同意保存分类反馈，反馈不改变公开档案或简报，有效期随简报。
+
+[名单核对](https://global-startup.org/venturescope/match?lang=zh)支持下载本地 JSON，下次导入后手动重新核对。文件含输入和公开证据，旧文件不能证明历史真实性。可在已交付的指定名单简报中另行同意复查。按原顺序核实公司身份、依据和软件版本，任何一家身份无法确认时停止比较。复查不扣费，复用仅打开新草稿。可自行下载第 7 或第 14 天的全天日历文件。每天最多保留一条复查记录，随简报删除或过期。
+
+[255 家机构单源核查表](exports/reviewed-profiles.csv)包含 93 家 YC 和 162 家 Speedrun 档案的双语业务描述及待验证问题。资料用于用户指定的候选名单。按 [公司目录说明](docs/directory.md)区分来源、在营状态和产品实测。部署新代码前依序应用至 `0019_rechecks.sql`。本地可用 `node scripts/verify-pilot.mjs --offline` 测试工作表，使用 `M3_SELECTION=yes node scripts/verify-m3.mjs` 复验合成交付、记录与删除反馈、复查历史和新草稿。用 `node --experimental-strip-types scripts/verify-list-file.mjs` 离线验证名单往返。可用 `scripts/retention-audit.sql` 和 `scripts/read-retention.mjs` 区分收件箱加载、主动复查、新交付与跨期付款证据。
+
+2026 年 12 月 26 日更新了 YC 的[客服工单](https://global-startup.org/#briefs/support-tickets)、[发票处理](https://global-startup.org/#briefs/invoice)和 a16z Speedrun 的[上线前用户模拟](https://global-startup.org/#briefs/user-simulation)、[内部资料检索](https://global-startup.org/#briefs/knowledge-retrieval)、[工业报价](https://global-startup.org/#briefs/industrial-quotes)对照简报。15 家公司的[双语核验表](exports/reviewed-products.csv)补充了批次、厂商资料和试用问题。目录中的同任务卡片使用相同证据。原始目录计数不变。
+
+预览可展开带空白验收项的示例。提交后，账户只展示已保存的推荐方案、用量以及已固定的名单和目录版本。英语结账时，浏览器在当前标签页保留最长两小时的语言偏好时间戳，返回时尝试打开[英文收件箱](https://global-startup.org/venturescope/buyer#return)。若浏览器禁用存储，可在中文回站页切换语言。回站链接不授予使用权。
+
+从[名单核对](https://global-startup.org/venturescope/match?lang=zh)开始，可选择 2 到 4 家公司对照公开资料。明确同意后可将恰好 3 家带入预览，再决定是否保存到账号。保存时会保留所选证据版本 30 天，删除简报也会删除对应快照。已交付的简报提供本地生成的两周试用复核表。另提供[英文数据库采购评分表](https://global-startup.org/venturescope/research/startup-data-evaluation/)。
+
+名单流程的匿名验收可运行 `node scripts/verify-shortlist.mjs`。本机执行 `M3_SELECTION=yes node scripts/verify-m3.mjs` 或 `M3_EN=yes M3_SELECTION=yes node scripts/verify-m3.mjs`，用一次性环境验证登录、模拟付款、无人重试、查收和下载。这两个模式均使用模拟模型与签名测试事件，需要已生成的目录快照。
+
+2026 年 12 月 26 日新增[中英文批量公司核对](https://global-startup.org/venturescope/match?lang=zh)和 [GitLab 代码审查评分表](https://global-startup.org/venturescope/research/code-review-evaluation/)。免费[决策简报](https://global-startup.org/#briefs)可试“YC 2025 年为财务团队做发票处理，谁值得对比？”。限定 YC 批次的问题需要三家有据可核的候选才会给出简报报价。
+
+批量核对每次最多 50 条公开公司名称或官网域名。将不含路径的完整 HTTPS 官网用于域名定位。裸域名若与其他公司名冲突，会显示多家候选。系统保留未匹配、重复和格式错误的行，CSV 可下载。此功能不会把输入名单写入业务表或发送给模型。请勿输入个人信息或商业机密。
+
+定时任务在交付与数据采集之后运行十个岗位的内部复核。每天按 UTC 汇总匿名事件和运营状态，只写入岗位建议和数字证据。公开接口不提供这些记录，导出脚本也会移除运营表。检查目录和名单匹配可运行 `npm run verify:match`。新页面的本地联合验收使用 `npm run verify:growth -- http://127.0.0.1:8794`。发出测试请求时的 `X-GS-Verification: public-check` 只用于排除匿名访问与预览统计，不改变用户权限或计费。
+
+2026 年 12 月 25 日的[全球目录](https://global-startup.org/#companies)收录 23,309 家公司，10,513 家有 AI 线索。YC 和 a16z 共 7,999 家去重公司。项目批次、投资披露和 AI 线索分别统计。详见[全库下载、统计口径与纠错记录](docs/directory.md)。下文的深度样本包含其中 2,149 家，保留历史档案和逐条事实依据。
+
 [Global Startup](https://global-startup.org/) 是面向创业者的全球创业情报平台。**Global Startup AI** 帮助团队从公开资料中找出值得比较的产品，再设计能检验差异化方向的实验。
 
 | 想完成的工作 | 入口 |
@@ -39,7 +74,7 @@
 
 ## 本地复现
 
-使用 Node.js 22.23.1、npm、已安装的 Google Chrome。用项目依赖的 Wrangler 4。以下命令仅初始化本地模拟数据库，默认本地服务不调用收费模型。
+使用 Node.js 22.23.1、npm、Python 3.10+ 和已安装的 Google Chrome。用项目依赖的 Wrangler 4。以下命令仅初始化本地模拟数据库，默认本地服务不调用收费模型。setup 已包含 snapshot。
 
 ```sh
 npm ci
@@ -47,14 +82,14 @@ npm run setup
 npm run types
 npm run check
 npm test
-npm run snapshot
 npm run dev -- --ip 127.0.0.1 --port 8794 --inspector-port 0
 ```
 
-另开终端运行以下命令。第三条手动执行开放数据采集，仅写入本地模拟库。
+另开终端运行以下命令。带有 __scheduled 的请求手动执行开放数据采集，仅写入本地模拟库。
 
 ```sh
 npm run smoke
+npm run verify:directory -- http://127.0.0.1:8794
 npm run account-test
 curl -fsS 'http://127.0.0.1:8794/__scheduled?cron=17+4+*+*+*'
 curl -fsS 'http://127.0.0.1:8794/venturescope/api/health'

@@ -1,5 +1,6 @@
 import type Stripe from 'stripe'
 import type { Config } from './billing.ts'
+import {remember} from './receipts.ts'
 
 type Plan='team'|'studio'
 type Link={id:string,url:string}
@@ -164,7 +165,7 @@ function suspendStatement(db:D1Database,c:Config,sub?:string) {
     )`).bind(c.scope,c.scope,sub??null,sub??null,c.scope,sub??null,sub??null)
 }
 
-export async function linkEvent(db:D1Database,c:Config,e:Stripe.Event) {
+export async function linkEvent(db:D1Database,c:Config,e:Stripe.Event,receipts=false) {
   const obj=e.data.object
   let sub
   if(obj.object==='checkout.session')sub=await attach(db,c,e,obj)
@@ -189,4 +190,8 @@ export async function linkEvent(db:D1Database,c:Config,e:Stripe.Event) {
   if(reference)await db.prepare('INSERT OR IGNORE INTO link_refs(scope,digest,sub) VALUES(?,?,?)')
     .bind(c.scope,await digest(reference),sub).run()
   await apply(db,c,sub,e)
+  if(receipts&&obj.object==='checkout.session'&&obj.client_reference_id&&
+    (e.type==='checkout.session.completed'||e.type==='checkout.session.async_payment_succeeded')){
+    await remember(db,obj.client_reference_id,c.scope,obj.id,obj.customer_details?.email)
+  }
 }

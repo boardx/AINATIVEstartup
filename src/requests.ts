@@ -1,8 +1,8 @@
 import type { Signal } from './demand.ts'
 
 // Public indexes only. Never follow a link in an untrusted response or save the body.
-export async function sourceJSON(url:URL){
-  const response=await fetch(url,{redirect:'error',headers:{'User-Agent':'GlobalStartupResearch/1.0 (https://global-startup.org/)',Accept:'application/json'},signal:AbortSignal.timeout(12000)})
+export async function sourceJSON(url:URL,timeout:12000|25000=12000){
+  const response=await fetch(url,{redirect:'error',headers:{'User-Agent':'GlobalStartupResearch/1.0 (https://global-startup.org/)',Accept:'application/json'},signal:AbortSignal.timeout(timeout)})
   if(!response.ok||!response.body){await response.body?.cancel();throw Error('Public source unavailable')}
   const stream=response.body.getReader(),decoder=new TextDecoder()
   let value='',size=0

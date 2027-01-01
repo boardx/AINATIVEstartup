@@ -12,6 +12,21 @@ const links=peerIndex(records,memberships,events)
 const peers=new Map(links.map(p=>[p.domain,JSON.parse(p.matches)]))
 const byHost=new Map(records.map(c=>[domain(c.website),c]))
 const bySlug=new Map(records.map(c=>[c.slug,c]))
+test('differentiate rights from production, instruction language from tutoring and reception from treatment',()=>{
+  for(const [host,topic] of [['unisound.io','音乐制作'],['neurollect.africa','语言学习'],['arterial.ai','牙科诊疗']]){
+    assert(peers.has(host)&&peers.get(host).every(m=>!m.topic.includes(topic)),host)
+  }
+  assert(peers.get('arterial.ai').some(m=>m.slug==='org-arini-ai'&&m.topic.includes('患者沟通')))
+})
+test('separate the Parahelp round from simultaneous disclosures and TxO from investment',()=>{
+  const a=facts.filter(f=>f.domain==='parahelp.com'&&f.kind==='funding'&&f.as_of==='2025-09-11')
+  assert.equal(a.length,1)
+  assert.equal(a[0].value,18_000_000)
+  assert(events.some(e=>domain(e.website)==='parahelp.com'&&e.date==='2025-09-11'&&e.text.includes('320 万美元种子轮')))
+  const m=memberships.find(m=>m.domain==='unisound.io'&&m.program==='a16z Talent x Opportunity')
+  assert.deepEqual([m.year,m.batch,m.proof],[2025,'Spring 2025','https://unisound.io/'])
+  assert(!facts.some(f=>f.domain===m.domain&&f.kind==='funding'&&f.source===m.source))
+})
 test('all 164 original institutions reviewed individually and each found program is linked',()=>{
   assert(reviews.length>=164)
   assert.deepEqual(new Set(reviews.map(r=>r.id)),new Set(load('incubators').map(r=>r.id)))

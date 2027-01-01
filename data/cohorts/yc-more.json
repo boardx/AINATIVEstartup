@@ -402,9 +402,10 @@
     "sector": "finance",
     "program": "yc",
     "year": 2024,
-    "batch": "S24",
-    "source": "https://www.wing.vc/content/y-combinator-demo-day-2024-ai-agents",
-    "proof": "https://www.furtherai.com/"
+    "batch": "W24",
+    "source": "https://www.ycombinator.com/companies/furtherai",
+    "proof": "https://www.furtherai.com/",
+    "checked": "2026-12-25"
   },
   {
     "name": "ProhostAI",

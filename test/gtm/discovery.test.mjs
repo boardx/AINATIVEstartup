@@ -1,0 +1,97 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {steps,probes} from '../../public/gtm/discovery.js'
+function pair(id){
+ const {apply} = steps.find(x=>x.id===id)
+ const {a,b} = probes.find(x=>x.id===id)
+ return [apply(a),apply(b),apply]
+}
+test('01 Screen by prior task, not a generic audience',()=>{
+ const [a,b,run]=pair(1)
+ assert.equal(a.status,'todo')
+ assert.match(b.detail,/支持主管/)
+ assert.match(b.action,/亲手做了什么/)
+ assert.match(b.action,/不收截图/)
+ assert.equal(run({audience:'   '}).status,'todo')
+})
+test('02 Distinguish unknown, separate and dual sign-off roles',()=>{
+ const [a,b,run]=pair(2)
+ assert.match(a.action,/谁批准/)
+ assert.match(b.action,/再问运营主管/)
+ assert.match(b.action,/必需材料、仍缺材料/)
+ assert.equal(run({buyer:'主管',audience:'主管'}).metric,'核实兼任')
+})
+test('03 Reconstruct different past events for awareness and approval',()=>{
+ const [a,b,run]=pair(3)
+ assert.match(a.action,/听说/)
+ assert.match(b.action,/交给了谁/)
+ assert.match(b.action,/触发〔.*操作〔.*转折〔.*结果〔/)
+ assert.match(run({goal:'retain'}).action,/相隔多久/)
+ assert.equal(run({goal:'toString'}).metric,'原始情境')
+})
+test('04 Identical final outcomes can warrant opposite first interviews',()=>{
+ const [a,b,run]=pair(4)
+ assert.equal(a.metric,'未完成首次任务')
+ assert.match(a.detail,/85 家未完成/)
+ assert.equal(b.metric,'完成后未购买')
+ assert.match(b.detail,/63 家完成后未购买/)
+ assert.match(run({trials:64,activated:45,paid:3}).detail,/64 家试用.*19 家未完成.*42 家完成后未购买.*3 家实付/)
+ assert.equal(run({trials:10,activated:6,paid:2}).metric,'两组并列')
+ assert.equal(run({trials:5,activated:5,paid:5}).metric,'实付组')
+ assert.equal(run({trials:0,activated:0,paid:0}).metric,'暂无试用')
+ for(const bad of [{trials:1,paid:2},{trials:2,activated:1,paid:2},{trials:0,activated:1},{trials:2.5}])
+   assert.equal(run(bad).status,'risk')
+ assert.equal(run({trials:null,activated:0,paid:0}).metric,'待分组')
+})
+test('05 Pair distinct outcomes and cap first round with no invented counterparts',()=>{
+ const [a,b,run]=pair(5)
+ assert.match(a.detail,/完成后未购买/)
+ assert.equal(a.metric,'最多先做 3 对')
+ assert.match(b.detail,/实付/)
+ assert.equal(b.metric,'最多先做 2 对')
+ assert.match(b.action,/放宽规模.*注明差异/)
+ assert.equal(run({trials:9,activated:9,paid:0}).metric,'仅一个结果组')
+ assert.equal(run({trials:3,activated:2,paid:1}).metric,'最多先做 1 对')
+ assert.equal(run({trials:20,activated:3,paid:4}).status,'risk')
+})
+test('06 Name a real switching exercise only when the prior solution is known',()=>{
+ const [a,b]=pair(6)
+ assert.match(a.action,/先不处理/)
+ assert.match(b.action,/手工工作表/)
+ assert.match(b.action,/步数、两次耗时/)
+ assert.match(b.action,/重新录入/)
+})
+test('07 Ask for a falsifying incident after specifying observable proof',()=>{
+ const [a,b]=pair(7)
+ assert.equal(a.metric,'先定标准')
+ assert.match(b.detail,/当天拿到/)
+ assert.match(b.action,/仍沿用旧方法/)
+ assert.match(b.action,/若无标准/)
+})
+test('08 No quotes, unknown and verified interest lead to different questions',()=>{
+ const [a,b,run]=pair(8)
+ assert.match(a.detail,/没有有效报价/)
+ assert.match(b.action,/业务负责人/)
+ assert.match(b.detail,/独立汇总/)
+ assert.match(b.detail,/无法相减/)
+ assert.match(b.action,/未知〔/)
+ assert.match(run({quotes:null}).detail,/未知/)
+})
+test('09 Distinguish long work cycles from actual repeat use',()=>{
+ const [a,b,run]=pair(9)
+ assert.match(a.detail,/近 7 天.*更长/)
+ assert.match(b.action,/沿用了/)
+ assert.match(b.action,/返工、同类任务复用和全新需求/)
+ assert.match(b.detail,/单独核对/)
+ assert.match(run({}).detail,/未知/)
+})
+test('10 Ask for a verifiable next step with an explicit way to decline',()=>{
+ const [a,b,run]=pair(10)
+ assert.match(a.action,/样例操作/)
+ assert.match(b.action,/复用结果/)
+ for(const row of [a,b,run({goal:'sell'}),run({goal:'reach'}),run({goal:'__proto__'})]){
+   assert.match(row.action,/拒绝后停止/)
+   assert.match(row.action,/简报版本或复核表/)
+   assert.match(row.detail,/口头同意只记意愿/)
+ }
+})

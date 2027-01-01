@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Unisound",
+    "website": "https://www.unisound.io/",
+    "summary": "帮助音乐版权方用 AI 智能体核对作品登记、修正元数据，并找出可能未领取的版税。",
+    "sector": "creative",
+    "program": "txo",
+    "region": "北美",
+    "year": 2025,
+    "batch": "Spring 2025",
+    "source": "https://a16z.com/introducing-the-talent-x-opportunity-spring-2025-cohort/",
+    "proof": "https://unisound.io/",
+    "aiBasis": "product",
+    "checked": "2026-12-28"
+  },
+  {
+    "name": "Juza AI",
+    "website": "https://www.juza.ai/",
+    "summary": "面向低带宽地区学校提供离线 AI 学习助手，基于本地课程识别知识缺口，针对薄弱内容安排练习。",
+    "sector": "education",
+    "program": "iHub Mastercard Foundation EdTech Fellowship (Kenya)",
+    "region": "非洲",
+    "year": 2026,
+    "batch": "Cohort 4",
+    "source": "https://ihub.co.ke/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-kenyan-startups-advancing-inclusive-education-for-learners-with-disabilities-girls-and-young-women-and-underserved-communities/",
+    "proof": "https://futureoflearning.ihub.co.ke/startup-directory/juza-ai/",
+    "aiBasis": "product",
+    "checked": "2026-12-28"
+  },
+  {
+    "name": "Neurollect Audread",
+    "website": "https://www.neurollect.africa/",
+    "summary": "为资源有限地区的学生提供结合 AI 和扩展现实的学习工具，支持虚拟实验和多语言学习。",
+    "sector": "education",
+    "program": "iHub Mastercard Foundation EdTech Fellowship (Kenya)",
+    "region": "非洲",
+    "year": 2026,
+    "batch": "Cohort 4",
+    "source": "https://ihub.co.ke/the-mastercard-foundation-edtech-fellowship-backs-12-early-stage-kenyan-startups-advancing-inclusive-education-for-learners-with-disabilities-girls-and-young-women-and-underserved-communities/",
+    "proof": "https://www.neurollect.africa/",
+    "aiBasis": "product",
+    "checked": "2026-12-28"
+  },
+  {
+    "name": "Arterial",
+    "website": "https://arterial.ai/",
+    "summary": "为牙科诊所提供 AI 前台，接听患者来电，回复短信，处理预约和改期并跟进患者。",
+    "sector": "health",
+    "program": "Innovation & Collaboration Centre Venture Catalyst (Australia)",
+    "region": "大洋洲",
+    "year": 2025,
+    "batch": "2025 cohort",
+    "source": "https://icc.adelaide.edu.au/newsroom/2025/unisa-launches-11-groundbreaking-startups-in-2025-venture-catalyst-program/",
+    "proof": "https://arterial.ai/",
+    "aiBasis": "product",
+    "checked": "2026-12-28"
+  },
+  {
+    "name": "GroundZero Space",
+    "website": "https://groundzero.space/",
+    "summary": "用 AI 分析雷达和光学传感器数据，追踪卫星与空间碎片，评估在轨碰撞风险。",
+    "sector": "research",
+    "program": "Innovation & Collaboration Centre Venture Catalyst Space (Australia)",
+    "region": "大洋洲",
+    "year": 2025,
+    "batch": "2025 cohort",
+    "source": "https://icc.adelaide.edu.au/newsroom/2025/unisa-launches-11-groundbreaking-startups-in-2025-venture-catalyst-program/",
+    "proof": "https://icc.adelaide.edu.au/about/icc-startups-and-residents/groundzero-space/",
+    "aiBasis": "product",
+    "checked": "2026-12-28"
+  }
+]

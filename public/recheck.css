@@ -1,0 +1,17 @@
+dialog.rc-dialog{width:min(680px,94vw);max-width:94vw;max-height:90dvh;box-sizing:border-box;padding:clamp(16px,4vw,30px);background:#fff;color:#202136;box-shadow:0 16px 80px #17143033;border:none;border-radius:18px;text-align:left;font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:anywhere;overscroll-behavior:contain}
+dialog.rc-dialog::backdrop{background:#17153485}
+.rc-dialog header,.rc-dialog .rc-bar{position:static;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:0;background:white;height:auto;border:none}
+.rc-dialog h2,.rc-dialog h3{font-size:22px;letter-spacing:-.03em;margin:4px 0;color:#171831}
+.rc-dialog h3{font-size:18px}
+.rc-dialog small,.rc-dialog .rc-last{color:#696c86;font-size:13px}
+.rc-dialog p{margin:10px 0;line-height:1.6;font-size:15px;color:#464962;white-space:normal}
+.rc-dialog [role=status]{font-weight:650;color:#43309e;margin:14px 0}
+.rc-dialog .rc-bar{justify-content:flex-start}
+.rc-dialog button{cursor:pointer;min-height:42px;padding:9px 16px;margin:0;font:inherit;font-weight:600;color:#393358;background:#fff;border:1px solid #dcdcef;border-radius:10px;white-space:normal;text-align:center}
+.rc-dialog button.rc-yes{background:#5639cf;color:#fff;border-color:#5639cf}
+.rc-dialog button:disabled{opacity:.6}
+.rc-dialog button[hidden]{display:none}
+.rc-dialog a{color:#4f36b8;text-decoration:underline;text-underline-offset:3px}
+.rc-dialog section{padding:16px 0;border-top:1px solid #e6e4fa;margin:10px 0}
+.rc-dialog .rc-diff{background:#f6f5ff;border-radius:10px;padding:12px}
+.rc-dialog :focus-visible{outline:3px solid #856ae7;outline-offset:3px}

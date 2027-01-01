@@ -1,6 +1,7 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 const cfg = JSON.parse(readFileSync('wrangler.jsonc','utf8'))
 delete cfg.ai
+delete cfg.services
 delete cfg.routes
 cfg.workers_dev = false
 const fixture=process.argv.includes('--checkout-test')

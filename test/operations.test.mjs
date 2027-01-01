@@ -2,13 +2,14 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {DatabaseSync} from 'node:sqlite'
 import {readFileSync,readdirSync} from 'node:fs'
+import {monitored} from '../src/refresh.ts'
 import {health,operate,rss} from '../src/operations.ts'
 
 function fixture(t){
   const db=new DatabaseSync(':memory:')
   t.after(()=>db.close())
   for(const m of readdirSync('migrations').filter(n=>n.endsWith('.sql')).sort())db.exec(readFileSync('migrations/'+m,'utf8'))
-  for(const source of ['wikidata','browser-use.com','langchain.com','mem0.ai','llamaindex.ai','n8n.io'])
+  for(const source of monitored)
     db.prepare("INSERT INTO source_status(source,next_run,last_ok) VALUES(?,unixepoch()+86400,unixepoch())").run(source)
   for(const name of ['Gorgias','Minimal AI','Yuma AI']){
     const domain=name.replaceAll(' ','')+'.example'

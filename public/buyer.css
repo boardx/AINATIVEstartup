@@ -26,5 +26,16 @@ article p,.line p{font-size:15px}.line h3,article h3{margin:0}
 .status:not(:empty){position:sticky;bottom:8px;z-index:5;box-shadow:0 3px 18px #211f3520;padding:14px 18px;border-radius:14px;background:#211f35;color:#fff}
 #account,#reports,#list .card{margin-top:23px;scroll-margin:20px}#account button{margin:6px 6px 6px 0}#register{margin-top:18px;max-width:460px}
 #reports .card{margin-top:12px}footer{padding:32px 0 50px}strong{color:#262441}
+.mail-help{display:grid;grid-template-columns:1fr 1fr 2fr;align-items:center;gap:14px 30px;margin-bottom:20px;padding:20px 0;border-block:1px solid var(--border);font-size:14px}
+.mail-help a{display:block;width:fit-content;max-width:100%;overflow-wrap:anywhere;user-select:all;line-height:28px}
+.mail-help p{margin:0;font-size:13px}
+@media(max-width:960px){.mail-help{grid-template-columns:1fr 1fr}.mail-help p{grid-column:1/-1}}
+@media(max-width:540px){.mail-help{grid-template-columns:1fr}}
 @media(max-width:760px){.split{grid-template-columns:100%}.brand{font-size:18px}.brand img{width:25px}header>div,nav{gap:9px}.hero{padding:30px 0 22px}.hero p{font-size:16px}button{padding:9px 10px}.fields{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}label input:not([type=checkbox]),select,textarea{font-size:16px;padding:9px 6px}}
+@media(max-width:760px){
+  .choices:has([data-topic]){flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}
+  .choices [data-topic]{flex:none;white-space:nowrap;min-height:38px}
+  .choices [data-topic]:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+}
 @media(max-width:420px){.fields{grid-template-columns:100%}.brand{font-size:16px;gap:5px}nav{font-size:13px}.card{padding:16px}}
+[hidden]{display:none!important}

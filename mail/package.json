@@ -1,0 +1,10 @@
+{
+  "name": "global-startup-mail",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit -p tsconfig.json",
+    "test": "node --experimental-strip-types --test ../test/mail-*.test.mjs"
+  },
+  "dependencies": {"postal-mime":"4.3.0"}
+}
